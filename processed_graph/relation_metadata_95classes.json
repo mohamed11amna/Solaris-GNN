@@ -1,0 +1,762 @@
+{
+  "0": {
+    "class_id": 0,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_0",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 0): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "1": {
+    "class_id": 1,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_1",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 1): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "2": {
+    "class_id": 2,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_2",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 2): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "3": {
+    "class_id": 3,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_3",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 3): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "4": {
+    "class_id": 4,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_4",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 4): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "5": {
+    "class_id": 5,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_5",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 5): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "6": {
+    "class_id": 6,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_6",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 6): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "7": {
+    "class_id": 7,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_7",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 7): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "8": {
+    "class_id": 8,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_8",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 8): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "9": {
+    "class_id": 9,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_9",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 9): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "10": {
+    "class_id": 10,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_10",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 10): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "11": {
+    "class_id": 11,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_11",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 11): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "12": {
+    "class_id": 12,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_12",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 12): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "13": {
+    "class_id": 13,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_13",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 13): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "14": {
+    "class_id": 14,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_14",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 14): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "15": {
+    "class_id": 15,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_15",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 15): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "16": {
+    "class_id": 16,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_16",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 16): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "17": {
+    "class_id": 17,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_17",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 17): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "18": {
+    "class_id": 18,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_18",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 18): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "19": {
+    "class_id": 19,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_19",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 19): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "20": {
+    "class_id": 20,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_20",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 20): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "21": {
+    "class_id": 21,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_21",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 21): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "22": {
+    "class_id": 22,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_22",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 22): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "23": {
+    "class_id": 23,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_23",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 23): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "24": {
+    "class_id": 24,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_24",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 24): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "25": {
+    "class_id": 25,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_25",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 25): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "26": {
+    "class_id": 26,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_26",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 26): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "27": {
+    "class_id": 27,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_27",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 27): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "28": {
+    "class_id": 28,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_28",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 28): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "29": {
+    "class_id": 29,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_29",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 29): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "30": {
+    "class_id": 30,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_30",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 30): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "31": {
+    "class_id": 31,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_31",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 31): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "32": {
+    "class_id": 32,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_32",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 32): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "33": {
+    "class_id": 33,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_33",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 33): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "34": {
+    "class_id": 34,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_34",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 34): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "35": {
+    "class_id": 35,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_35",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 35): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "36": {
+    "class_id": 36,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_36",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 36): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "37": {
+    "class_id": 37,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_37",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 37): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "38": {
+    "class_id": 38,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_38",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 38): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "39": {
+    "class_id": 39,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_39",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 39): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "40": {
+    "class_id": 40,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_40",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 40): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "41": {
+    "class_id": 41,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_41",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 41): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "42": {
+    "class_id": 42,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_42",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 42): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "43": {
+    "class_id": 43,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_43",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 43): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "44": {
+    "class_id": 44,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_44",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 44): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "45": {
+    "class_id": 45,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_45",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 45): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "46": {
+    "class_id": 46,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_46",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 46): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "47": {
+    "class_id": 47,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_47",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 47): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "48": {
+    "class_id": 48,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_48",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 48): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "49": {
+    "class_id": 49,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_49",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 49): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "50": {
+    "class_id": 50,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_50",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 50): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "51": {
+    "class_id": 51,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_51",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 51): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "52": {
+    "class_id": 52,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_52",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 52): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "53": {
+    "class_id": 53,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_53",
+    "is_timing_conflict": true,
+    "recommended_spacing_hours": 4,
+    "default_template": "Drug-Drug & Absorption Timing Conflict (Class 53): Simultaneous administration of {head} and {tail} alters gastrointestinal absorption or clearance. Space doses by at least 4 hours."
+  },
+  "54": {
+    "class_id": 54,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_54",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 54): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "55": {
+    "class_id": 55,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_55",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 55): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "56": {
+    "class_id": 56,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_56",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 56): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "57": {
+    "class_id": 57,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_57",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 57): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "58": {
+    "class_id": 58,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_58",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 58): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "59": {
+    "class_id": 59,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_59",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 59): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "60": {
+    "class_id": 60,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_60",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 60): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "61": {
+    "class_id": 61,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_61",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 61): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "62": {
+    "class_id": 62,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_62",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 62): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "63": {
+    "class_id": 63,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_63",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 63): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "64": {
+    "class_id": 64,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_64",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 64): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "65": {
+    "class_id": 65,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_65",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 65): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "66": {
+    "class_id": 66,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_66",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 66): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "67": {
+    "class_id": 67,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_67",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 67): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "68": {
+    "class_id": 68,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_68",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 68): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "69": {
+    "class_id": 69,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_69",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 69): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "70": {
+    "class_id": 70,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_70",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 70): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "71": {
+    "class_id": 71,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_71",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 71): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "72": {
+    "class_id": 72,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_72",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 72): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "73": {
+    "class_id": 73,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_73",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 73): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "74": {
+    "class_id": 74,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_74",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 74): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "75": {
+    "class_id": 75,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_75",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 75): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "76": {
+    "class_id": 76,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_76",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 76): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "77": {
+    "class_id": 77,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_77",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 77): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "78": {
+    "class_id": 78,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_78",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 78): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "79": {
+    "class_id": 79,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_79",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 79): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "80": {
+    "class_id": 80,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_80",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 80): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "81": {
+    "class_id": 81,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_81",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 81): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "82": {
+    "class_id": 82,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_82",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 82): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "83": {
+    "class_id": 83,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_83",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 83): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "84": {
+    "class_id": 84,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_84",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 84): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "85": {
+    "class_id": 85,
+    "phase": "Phase 1: Drug-Drug & Timing",
+    "name": "DrugBank_DDI_Mechanism_85",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pharmacological Drug-Drug Interaction (Class 85): Co-administration of {head} and {tail} causes a clinically significant metabolic or pharmacodynamic interaction."
+  },
+  "86": {
+    "class_id": 86,
+    "phase": "Drug-Disease",
+    "name": "Severe_Disease_Contraindication",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Severe Disease Contraindication: {head} is strictly contraindicated in patients with {tail}."
+  },
+  "87": {
+    "class_id": 87,
+    "phase": "Drug-Disease",
+    "name": "Disease_Dosage_Monitoring_Caution",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Disease Dosage & Monitoring Caution: {head} requires dose adjustment or close monitoring in patients with {tail}."
+  },
+  "88": {
+    "class_id": 88,
+    "phase": "Drug-Allergy",
+    "name": "Direct_Drug_Allergy_Conflict",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Direct Drug Allergy Conflict: {head} belongs to {tail} and can trigger severe IgE-mediated anaphylaxis."
+  },
+  "89": {
+    "class_id": 89,
+    "phase": "Drug-Allergy",
+    "name": "Cross_Reactivity_Allergy_Risk",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Cross-Reactivity Allergy Risk: {head} shares a chemical ring structure with {tail}, posing a cross-sensitivity risk."
+  },
+  "90": {
+    "class_id": 90,
+    "phase": "Drug-Physiology",
+    "name": "Pregnancy_Teratogenic_Contraindication",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pregnancy Contraindication (FDA Cat D/X): {head} poses severe fetal teratogenic or toxicity risk during {tail}."
+  },
+  "91": {
+    "class_id": 91,
+    "phase": "Drug-Physiology",
+    "name": "Lactation_Breastfeeding_Contraindication",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Lactation Contraindication: {head} is excreted in breast milk and risks neonatal toxicity during {tail}."
+  },
+  "92": {
+    "class_id": 92,
+    "phase": "Drug-Physiology",
+    "name": "Geriatric_Beers_Criteria_High_Risk",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Geriatric High-Risk Medication (AGS Beers Criteria): {head} increases risk of delirium, falls, or toxicity in {tail} (>65 yrs)."
+  },
+  "93": {
+    "class_id": 93,
+    "phase": "Drug-Physiology",
+    "name": "Pediatric_KIDs_List_Contraindication",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Pediatric Contraindication (KIDs List): {head} is unsafe for children and infants in {tail} (<12 yrs)."
+  },
+  "94": {
+    "class_id": 94,
+    "phase": "Safe / No Conflict",
+    "name": "No_Clinical_Conflict",
+    "is_timing_conflict": false,
+    "recommended_spacing_hours": 0,
+    "default_template": "Verified Safe Combination: No clinical interaction or contraindication detected between {head} and {tail}."
+  }
+}

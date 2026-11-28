@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.mdb
+*.zip
+subgraphs_*/
+raw_data/primekg/
+raw_data/ddinter/
+*.log
+.DS_Store
+Thumbs.db

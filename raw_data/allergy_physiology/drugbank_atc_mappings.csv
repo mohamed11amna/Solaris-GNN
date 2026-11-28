@@ -1,0 +1,3344 @@
+drugbank_id,drug_name,atc_code,atc_class_name
+DB00253,Medrysone,S01BA,"Corticosteroids, plain"
+DB00240,Alclometasone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB00240,Alclometasone,S01BA,"Corticosteroids, plain"
+DB00687,Fludrocortisone,H02AA,Mineralocorticoids
+DB00588,Fluticasone propionate,R03BA,Glucocorticoids
+DB00588,Fluticasone propionate,R01AD,Corticosteroids
+DB00588,Fluticasone propionate,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB00588,Fluticasone propionate,D07AC,"Corticosteroids, potent (group III)"
+DB00443,Betamethasone,S01BA,"Corticosteroids, plain"
+DB00443,Betamethasone,R01AD,Corticosteroids
+DB00443,Betamethasone,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB00443,Betamethasone,H02AB,Glucocorticoids
+DB00443,Betamethasone,C05AA,Corticosteroids
+DB00443,Betamethasone,S02BA,Corticosteroids
+DB00443,Betamethasone,A07EA,Corticosteroids acting locally
+DB00443,Betamethasone,S03BA,Corticosteroids
+DB00443,Betamethasone,D07XC,"Corticosteroids, potent, other combinations"
+DB00443,Betamethasone,R03BA,Glucocorticoids
+DB00443,Betamethasone,D07AC,"Corticosteroids, potent (group III)"
+DB00394,Beclomethasone dipropionate,R01AD,Corticosteroids
+DB00394,Beclomethasone dipropionate,R03BA,Glucocorticoids
+DB00394,Beclomethasone dipropionate,D07AC,"Corticosteroids, potent (group III)"
+DB00394,Beclomethasone dipropionate,A07EA,Corticosteroids acting locally
+DB00648,Mitotane,L01XX,Other antineoplastic agents
+DB00663,Flumethasone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB00663,Flumethasone,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB00324,Fluorometholone,C05AA,Corticosteroids
+DB00324,Fluorometholone,D10AA,"Corticosteroids, combinations for treatment of acne"
+DB00324,Fluorometholone,S01BA,"Corticosteroids, plain"
+DB00324,Fluorometholone,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB00324,Fluorometholone,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB00324,Fluorometholone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB09140,Oxygen,V03AN,Medical gases
+DB00180,Flunisolide,R01AD,Corticosteroids
+DB00180,Flunisolide,R03BA,Glucocorticoids
+DB00591,Fluocinolone acetonide,D07AC,"Corticosteroids, potent (group III)"
+DB00591,Fluocinolone acetonide,S01BA,"Corticosteroids, plain"
+DB00591,Fluocinolone acetonide,C05AA,Corticosteroids
+DB00591,Fluocinolone acetonide,S02BA,Corticosteroids
+DB00635,Prednisone,A07EA,Corticosteroids acting locally
+DB00635,Prednisone,H02AB,Glucocorticoids
+DB00620,Triamcinolone,A01AC,Corticosteroids for local oral treatment
+DB00620,Triamcinolone,S01BA,"Corticosteroids, plain"
+DB00620,Triamcinolone,R03BA,Glucocorticoids
+DB00620,Triamcinolone,R01AD,Corticosteroids
+DB00620,Triamcinolone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB00620,Triamcinolone,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB00620,Triamcinolone,C05AA,Corticosteroids
+DB00620,Triamcinolone,H02AB,Glucocorticoids
+DB00896,Rimexolone,S01BA,"Corticosteroids, plain"
+DB00896,Rimexolone,H02AB,Glucocorticoids
+DB01013,Clobetasol propionate,S01BA,"Corticosteroids, plain"
+DB01013,Clobetasol propionate,D07AD,"Corticosteroids, very potent (group IV)"
+DB01047,Fluocinonide,C05AA,Corticosteroids
+DB01047,Fluocinonide,D07AC,"Corticosteroids, potent (group III)"
+DB00846,Flurandrenolide,D07AC,"Corticosteroids, potent (group III)"
+DB00741,Hydrocortisone,D07XA,"Corticosteroids, weak, other combinations"
+DB00741,Hydrocortisone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB00741,Hydrocortisone,S01BA,"Corticosteroids, plain"
+DB00741,Hydrocortisone,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB00741,Hydrocortisone,H02AB,Glucocorticoids
+DB00741,Hydrocortisone,A01AC,Corticosteroids for local oral treatment
+DB00741,Hydrocortisone,D07AA,"Corticosteroids, weak (group I)"
+DB00741,Hydrocortisone,C05AA,Corticosteroids
+DB00741,Hydrocortisone,S02BA,Corticosteroids
+DB00741,Hydrocortisone,A07EA,Corticosteroids acting locally
+DB00741,Hydrocortisone,D07AC,"Corticosteroids, potent (group III)"
+DB01410,Ciclesonide,R03BA,Glucocorticoids
+DB01410,Ciclesonide,R01AD,Corticosteroids
+DB01384,Paramethasone,H02AB,Glucocorticoids
+DB08906,Fluticasone furoate,R03BA,Glucocorticoids
+DB08906,Fluticasone furoate,R01AD,Corticosteroids
+DB08906,Fluticasone furoate,D07AC,"Corticosteroids, potent (group III)"
+DB09124,Medrogestone,G03DB,Pregnadien derivatives
+DB01222,Budesonide,A07EA,Corticosteroids acting locally
+DB01222,Budesonide,D07AC,"Corticosteroids, potent (group III)"
+DB01222,Budesonide,R03BA,Glucocorticoids
+DB01222,Budesonide,R01AD,Corticosteroids
+DB01222,Budesonide,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB13867,Fluticasone,R03BA,Glucocorticoids
+DB13867,Fluticasone,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB13867,Fluticasone,D07AC,"Corticosteroids, potent (group III)"
+DB13867,Fluticasone,R01AD,Corticosteroids
+DB14538,Hydrocortisone aceponate,D07AA,"Corticosteroids, weak (group I)"
+DB14538,Hydrocortisone aceponate,S02BA,Corticosteroids
+DB14538,Hydrocortisone aceponate,A07EA,Corticosteroids acting locally
+DB14538,Hydrocortisone aceponate,D07AC,"Corticosteroids, potent (group III)"
+DB14538,Hydrocortisone aceponate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14538,Hydrocortisone aceponate,H02AB,Glucocorticoids
+DB14538,Hydrocortisone aceponate,D07XA,"Corticosteroids, weak, other combinations"
+DB14538,Hydrocortisone aceponate,A01AC,Corticosteroids for local oral treatment
+DB14538,Hydrocortisone aceponate,S01BA,"Corticosteroids, plain"
+DB14538,Hydrocortisone aceponate,C05AA,Corticosteroids
+DB14540,Hydrocortisone butyrate,S02BA,Corticosteroids
+DB14540,Hydrocortisone butyrate,D07AA,"Corticosteroids, weak (group I)"
+DB14540,Hydrocortisone butyrate,S01BA,"Corticosteroids, plain"
+DB14540,Hydrocortisone butyrate,A01AC,Corticosteroids for local oral treatment
+DB14540,Hydrocortisone butyrate,D07AB,"Corticosteroids, moderately potent (group II)"
+DB14540,Hydrocortisone butyrate,C05AA,Corticosteroids
+DB14540,Hydrocortisone butyrate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14540,Hydrocortisone butyrate,A07EA,Corticosteroids acting locally
+DB14540,Hydrocortisone butyrate,H02AB,Glucocorticoids
+DB14540,Hydrocortisone butyrate,D07XA,"Corticosteroids, weak, other combinations"
+DB14539,Hydrocortisone acetate,S02BA,Corticosteroids
+DB14539,Hydrocortisone acetate,D07AA,"Corticosteroids, weak (group I)"
+DB14539,Hydrocortisone acetate,D07XA,"Corticosteroids, weak, other combinations"
+DB14539,Hydrocortisone acetate,A01AC,Corticosteroids for local oral treatment
+DB14539,Hydrocortisone acetate,S01BA,"Corticosteroids, plain"
+DB14539,Hydrocortisone acetate,C05AA,Corticosteroids
+DB14539,Hydrocortisone acetate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14539,Hydrocortisone acetate,A07EA,Corticosteroids acting locally
+DB14539,Hydrocortisone acetate,H02AB,Glucocorticoids
+DB00860,Prednisolone,A07EA,Corticosteroids acting locally
+DB00860,Prednisolone,D07AA,"Corticosteroids, weak (group I)"
+DB00860,Prednisolone,S03BA,Corticosteroids
+DB00860,Prednisolone,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB00860,Prednisolone,D07XA,"Corticosteroids, weak, other combinations"
+DB00860,Prednisolone,S01BA,"Corticosteroids, plain"
+DB00860,Prednisolone,R01AD,Corticosteroids
+DB00860,Prednisolone,H02AB,Glucocorticoids
+DB00860,Prednisolone,A01AC,Corticosteroids for local oral treatment
+DB00860,Prednisolone,C05AA,Corticosteroids
+DB00860,Prednisolone,S02BA,Corticosteroids
+DB14541,Hydrocortisone cypionate,C05AA,Corticosteroids
+DB14541,Hydrocortisone cypionate,S02BA,Corticosteroids
+DB14541,Hydrocortisone cypionate,A07EA,Corticosteroids acting locally
+DB14541,Hydrocortisone cypionate,D07AA,"Corticosteroids, weak (group I)"
+DB14541,Hydrocortisone cypionate,S01BA,"Corticosteroids, plain"
+DB14541,Hydrocortisone cypionate,A01AC,Corticosteroids for local oral treatment
+DB14541,Hydrocortisone cypionate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14541,Hydrocortisone cypionate,H02AB,Glucocorticoids
+DB14541,Hydrocortisone cypionate,D07XA,"Corticosteroids, weak, other combinations"
+DB14544,Hydrocortisone valerate,D07XA,"Corticosteroids, weak, other combinations"
+DB14544,Hydrocortisone valerate,D07AA,"Corticosteroids, weak (group I)"
+DB14544,Hydrocortisone valerate,S01BA,"Corticosteroids, plain"
+DB14544,Hydrocortisone valerate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14544,Hydrocortisone valerate,C05AA,Corticosteroids
+DB14544,Hydrocortisone valerate,S02BA,Corticosteroids
+DB14544,Hydrocortisone valerate,H02AB,Glucocorticoids
+DB14544,Hydrocortisone valerate,A01AC,Corticosteroids for local oral treatment
+DB14544,Hydrocortisone valerate,A07EA,Corticosteroids acting locally
+DB14543,Hydrocortisone probutate,A07EA,Corticosteroids acting locally
+DB14543,Hydrocortisone probutate,H02AB,Glucocorticoids
+DB14543,Hydrocortisone probutate,D07XA,"Corticosteroids, weak, other combinations"
+DB14543,Hydrocortisone probutate,C05AA,Corticosteroids
+DB14543,Hydrocortisone probutate,S01BA,"Corticosteroids, plain"
+DB14543,Hydrocortisone probutate,A01AC,Corticosteroids for local oral treatment
+DB14543,Hydrocortisone probutate,D07AB,"Corticosteroids, moderately potent (group II)"
+DB14543,Hydrocortisone probutate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14543,Hydrocortisone probutate,S02BA,Corticosteroids
+DB14543,Hydrocortisone probutate,D07AA,"Corticosteroids, weak (group I)"
+DB06755,Beta carotene,A11CA,"Vitamin A, plain"
+DB06755,Beta carotene,D02BB,Protectives against UV-radiation for systemic use
+DB00162,Vitamin A,A11CA,"Vitamin A, plain"
+DB00162,Vitamin A,D10AD,Retinoids for topical use in acne
+DB00162,Vitamin A,S01XA,Other ophthalmologicals
+DB00162,Vitamin A,R01AX,Other nasal preparations
+DB15566,Prednisolone acetate,R01AD,Corticosteroids
+DB15566,Prednisolone acetate,D07XA,"Corticosteroids, weak, other combinations"
+DB15566,Prednisolone acetate,A01AC,Corticosteroids for local oral treatment
+DB15566,Prednisolone acetate,S01BA,"Corticosteroids, plain"
+DB15566,Prednisolone acetate,C05AA,Corticosteroids
+DB15566,Prednisolone acetate,A07EA,Corticosteroids acting locally
+DB15566,Prednisolone acetate,H02AB,Glucocorticoids
+DB15566,Prednisolone acetate,D07AA,"Corticosteroids, weak (group I)"
+DB15566,Prednisolone acetate,S02BA,Corticosteroids
+DB15566,Prednisolone acetate,S03BA,Corticosteroids
+DB15566,Prednisolone acetate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB00255,Diethylstilbestrol,G03CB,"Synthetic estrogens, plain"
+DB00255,Diethylstilbestrol,G03CC,"Estrogens, combinations with other drugs"
+DB00255,Diethylstilbestrol,L02AA,Estrogens
+DB14631,Prednisolone phosphate,H02AB,Glucocorticoids
+DB14631,Prednisolone phosphate,S02BA,Corticosteroids
+DB14631,Prednisolone phosphate,S03BA,Corticosteroids
+DB14631,Prednisolone phosphate,D07AA,"Corticosteroids, weak (group I)"
+DB14631,Prednisolone phosphate,S01BA,"Corticosteroids, plain"
+DB14631,Prednisolone phosphate,A01AC,Corticosteroids for local oral treatment
+DB14631,Prednisolone phosphate,C05AA,Corticosteroids
+DB14631,Prednisolone phosphate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14631,Prednisolone phosphate,R01AD,Corticosteroids
+DB14631,Prednisolone phosphate,A07EA,Corticosteroids acting locally
+DB14631,Prednisolone phosphate,D07XA,"Corticosteroids, weak, other combinations"
+DB00163,Vitamin E,A11HA,Other plain vitamin preparations
+DB00279,Liothyronine,H03AA,Thyroid hormones
+DB01093,Dimethyl sulfoxide,M02AX,Other topical products for joint and muscular pain
+DB01093,Dimethyl sulfoxide,G04BX,Other urologicals
+DB00451,Levothyroxine,H03AA,Thyroid hormones
+DB00861,Diflunisal,N02BA,Salicylic acid and derivatives
+DB00586,Diclofenac,S01BC,"Antiinflammatory agents, non-steroids"
+DB00586,Diclofenac,M01AB,Acetic acid derivatives and related substances
+DB00586,Diclofenac,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00586,Diclofenac,D11AX,Other dermatologicals
+DB02266,Flufenamic acid,M01AG,Fenamates
+DB00200,Hydroxocobalamin,V03AB,Antidotes
+DB00200,Hydroxocobalamin,B03BA,Vitamin B12 (cyanocobalamin and analogues)
+DB13751,Glycyrrhizic acid,A05BA,Liver therapy
+DB09270,Ubidecarenone,C01EB,Other cardiac preparations
+DB00523,Alitretinoin,L01XF,Retinoids for cancer treatment
+DB00523,Alitretinoin,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB00926,Etretinate,D05BB,Retinoids for treatment of psoriasis
+DB11182,Rose bengal,S01JA,Colouring agents
+DB00104,Octreotide,H01CB,Somatostatin and analogues
+DB00152,Thiamine,A11DA,"Vitamin B1, plain"
+DB00126,Ascorbic acid,A11GA,"Ascorbic acid (vitamin C), plain"
+DB00126,Ascorbic acid,S01XA,Other ophthalmologicals
+DB00126,Ascorbic acid,G01AD,Organic acids
+DB00165,Pyridoxine,A11HA,Other plain vitamin preparations
+DB00214,Torasemide,C03CA,"Sulfonamides, plain"
+DB00220,Nelfinavir,J05AE,Protease inhibitors
+DB00227,Lovastatin,C10BA,Combinations of various lipid modifying agents
+DB00227,Lovastatin,C10AA,HMG CoA reductase inhibitors
+DB00245,Benzatropine,N04AC,Ethers of tropine or tropine derivatives
+DB00228,Enflurane,N01AB,Halogenated hydrocarbons
+DB00238,Nevirapine,J05AG,Non-nucleoside reverse transcriptase inhibitors
+DB00238,Nevirapine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00252,Phenytoin,N03AB,Hydantoin derivatives
+DB00246,Ziprasidone,N05AE,Indole derivatives
+DB00264,Metoprolol,C07FB,Beta blocking agents and calcium channel blockers
+DB00264,Metoprolol,C07AB,"Beta blocking agents, selective"
+DB00274,Cefmetazole,J01DC,Second-generation cephalosporins
+DB00266,Dicoumarol,B01AA,Vitamin K antagonists
+DB00273,Topiramate,A08AA,Centrally acting antiobesity products
+DB00273,Topiramate,N03AX,Other antiepileptics
+DB00278,Argatroban,B01AE,Direct thrombin inhibitors
+DB00289,Atomoxetine,N06BA,Centrally acting sympathomimetics
+DB00286,Conjugated estrogens,G03CA,"Natural and semisynthetic estrogens, plain"
+DB00286,Conjugated estrogens,G03CC,"Estrogens, combinations with other drugs"
+DB00294,Etonogestrel,G03AC,Progestogens
+DB00304,Desogestrel,G03AC,Progestogens
+DB00304,Desogestrel,G03AB,"Progestogens and estrogens, sequential preparations"
+DB00304,Desogestrel,G03AA,"Progestogens and estrogens, fixed combinations"
+DB00295,Morphine,N02AA,Natural opium alkaloids
+DB00317,Gefitinib,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors
+DB00313,Valproic acid,N03AG,Fatty acid derivatives
+DB00310,Chlorthalidone,C03BA,"Sulfonamides, plain"
+DB00321,Amitriptyline,N06AA,Non-selective monoamine reuptake inhibitors
+DB00316,Acetaminophen,N02AJ,Opioids in combination with non-opioid analgesics
+DB00316,Acetaminophen,N02BE,Anilides
+DB00328,Indomethacin,S01BC,"Antiinflammatory agents, non-steroids"
+DB00328,Indomethacin,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00328,Indomethacin,C01EB,Other cardiac preparations
+DB00328,Indomethacin,M01AB,Acetic acid derivatives and related substances
+DB00332,Ipratropium,R03BB,Anticholinergics
+DB00332,Ipratropium,R01AX,Other nasal preparations
+DB00333,Methadone,N07BC,Drugs used in opioid dependence
+DB00327,Hydromorphone,N02AA,Natural opium alkaloids
+DB00335,Atenolol,C07FB,Beta blocking agents and calcium channel blockers
+DB00335,Atenolol,C07AB,"Beta blocking agents, selective"
+DB00334,Olanzapine,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB00412,Rosiglitazone,A10BD,Combinations of oral blood glucose lowering drugs
+DB00412,Rosiglitazone,A10BG,Thiazolidinediones
+DB00414,Acetohexamide,A10BB,Sulfonylureas
+DB00404,Alprazolam,N05BA,Benzodiazepine derivatives
+DB00343,Diltiazem,C08DB,Benzothiazepine derivatives
+DB00343,Diltiazem,C05AE,Muscle relaxants
+DB00421,Spironolactone,C03DA,Aldosterone antagonists
+DB00432,Trifluridine,S01AD,Antivirals
+DB00415,Ampicillin,J01CR,"Combinations of penicillins, incl. beta-lactamase inhibitors"
+DB00415,Ampicillin,J01CA,Penicillins with extended spectrum
+DB00415,Ampicillin,S01AA,Antibiotics
+DB00454,Meperidine,N02AB,Phenylpiperidine derivatives
+DB00459,Acitretin,D05BB,Retinoids for treatment of psoriasis
+DB00456,Cefalotin,J01DB,First-generation cephalosporins
+DB00458,Imipramine,N06AA,Non-selective monoamine reuptake inhibitors
+DB00461,Nabumetone,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB00472,Fluoxetine,N06AB,Selective serotonin reuptake inhibitors
+DB00490,Buspirone,N05BE,Azaspirodecanedione derivatives
+DB00476,Duloxetine,N06AX,Other antidepressants
+DB00477,Chlorpromazine,N05AA,Phenothiazines with aliphatic side-chain
+DB00481,Raloxifene,G03XC,Selective estrogen receptor modulators
+DB00495,Zidovudine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00495,Zidovudine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00500,Tolmetin,M01AB,Acetic acid derivatives and related substances
+DB00500,Tolmetin,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00497,Oxycodone,N02AA,Natural opium alkaloids
+DB00497,Oxycodone,N02AJ,Opioids in combination with non-opioid analgesics
+DB00503,Ritonavir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00503,Ritonavir,J05AP,Antivirals for treatment of HCV infections
+DB00503,Ritonavir,J05AE,Protease inhibitors
+DB00515,Cisplatin,L01XA,Platinum compounds
+DB00512,Vancomycin,A07AA,Antibiotics
+DB00512,Vancomycin,S01AA,Antibiotics
+DB00512,Vancomycin,J01XA,Glycopeptide antibacterials
+DB00530,Erlotinib,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors
+DB00544,Fluorouracil,L01BC,Pyrimidine analogues
+DB00540,Nortriptyline,N06AA,Non-selective monoamine reuptake inhibitors
+DB00554,Piroxicam,S01BC,"Antiinflammatory agents, non-steroids"
+DB00554,Piroxicam,M01AC,Oxicams
+DB00554,Piroxicam,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00537,Ciprofloxacin,S02AA,Antiinfectives
+DB00537,Ciprofloxacin,S03AA,Antiinfectives
+DB00537,Ciprofloxacin,J01MA,Fluoroquinolones
+DB00537,Ciprofloxacin,S01AE,Fluoroquinolones
+DB00555,Lamotrigine,N03AX,Other antiepileptics
+DB00557,Hydroxyzine,N05BB,Diphenylmethane derivatives
+DB00567,Cephalexin,J01DB,First-generation cephalosporins
+DB00573,Fenoprofen,M01AE,Propionic acid derivatives
+DB00576,Sulfamethizole,J01EB,Short-acting sulfonamides
+DB00576,Sulfamethizole,S01AB,Sulfonamides
+DB00576,Sulfamethizole,B05CA,Antiinfectives
+DB00576,Sulfamethizole,D06BA,Sulfonamides
+DB00571,Propranolol,C07AA,"Beta blocking agents, non-selective"
+DB00563,Methotrexate,L04AX,Other immunosuppressants
+DB00563,Methotrexate,L01BA,Folic acid analogues
+DB00575,Clonidine,S01EA,Sympathomimetics in glaucoma therapy
+DB00575,Clonidine,C02AC,Imidazoline receptor agonists
+DB00575,Clonidine,N02CX,Other antimigraine preparations
+DB00584,Enalapril,C09AA,"ACE inhibitors, plain"
+DB00595,Oxytetracycline,S01AA,Antibiotics
+DB00595,Oxytetracycline,G01AA,Antibiotics
+DB00595,Oxytetracycline,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00595,Oxytetracycline,J01AA,Tetracyclines
+DB00595,Oxytetracycline,D06AA,Tetracycline and derivatives
+DB00598,Labetalol,C07AG,Alpha and beta blocking agents
+DB00603,Medroxyprogesterone acetate,G03AA,"Progestogens and estrogens, fixed combinations"
+DB00603,Medroxyprogesterone acetate,L02AB,Progestogens
+DB00603,Medroxyprogesterone acetate,G03AC,Progestogens
+DB00603,Medroxyprogesterone acetate,G03DA,Pregnen (4) derivatives
+DB00605,Sulindac,M01AB,Acetic acid derivatives and related substances
+DB00607,Nafcillin,J01CF,Beta-lactamase resistant penicillins
+DB00608,Chloroquine,P01BB,Biguanides
+DB00608,Chloroquine,P01BA,Aminoquinolines
+DB00619,Imatinib,L01EA,BCR-ABL tyrosine kinase inhibitors
+DB00625,Efavirenz,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00625,Efavirenz,J05AG,Non-nucleoside reverse transcriptase inhibitors
+DB00649,Stavudine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00649,Stavudine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00655,Estrone,G03CA,"Natural and semisynthetic estrogens, plain"
+DB00655,Estrone,G03CC,"Estrogens, combinations with other drugs"
+DB00624,Testosterone,G03BA,3-oxoandrosten (4) derivatives
+DB00624,Testosterone,G03EA,Androgens and estrogens
+DB00677,Isoflurophate,S01EB,Parasympathomimetics
+DB00675,Tamoxifen,L02BA,Anti-estrogens
+DB00661,Verapamil,C09BB,ACE inhibitors and calcium channel blockers
+DB00661,Verapamil,C08DA,Phenylalkylamine derivatives
+DB00678,Losartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB00682,Warfarin,B01AA,Vitamin K antagonists
+DB00695,Furosemide,C03CB,Sulfonamides and potassium in combination
+DB00695,Furosemide,C03CA,"Sulfonamides, plain"
+DB00709,Lamivudine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00709,Lamivudine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00714,Apomorphine,N04BC,Dopamine agonists
+DB00714,Apomorphine,G04BE,Drugs used in erectile dysfunction
+DB00712,Flurbiprofen,S01BC,"Antiinflammatory agents, non-steroids"
+DB00712,Flurbiprofen,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00712,Flurbiprofen,M01AE,Propionic acid derivatives
+DB00712,Flurbiprofen,R02AX,Other throat preparations
+DB00731,Nateglinide,A10BX,"Other blood glucose lowering drugs, excl. insulins"
+DB00734,Risperidone,N05AX,Other antipsychotics
+DB00737,Meclizine,R06AE,Piperazine derivatives
+DB00749,Etodolac,M01AB,Acetic acid derivatives and related substances
+DB00753,Isoflurane,N01AB,Halogenated hydrocarbons
+DB00768,Olopatadine,S01GX,Other antiallergics
+DB00768,Olopatadine,R01AC,"Antiallergic agents, excl. corticosteroids"
+DB00755,Tretinoin,L01XF,Retinoids for cancer treatment
+DB00755,Tretinoin,D10AD,Retinoids for topical use in acne
+DB00774,Hydroflumethiazide,C03AA,"Thiazides, plain"
+DB00759,Tetracycline,J01RA,Combinations of antibacterials
+DB00759,Tetracycline,S02AA,Antiinfectives
+DB00759,Tetracycline,D06AA,Tetracycline and derivatives
+DB00759,Tetracycline,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00759,Tetracycline,J01AA,Tetracyclines
+DB00759,Tetracycline,S01AA,Antibiotics
+DB00759,Tetracycline,S03AA,Antiinfectives
+DB00759,Tetracycline,A02BD,Combinations for eradication of Helicobacter pylori
+DB00762,Irinotecan,L01CE,Topoisomerase 1 (TOP1) inhibitors
+DB00776,Oxcarbazepine,N03AF,Carboxamide derivatives
+DB00784,Mefenamic acid,M01AG,Fenamates
+DB00788,Naproxen,M01AE,Propionic acid derivatives
+DB00788,Naproxen,N02CC,Selective serotonin (5HT1) agonists
+DB00788,Naproxen,G02CC,Antiinflammatory products for vaginal administration
+DB00788,Naproxen,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00787,Acyclovir,S01AD,Antivirals
+DB00787,Acyclovir,D06BB,Antivirals
+DB00787,Acyclovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB00802,Alfentanil,N01AH,Opioid anesthetics
+DB00783,Estradiol,G03CA,"Natural and semisynthetic estrogens, plain"
+DB00783,Estradiol,G03AB,"Progestogens and estrogens, sequential preparations"
+DB00783,Estradiol,G03AA,"Progestogens and estrogens, fixed combinations"
+DB00808,Indapamide,C03BA,"Sulfonamides, plain"
+DB00814,Meloxicam,M01AC,Oxicams
+DB00814,Meloxicam,N01BB,Amides
+DB00813,Fentanyl,N01AH,Opioid anesthetics
+DB00813,Fentanyl,N02AB,Phenylpiperidine derivatives
+DB00818,Propofol,N01AX,Other general anesthetics
+DB00845,Clofazimine,J04BA,Drugs for treatment of lepra
+DB00842,Oxazepam,N05BA,Benzodiazepine derivatives
+DB00847,Cysteamine,A16AA,Amino acids and derivatives
+DB00847,Cysteamine,S01XA,Other ophthalmologicals
+DB00829,Diazepam,N05BA,Benzodiazepine derivatives
+DB00857,Terbinafine,D01AE,Other antifungals for topical use
+DB00857,Terbinafine,D01BA,Antifungals for systemic use
+DB00852,Pseudoephedrine,R01BA,Sympathomimetics
+DB00864,Tacrolimus,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB00864,Tacrolimus,L04AD,Calcineurin inhibitors
+DB00870,Suprofen,M01AE,Propionic acid derivatives
+DB00879,Emtricitabine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00879,Emtricitabine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00881,Quinapril,C09AA,"ACE inhibitors, plain"
+DB00878,Chlorhexidine,S02AA,Antiinfectives
+DB00878,Chlorhexidine,R02AA,Antiseptics
+DB00878,Chlorhexidine,D09AA,Medicated dressings with antiinfectives
+DB00878,Chlorhexidine,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00878,Chlorhexidine,S03AA,Antiinfectives
+DB00878,Chlorhexidine,S01AX,Other antiinfectives
+DB00878,Chlorhexidine,D08AC,Biguanides and amidines
+DB00878,Chlorhexidine,B05CA,Antiinfectives
+DB00900,Didanosine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00924,Cyclobenzaprine,M03BX,Other centrally acting agents
+DB00912,Repaglinide,A10BD,Combinations of oral blood glucose lowering drugs
+DB00912,Repaglinide,A10BX,"Other blood glucose lowering drugs, excl. insulins"
+DB00908,Quinidine,C01BA,"Antiarrhythmics, class Ia"
+DB00931,Metacycline,J01AA,Tetracyclines
+DB00943,Zalcitabine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00938,Salmeterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB00938,Salmeterol,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB00946,Phenprocoumon,B01AA,Vitamin K antagonists
+DB00950,Fexofenadine,R06AX,Other antihistamines for systemic use
+DB00951,Isoniazid,J04AM,Combinations of drugs for treatment of tuberculosis
+DB00951,Isoniazid,J04AC,Hydrazides
+DB00936,Salicylic acid,D01AE,Other antifungals for topical use
+DB00936,Salicylic acid,S01BC,"Antiinflammatory agents, non-steroids"
+DB00936,Salicylic acid,N02BA,Salicylic acid and derivatives
+DB00957,Norgestimate,G03AB,"Progestogens and estrogens, sequential preparations"
+DB00957,Norgestimate,G03AA,"Progestogens and estrogens, fixed combinations"
+DB00982,Isotretinoin,D10AD,Retinoids for topical use in acne
+DB00982,Isotretinoin,D10BA,Retinoids for treatment of acne
+DB00993,Azathioprine,L04AX,Other immunosuppressants
+DB00983,Formoterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB00983,Formoterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB00983,Formoterol,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB00995,Auranofin,M01CB,Gold preparations
+DB00959,Methylprednisolone,D07AC,"Corticosteroids, potent (group III)"
+DB00959,Methylprednisolone,D07AA,"Corticosteroids, weak (group I)"
+DB00959,Methylprednisolone,H02AB,Glucocorticoids
+DB00959,Methylprednisolone,D10AA,"Corticosteroids, combinations for treatment of acne"
+DB01006,Letrozole,L02BG,Aromatase inhibitors
+DB00997,Doxorubicin,L01DB,Anthracyclines and related substances
+DB01009,Ketoprofen,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB01009,Ketoprofen,M01AE,Propionic acid derivatives
+DB01015,Sulfamethoxazole,J01EC,Intermediate-acting sulfonamides
+DB01015,Sulfamethoxazole,J01EE,"Combinations of sulfonamides and trimethoprim, incl. derivatives"
+DB01016,Glyburide,A10BB,Sulfonylureas
+DB01029,Irbesartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB00999,Hydrochlorothiazide,C09XA,Renin-inhibitors
+DB00999,Hydrochlorothiazide,C09DX,"Angiotensin II receptor blockers (ARBs), other combinations"
+DB00999,Hydrochlorothiazide,C03AA,"Thiazides, plain"
+DB01026,Ketoconazole,J02AB,Imidazole derivatives
+DB01026,Ketoconazole,H02CA,Anticorticosteroids
+DB01026,Ketoconazole,G01AF,Imidazole derivatives
+DB01026,Ketoconazole,D01AC,Imidazole and triazole derivatives
+DB01032,Probenecid,M04AC,Preparations with no effect on uric acid metabolism
+DB01032,Probenecid,M04AB,Preparations increasing uric acid excretion
+DB01032,Probenecid,J01DI,Other cephalosporins and penems
+DB01039,Fenofibrate,C10BA,Combinations of various lipid modifying agents
+DB01039,Fenofibrate,C10AB,Fibrates
+DB01044,Gatifloxacin,J01MA,Fluoroquinolones
+DB01044,Gatifloxacin,S01AE,Fluoroquinolones
+DB01045,Rifampicin,J04AM,Combinations of drugs for treatment of tuberculosis
+DB01045,Rifampicin,J04AB,Antibiotics
+DB01056,Tocainide,C01BB,"Antiarrhythmics, class Ib"
+DB01053,Benzylpenicillin,S01AA,Antibiotics
+DB01053,Benzylpenicillin,J01CE,Beta-lactamase sensitive penicillins
+DB01057,Echothiophate,S01EB,Parasympathomimetics
+DB01050,Ibuprofen,M01AE,Propionic acid derivatives
+DB01050,Ibuprofen,N02AJ,Opioids in combination with non-opioid analgesics
+DB01050,Ibuprofen,C01EB,Other cardiac preparations
+DB01050,Ibuprofen,G02CC,Antiinflammatory products for vaginal administration
+DB01050,Ibuprofen,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB01050,Ibuprofen,R02AX,Other throat preparations
+DB01067,Glipizide,A10BB,Sulfonylureas
+DB01060,Amoxicillin,A02BD,Combinations for eradication of Helicobacter pylori
+DB01060,Amoxicillin,J01CA,Penicillins with extended spectrum
+DB01062,Oxybutynin,G04BD,Drugs for urinary frequency and incontinence
+DB01068,Clonazepam,N03AE,Benzodiazepine derivatives
+DB01098,Rosuvastatin,C10BA,Combinations of various lipid modifying agents
+DB01098,Rosuvastatin,C10AA,HMG CoA reductase inhibitors
+DB01069,Promethazine,R06AD,Phenothiazine derivatives
+DB01069,Promethazine,D04AA,Antihistamines for topical use
+DB01072,Atazanavir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB01072,Atazanavir,J05AE,Protease inhibitors
+DB01076,Atorvastatin,C10BA,Combinations of various lipid modifying agents
+DB01076,Atorvastatin,C10AA,HMG CoA reductase inhibitors
+DB01076,Atorvastatin,C10BX,Lipid modifying agents in combination with other drugs
+DB01104,Sertraline,N06AB,Selective serotonin reuptake inhibitors
+DB01110,Miconazole,J02AB,Imidazole derivatives
+DB01110,Miconazole,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB01110,Miconazole,A07AC,Imidazole derivatives
+DB01110,Miconazole,S02AA,Antiinfectives
+DB01110,Miconazole,D01AC,Imidazole and triazole derivatives
+DB01110,Miconazole,G01AF,Imidazole derivatives
+DB01115,Nifedipine,C07FB,Beta blocking agents and calcium channel blockers
+DB01115,Nifedipine,C08CA,Dihydropyridine derivatives
+DB01118,Amiodarone,C01BD,"Antiarrhythmics, class III"
+DB01120,Gliclazide,A10BB,Sulfonylureas
+DB01124,Tolbutamide,V04CA,Tests for diabetes
+DB01124,Tolbutamide,A10BB,Sulfonylureas
+DB01126,Dutasteride,G04CB,Testosterone-5-alpha reductase inhibitors
+DB01126,Dutasteride,G04CA,Alpha-adrenoreceptor antagonists
+DB01132,Pioglitazone,A10BG,Thiazolidinediones
+DB01132,Pioglitazone,A10BD,Combinations of oral blood glucose lowering drugs
+DB01133,Tiludronic acid,M05BA,Bisphosphonates
+DB01136,Carvedilol,C07AG,Alpha and beta blocking agents
+DB01142,Doxepin,N06AA,Non-selective monoamine reuptake inhibitors
+DB01142,Doxepin,D04AX,Other antipruritics
+DB01137,Levofloxacin,J01MA,Fluoroquinolones
+DB01137,Levofloxacin,S01AE,Fluoroquinolones
+DB01159,Halothane,N01AB,Halogenated hydrocarbons
+DB01183,Naloxone,N02AD,Benzomorphan derivatives
+DB01183,Naloxone,N02AX,Other opioids
+DB01183,Naloxone,V03AB,Antidotes
+DB01183,Naloxone,A06AH,Peripheral opioid receptor antagonists
+DB01183,Naloxone,N02AA,Natural opium alkaloids
+DB01169,Arsenic trioxide,L01XX,Other antineoplastic agents
+DB01147,Cloxacillin,J01CF,Beta-lactamase resistant penicillins
+DB01195,Flecainide,C01BC,"Antiarrhythmics, class Ic"
+DB01197,Captopril,C09AA,"ACE inhibitors, plain"
+DB01232,Saquinavir,J05AE,Protease inhibitors
+DB01212,Ceftriaxone,J01DD,Third-generation cephalosporins
+DB01235,Levodopa,N04BA,Dopa and dopa derivatives
+DB01189,Desflurane,N01AB,Halogenated hydrocarbons
+DB01236,Sevoflurane,N01AB,Halogenated hydrocarbons
+DB01241,Gemfibrozil,C10AB,Fibrates
+DB01238,Aripiprazole,N05AX,Other antipsychotics
+DB01234,Dexamethasone,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB01234,Dexamethasone,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB01234,Dexamethasone,D10AA,"Corticosteroids, combinations for treatment of acne"
+DB01234,Dexamethasone,R01AD,Corticosteroids
+DB01234,Dexamethasone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB01234,Dexamethasone,A01AC,Corticosteroids for local oral treatment
+DB01234,Dexamethasone,C05AA,Corticosteroids
+DB01234,Dexamethasone,S02BA,Corticosteroids
+DB01234,Dexamethasone,H02AB,Glucocorticoids
+DB01234,Dexamethasone,S03BA,Corticosteroids
+DB01234,Dexamethasone,S01BA,"Corticosteroids, plain"
+DB01275,Hydralazine,C02DB,Hydrazinophthalazine derivatives
+DB01242,Clomipramine,N06AA,Non-selective monoamine reuptake inhibitors
+DB01264,Darunavir,J05AE,Protease inhibitors
+DB01264,Darunavir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB01276,Exenatide,A10BJ,Glucagon-like peptide-1 (GLP-1) analogues
+DB01320,Fosphenytoin,N03AB,Hydantoin derivatives
+DB01324,Polythiazide,C03AA,"Thiazides, plain"
+DB01307,Insulin detemir,A10AE,"Insulins and analogues for injection, long-acting"
+DB01327,Cefazolin,J01DB,First-generation cephalosporins
+DB01328,Cefonicid,J01DC,Second-generation cephalosporins
+DB01329,Cefoperazone,J01DD,Third-generation cephalosporins
+DB01330,Cefotetan,J01DC,Second-generation cephalosporins
+DB01394,Colchicine,M04AC,Preparations with no effect on uric acid metabolism
+DB01396,Digitoxin,C01AA,Digitalis glycosides
+DB01364,Ephedrine,S01FB,Sympathomimetics excl. antiglaucoma preparations
+DB01364,Ephedrine,C01CA,Adrenergic and dopaminergic agents
+DB01364,Ephedrine,R01AB,"Sympathomimetics, combinations excl. corticosteroids"
+DB01364,Ephedrine,R01AA,"Sympathomimetics, plain"
+DB01364,Ephedrine,R03CA,Alpha- and beta-adrenoreceptor agonists
+DB01420,Testosterone propionate,G03BA,3-oxoandrosten (4) derivatives
+DB01418,Acenocoumarol,B01AA,Vitamin K antagonists
+DB01582,Sulfamethazine,J01EB,Short-acting sulfonamides
+DB01581,Sulfamerazine,D06BA,Sulfonamides
+DB01581,Sulfamerazine,J01EE,"Combinations of sulfonamides and trimethoprim, incl. derivatives"
+DB01581,Sulfamerazine,J01ED,Long-acting sulfonamides
+DB01587,Ketazolam,N05BA,Benzodiazepine derivatives
+DB01601,Lopinavir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB01622,Thioproperazine,N05AB,Phenothiazines with piperazine structure
+DB01614,Acepromazine,N05AA,Phenothiazines with aliphatic side-chain
+DB01621,Pipotiazine,N05AC,Phenothiazines with piperidine structure
+DB01611,Hydroxychloroquine,P01BA,Aminoquinolines
+DB01623,Thiothixene,N05AF,Thioxanthene derivatives
+DB03585,Oxyphenbutazone,S01BC,"Antiinflammatory agents, non-steroids"
+DB03585,Oxyphenbutazone,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB03585,Oxyphenbutazone,M01AA,Butylpyrazolidines
+DB04711,Iodipamide,V08AC,"Watersoluble, hepatotropic X-ray contrast media"
+DB04828,Zomepirac,M01AB,Acetic acid derivatives and related substances
+DB04816,Dantron,A06AB,Contact laxatives
+DB04855,Dronedarone,C01BD,"Antiarrhythmics, class III"
+DB04951,Pirfenidone,L04AX,Other immunosuppressants
+DB04861,Nebivolol,C07AB,"Beta blocking agents, selective"
+DB04861,Nebivolol,C09DX,"Angiotensin II receptor blockers (ARBs), other combinations"
+DB04911,Oritavancin,J01XA,Glycopeptide antibacterials
+DB05294,Vandetanib,L01EX,Other protein kinase inhibitors
+DB05521,Telaprevir,J05AP,Antivirals for treatment of HCV infections
+DB05382,Iodine,D08AG,Iodine products
+DB05812,Abiraterone,L02BX,Other hormone antagonists and related agents
+DB05812,Abiraterone,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors
+DB06119,Cenobamate,N03AX,Other antiepileptics
+DB06201,Rufinamide,N03AF,Carboxamide derivatives
+DB06209,Prasugrel,B01AC,Platelet aggregation inhibitors excl. heparin
+DB06216,Asenapine,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB06282,Levocetirizine,R06AE,Piperazine derivatives
+DB06412,Oxymetholone,A14AA,Androstan derivatives
+DB06290,Simeprevir,J05AP,Antivirals for treatment of HCV infections
+DB06480,Prucalopride,A06AX,Other drugs for constipation
+DB06705,Gadofosveset trisodium,V08CA,Paramagnetic contrast media
+DB06655,Liraglutide,A10BJ,Glucagon-like peptide-1 (GLP-1) analogues
+DB06655,Liraglutide,A10AE,"Insulins and analogues for injection, long-acting"
+DB06796,Mangafodipir,V08CA,Paramagnetic contrast media
+DB06710,Methyltestosterone,G03EK,Androgens and female sex hormones in combination with other drugs
+DB06710,Methyltestosterone,G03BA,3-oxoandrosten (4) derivatives
+DB07402,Azapropazone,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB07565,Chloramphenicol succinate,D06AX,Other antibiotics for topical use
+DB07565,Chloramphenicol succinate,J01BA,Amphenicols
+DB07565,Chloramphenicol succinate,S01AA,Antibiotics
+DB07565,Chloramphenicol succinate,S02AA,Antiinfectives
+DB07565,Chloramphenicol succinate,D10AF,Antiinfectives for treatment of acne
+DB07565,Chloramphenicol succinate,G01AA,Antibiotics
+DB07565,Chloramphenicol succinate,S03AA,Antiinfectives
+DB08828,Vismodegib,L01XJ,Hedgehog pathway inhibitors
+DB08860,Pitavastatin,C10AA,HMG CoA reductase inhibitors
+DB08816,Ticagrelor,B01AC,Platelet aggregation inhibitors excl. heparin
+DB08820,Ivacaftor,R07AX,Other respiratory system products
+DB08814,Triflusal,B01AC,Platelet aggregation inhibitors excl. heparin
+DB08864,Rilpivirine,J05AG,Non-nucleoside reverse transcriptase inhibitors
+DB08864,Rilpivirine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB08867,Ulipristal,G03AD,Emergency contraceptives
+DB08867,Ulipristal,G03XB,Progesterone receptor modulators
+DB08881,Vemurafenib,L01EC,B-Raf serine-threonine kinase (BRAF) inhibitors
+DB09053,Ibrutinib,L01EL,Bruton's tyrosine kinase (BTK) inhibitors
+DB08932,Macitentan,C02KX,Antihypertensives for pulmonary arterial hypertension
+DB08893,Mirabegron,G04BD,Drugs for urinary frequency and incontinence
+DB08895,Tofacitinib,L04AF,Janus-associated kinase (JAK) inhibitors
+DB08899,Enzalutamide,L02BB,Anti-androgens
+DB08931,Riociguat,C02KX,Antihypertensives for pulmonary arterial hypertension
+DB09079,Nintedanib,L01EX,Other protein kinase inhibitors
+DB09073,Palbociclib,L01EF,Cyclin-dependent kinase (CDK) inhibitors
+DB09093,Chlortetracycline,J01AA,Tetracyclines
+DB09093,Chlortetracycline,S01AA,Antibiotics
+DB09093,Chlortetracycline,D06AA,Tetracycline and derivatives
+DB09093,Chlortetracycline,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB09236,Lacidipine,C08CA,Dihydropyridine derivatives
+DB09237,Levamlodipine,C08CA,Dihydropyridine derivatives
+DB09274,Artesunate,P01BE,"Artemisinin and derivatives, plain"
+DB09280,Lumacaftor,R07AX,Other respiratory system products
+DB09241,Methylene blue,V03AB,Antidotes
+DB09241,Methylene blue,V04CG,Tests for gastric secretion
+DB09299,Tenofovir alafenamide,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB09299,Tenofovir alafenamide,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB09383,Meprednisone,H02AB,Glucocorticoids
+DB09418,Potassium perchlorate,H03BC,Perchlorates
+DB09564,Insulin degludec,A10AE,"Insulins and analogues for injection, long-acting"
+DB11093,Calcium citrate,A12AA,Calcium
+DB11130,Opium,N02AA,Natural opium alkaloids
+DB11130,Opium,A07DA,Antipropulsives
+DB09526,Hydroquinone,D11AX,Other dermatologicals
+DB11590,Thimerosal,D08AK,Mercurial products
+DB11348,Calcium Phosphate,A12AA,Calcium
+DB11575,Grazoprevir,J05AP,Antivirals for treatment of HCV infections
+DB11642,Pitolisant,N07XX,Other nervous system drugs
+DB11677,Triheptanoin,A16AX,Various alimentary tract and metabolism products
+DB11703,Acalabrutinib,L01EL,Bruton's tyrosine kinase (BTK) inhibitors
+DB11689,Selumetinib,L01EE,Mitogen-activated protein kinase (MEK) inhibitors
+DB11757,Istradefylline,N04CX,Other antiparkinson drugs
+DB11796,Fostemsavir,J05AX,Other antivirals
+DB11820,Nifurtimox,P01CC,Nitrofuran derivatives
+DB11828,Neratinib,L01EH,Human epidermal growth factor receptor 2 (HER2) tyrosine kinase inhibitors
+DB11827,Ertugliflozin,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors
+DB11827,Ertugliflozin,A10BD,Combinations of oral blood glucose lowering drugs
+DB11853,Relugolix,L02BX,Other hormone antagonists and related agents
+DB11963,Dacomitinib,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors
+DB11943,Delafloxacin,J01MA,Fluoroquinolones
+DB11855,Revefenacin,R03BB,Anticholinergics
+DB11978,Glasdegib,L01XJ,Hedgehog pathway inhibitors
+DB12404,Remimazolam,N05CD,Benzodiazepine derivatives
+DB12141,Gilteritinib,L01EX,Other protein kinase inhibitors
+DB12001,Abemaciclib,L01EF,Cyclin-dependent kinase (CDK) inhibitors
+DB12455,Omadacycline,J01AA,Tetracyclines
+DB12674,Lurbinectedin,L01XX,Other antineoplastic agents
+DB12483,Copanlisib,L01EM,Phosphatidylinositol-3-kinase (Pi3K) inhibitors
+DB12941,Darolutamide,L02BB,Anti-androgens
+DB12978,Pexidartinib,L01EX,Other protein kinase inhibitors
+DB13421,Edoxudine,D06BB,Antivirals
+DB13943,Testosterone cypionate,G03BA,3-oxoandrosten (4) derivatives
+DB13928,Semaglutide,A10BJ,Glucagon-like peptide-1 (GLP-1) analogues
+DB13944,Testosterone enanthate,G03BA,3-oxoandrosten (4) derivatives
+DB13946,Testosterone undecanoate,G03BA,3-oxoandrosten (4) derivatives
+DB13952,Estradiol acetate,G03CA,"Natural and semisynthetic estrogens, plain"
+DB13954,Estradiol cypionate,G03CA,"Natural and semisynthetic estrogens, plain"
+DB13954,Estradiol cypionate,G03AA,"Progestogens and estrogens, fixed combinations"
+DB13956,Estradiol valerate,G03AB,"Progestogens and estrogens, sequential preparations"
+DB13956,Estradiol valerate,G03CA,"Natural and semisynthetic estrogens, plain"
+DB13956,Estradiol valerate,G03AA,"Progestogens and estrogens, fixed combinations"
+DB14517,Aluminium phosphate,A02AB,Aluminium compounds
+DB14533,Zinc chloride,B05XA,Electrolyte solutions
+DB14582,Patisiran,N07XX,Other nervous system drugs
+DB14649,Dexamethasone acetate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB14649,Dexamethasone acetate,S03BA,Corticosteroids
+DB14649,Dexamethasone acetate,R01AD,Corticosteroids
+DB14649,Dexamethasone acetate,D07AB,"Corticosteroids, moderately potent (group II)"
+DB14649,Dexamethasone acetate,A01AC,Corticosteroids for local oral treatment
+DB14649,Dexamethasone acetate,D10AA,"Corticosteroids, combinations for treatment of acne"
+DB14649,Dexamethasone acetate,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB14649,Dexamethasone acetate,C05AA,Corticosteroids
+DB14649,Dexamethasone acetate,H02AB,Glucocorticoids
+DB14649,Dexamethasone acetate,S02BA,Corticosteroids
+DB14649,Dexamethasone acetate,S01BA,"Corticosteroids, plain"
+DB14840,Ripretinib,L01EX,Other protein kinase inhibitors
+DB14879,Cefiderocol,J01DI,Other cephalosporins and penems
+DB15093,Somapacitan,H01AC,Somatropin and somatropin agonists
+DB15305,Risdiplam,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB15444,Elexacaftor,R07AX,Other respiratory system products
+DB15690,Fluoroestradiol F-18,G03CA,"Natural and semisynthetic estrogens, plain"
+DB00059,Pegaspargase,L01XX,Other antineoplastic agents
+DB00322,Floxuridine,L01BC,Pyrimidine analogues
+DB00532,Mephenytoin,N03AB,Hydantoin derivatives
+DB00636,Clofibrate,C10AB,Fibrates
+DB00627,Niacin,C10BA,Combinations of various lipid modifying agents
+DB00627,Niacin,C10AD,Nicotinic acid and derivatives
+DB00627,Niacin,C04AC,Nicotinic acid and derivatives
+DB00754,Ethotoin,N03AB,Hydantoin derivatives
+DB00939,Meclofenamic acid,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00939,Meclofenamic acid,M01AG,Fenamates
+DB01219,Dantrolene,M03CA,Dantrolene and derivatives
+DB01109,Heparin,B01AB,Heparin group
+DB01109,Heparin,C05BA,Heparins or heparinoids for topical use
+DB01109,Heparin,S01XA,Other ophthalmologicals
+DB01452,Diamorphine,N07BC,Drugs used in opioid dependence
+DB08886,Asparaginase Erwinia chrysanthemi,L01XX,Other antineoplastic agents
+DB09256,Tegafur,L01BC,Pyrimidine analogues
+DB08984,Etofenamate,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB14001,alpha-Tocopherol succinate,A11HA,Other plain vitamin preparations
+DB01185,Fluoxymesterone,G03BA,3-oxoandrosten (4) derivatives
+DB01406,Danazol,G03XA,Antigonadotropins and similar agents
+DB00280,Disopyramide,C01BA,"Antiarrhythmics, class Ia"
+DB00243,Ranolazine,C01EB,Other cardiac preparations
+DB00457,Prazosin,C02CA,Alpha-adrenoreceptor antagonists
+DB00543,Amoxapine,N06AA,Non-selective monoamine reuptake inhibitors
+DB00706,Tamsulosin,G04CA,Alpha-adrenoreceptor antagonists
+DB00934,Maprotiline,N06AA,Non-selective monoamine reuptake inhibitors
+DB01233,Metoclopramide,A03FA,Propulsives
+DB01151,Desipramine,N06AA,Non-selective monoamine reuptake inhibitors
+DB01426,Ajmaline,C01BA,"Antiarrhythmics, class Ia"
+DB01156,Bupropion,N06AX,Other antidepressants
+DB01156,Bupropion,A08AA,Centrally acting antiobesity products
+DB01190,Clindamycin,J01FF,Lincosamides
+DB01190,Clindamycin,D10AF,Antiinfectives for treatment of acne
+DB01190,Clindamycin,G01AA,Antibiotics
+DB01359,Penbutolol,C07AA,"Beta blocking agents, non-selective"
+DB01429,Aprindine,C01BB,"Antiarrhythmics, class Ib"
+DB04821,Nomifensine,N06AX,Other antidepressants
+DB08907,Canagliflozin,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors
+DB08907,Canagliflozin,A10BD,Combinations of oral blood glucose lowering drugs
+DB01277,Mecasermin,H01AC,Somatropin and somatropin agonists
+DB00292,Etomidate,N01AX,Other general anesthetics
+DB00153,Ergocalciferol,A11CC,Vitamin D and analogues
+DB00136,Calcitriol,A11CC,Vitamin D and analogues
+DB00136,Calcitriol,D05AX,Other antipsoriatics for topical use
+DB01436,Alfacalcidol,A11CC,Vitamin D and analogues
+DB00169,Cholecalciferol,A11CC,Vitamin D and analogues
+DB01138,Sulfinpyrazone,M04AB,Preparations increasing uric acid excretion
+DB09555,Dexchlorpheniramine maleate,R06AB,Substituted alkylamines
+DB00409,Remoxipride,N05AL,Benzamides
+DB00507,Nitazoxanide,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB01591,Solifenacin,G04BD,Drugs for urinary frequency and incontinence
+DB00907,Cocaine,R02AD,"Anesthetics, local"
+DB00907,Cocaine,N01BC,Esters of benzoic acid
+DB00907,Cocaine,S01HA,Local anesthetics
+DB00907,Cocaine,S02DA,Analgesics and anesthetics
+DB11118,Ammonia,V09GX,Other cardiovascular system diagnostic radiopharmaceuticals
+DB02659,Cholic Acid,A05AA,Bile acids and derivatives
+DB01203,Nadolol,C07AA,"Beta blocking agents, non-selective"
+DB01020,Isosorbide mononitrate,C01DA,Organic nitrates
+DB00898,Ethanol,V03AZ,Nerve depressants
+DB00898,Ethanol,D08AX,Other antiseptics and disinfectants
+DB00898,Ethanol,V03AB,Antidotes
+DB12612,Ozanimod,L04AE,Sphingosine-1-phosphate (S1P) receptor modulators
+DB13749,Magnesium gluconate,A12CC,Magnesium
+DB00145,Glycine,B05CX,Other irrigating solutions
+DB13151,Anti-inhibitor coagulant complex,B02BD,Blood coagulation factors
+DB13884,Albutrepenonacog alfa,B02BD,Blood coagulation factors
+DB00471,Montelukast,R03DC,Leukotriene receptor antagonists
+DB00250,Dapsone,J04BA,Drugs for treatment of lepra
+DB00250,Dapsone,D10AX,Other anti-acne preparations for topical use
+DB00549,Zafirlukast,R03DC,Leukotriene receptor antagonists
+DB00035,Desmopressin,H01BA,Vasopressin and analogues
+DB00582,Voriconazole,J02AC,Triazole and tetrazole derivatives
+DB00672,Chlorpropamide,A10BB,Sulfonylureas
+DB00533,Rofecoxib,M01AH,Coxibs
+DB00216,Eletriptan,N02CC,Selective serotonin (5HT1) agonists
+DB00773,Etoposide,L01CB,Podophyllotoxin derivatives
+DB00470,Dronabinol,A04AD,Other antiemetics
+DB00796,Candesartan cilexetil,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB01181,Ifosfamide,L01AA,Nitrogen mustard analogues
+DB01041,Thalidomide,L04AX,Other immunosuppressants
+DB01198,Zopiclone,N05CF,Benzodiazepine related drugs
+DB01221,Ketamine,N01AX,Other general anesthetics
+DB01075,Diphenhydramine,M01AE,Propionic acid derivatives
+DB01075,Diphenhydramine,D04AA,Antihistamines for topical use
+DB01075,Diphenhydramine,R06AA,Aminoalkyl ethers
+DB01355,Hexobarbital,N05CA,"Barbiturates, plain"
+DB01355,Hexobarbital,N01AF,"Barbiturates, plain"
+DB05109,Trabectedin,L01CX,Other plant alkaloids and natural products
+DB00025,"Antihemophilic factor, human recombinant",B02BD,Blood coagulation factors
+DB12364,Betrixaban,B01AF,Direct factor Xa inhibitors
+DB09214,Dexketoprofen,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB09214,Dexketoprofen,M01AE,Propionic acid derivatives
+DB13919,Candesartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB13998,Lonoctocog alfa,B02BD,Blood coagulation factors
+DB01708,Prasterone,A14AA,Androstan derivatives
+DB01708,Prasterone,G03XX,Other sex hormones and modulators of the genital system
+DB09070,Tibolone,G03CX,Other estrogens
+DB00352,Tioguanine,L01BB,Purine analogues
+DB01285,Corticotropin,H01AA,ACTH
+DB06077,Lumateperone,N05AD,Butyrophenone derivatives
+DB00435,Nitric Oxide,R07AX,Other respiratory system products
+DB01612,Amyl Nitrite,V03AB,Antidotes
+DB00727,Nitroglycerin,C05AE,Muscle relaxants
+DB00727,Nitroglycerin,C01DA,Organic nitrates
+DB00150,Tryptophan,N06AX,Other antidepressants
+DB06770,Benzyl alcohol,P03AX,"Other ectoparasiticides, incl. scabicides"
+DB06154,Pentaerythritol tetranitrate,C01DA,Organic nitrates
+DB06154,Pentaerythritol tetranitrate,A06AD,Osmotically acting laxatives
+DB09117,Paraldehyde,N05CC,Aldehydes and derivatives
+DB00550,Propylthiouracil,H03BA,Thiouracils
+DB05394,Corticorelin,V04CD,Tests for pituitary function
+DB00988,Dopamine,C01CA,Adrenergic and dopaminergic agents
+DB09072,Sodium oxybate,N07XX,Other nervous system drugs
+DB09072,Sodium oxybate,N01AX,Other general anesthetics
+DB06774,Capsaicin,N01BX,Other local anesthetics
+DB06774,Capsaicin,M02AB,Capsaicin and similar agents
+DB00134,Methionine,V03AB,Antidotes
+DB09282,Molsidomine,C01DX,Other vasodilators used in cardiac diseases
+DB13620,Potassium gluconate,A12BA,Potassium
+DB06695,Dabigatran etexilate,B01AE,Direct thrombin inhibitors
+DB14006,Choline salicylate,N02BA,Salicylic acid and derivatives
+DB00122,Choline,N02BA,Salicylic acid and derivatives
+DB00122,Choline,N07AX,Other parasympathomimetics
+DB00179,Masoprocol,L01XX,Other antineoplastic agents
+DB09061,Cannabidiol,N03AX,Other antiepileptics
+DB09285,Morniflumate,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB00041,Aldesleukin,L03AC,Interleukins
+DB00360,Sapropterin,A16AX,Various alimentary tract and metabolism products
+DB00811,Ribavirin,J05AP,Antivirals for treatment of HCV infections
+DB00720,Clodronic acid,M05BA,Bisphosphonates
+DB00884,Risedronic acid,M05BA,Bisphosphonates
+DB00856,Chlorphenesin,D01AE,Other antifungals for topical use
+DB00963,Bromfenac,S01BC,"Antiinflammatory agents, non-steroids"
+DB01395,Drospirenone,G03AA,"Progestogens and estrogens, fixed combinations"
+DB01395,Drospirenone,G03AC,Progestogens
+DB00887,Bumetanide,C03CB,Sulfonamides and potassium in combination
+DB00887,Bumetanide,C03CA,"Sulfonamides, plain"
+DB08819,Tafluprost,S01EE,Prostaglandin analogues
+DB14487,Zinc acetate,A16AX,Various alimentary tract and metabolism products
+DB00118,Ademetionine,A16AA,Amino acids and derivatives
+DB01157,Trimetrexate,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB00158,Folic acid,B03AD,Iron in combination with folic acid
+DB00158,Folic acid,B03BB,Folic acid and derivatives
+DB00158,Folic acid,V04CX,Other diagnostic agents
+DB00396,Progesterone,G03DA,Pregnen (4) derivatives
+DB00882,Clomifene,G03GB,"Ovulation stimulants, synthetic"
+DB04630,Aldosterone,H02AA,Mineralocorticoids
+DB01424,Aminophenazone,N02BB,Pyrazolones
+DB09395,Sodium acetate,B05XA,Electrolyte solutions
+DB11936,Bempedoic acid,C10BA,Combinations of various lipid modifying agents
+DB11936,Bempedoic acid,C10AX,Other lipid modifying agents
+DB00594,Amiloride,C03DB,Other potassium-sparing agents
+DB00019,Pegfilgrastim,L03AA,Colony stimulating factors
+DB00738,Pentamidine,P01CX,Other agents against leishmaniasis and trypanosomiasis
+DB13125,Lusutrombopag,B02BX,Other systemic hemostatics
+DB00082,Pegvisomant,H01AX,Other anterior pituitary lobe hormones and analogues
+DB00358,Mefloquine,P01BC,Methanolquinolines
+DB14004,Tildrakizumab,L04AC,Interleukin inhibitors
+DB11156,Pyrantel,P02CC,Tetrahydropyrimidine derivatives
+DB00863,Ranitidine,A02BA,H2-receptor antagonists
+DB00940,Methantheline,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB00146,Calcifediol,H05BX,Other anti-parathyroid agents
+DB00146,Calcifediol,A11CC,Vitamin D and analogues
+DB11652,Tucatinib,L01EH,Human epidermal growth factor receptor 2 (HER2) tyrosine kinase inhibitors
+DB00996,Gabapentin,N02BF,Gabapentinoids
+DB06410,Doxercalciferol,H05BX,Other anti-parathyroid agents
+DB01262,Decitabine,L01BC,Pyrimidine analogues
+DB09462,Glycerin,A06AG,Enemas
+DB09462,Glycerin,A06AX,Other drugs for constipation
+DB06777,Chenodeoxycholic acid,A05AA,Bile acids and derivatives
+DB00086,Streptokinase,B01AD,Enzymes
+DB00445,Epirubicin,L01DB,Anthracyclines and related substances
+DB08934,Sofosbuvir,J05AP,Antivirals for treatment of HCV infections
+DB00578,Carbenicillin,J01CA,Penicillins with extended spectrum
+DB01083,Orlistat,A08AB,Peripherally acting antiobesity products
+DB08909,Glycerol phenylbutyrate,A16AX,Various alimentary tract and metabolism products
+DB01065,Melatonin,N05CH,Melatonin receptor agonists
+DB06813,Pralatrexate,L01BA,Folic acid analogues
+DB01011,Metyrapone,V04CD,Tests for pituitary function
+DB00501,Cimetidine,A02BA,H2-receptor antagonists
+DB01388,Mibefradil,C08CX,Other selective calcium channel blockers with mainly vascular effects
+DB00526,Oxaliplatin,L01XA,Platinum compounds
+DB11859,Brexanolone,N06AX,Other antidepressants
+DB01008,Busulfan,L01AB,Alkyl sulfonates
+DB00958,Carboplatin,L01XA,Platinum compounds
+DB00291,Chlorambucil,L01AA,Nitrogen mustard analogues
+DB11091,Hydrogen peroxide,D11AX,Other dermatologicals
+DB11091,Hydrogen peroxide,S02AA,Antiinfectives
+DB11091,Hydrogen peroxide,D08AX,Other antiseptics and disinfectants
+DB11091,Hydrogen peroxide,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB09374,Indocyanine green acid form,V04CX,Other diagnostic agents
+DB14962,Trastuzumab deruxtecan,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors
+DB09322,Zinc sulfate,B05XA,Electrolyte solutions
+DB09322,Zinc sulfate,A12CB,Zinc
+DB09338,Mersalyl,C03BC,Mercurial diuretics
+DB01101,Capecitabine,L01BC,Pyrimidine analogues
+DB01021,Trichlormethiazide,C03AA,"Thiazides, plain"
+DB00436,Bendroflumethiazide,C03AB,Thiazides and potassium in combination
+DB00436,Bendroflumethiazide,C03AA,"Thiazides, plain"
+DB01033,Mercaptopurine,L01BB,Purine analogues
+DB05239,Cobimetinib,L01EE,Mitogen-activated protein kinase (MEK) inhibitors
+DB11793,Niraparib,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors
+DB06779,Dalteparin,B01AB,Heparin group
+DB09344,Invert sugar,C05BB,Sclerosing agents for local injection
+DB00233,Aminosalicylic acid,J04AA,Aminosalicylic acid and derivatives
+DB00208,Ticlopidine,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00006,Bivalirudin,B01AE,Direct thrombin inhibitors
+DB00833,Cefaclor,J01DC,Second-generation cephalosporins
+DB01225,Enoxaparin,B01AB,Heparin group
+DB06823,Tiopronin,G04BX,Other urologicals
+DB09502,Fludeoxyglucose (18F),V09IX,Other diagnostic radiopharmaceuticals for tumour detection
+DB00987,Cytarabine,L01XY,Combinations of antineoplastic agents
+DB00987,Cytarabine,L01BC,Pyrimidine analogues
+DB00121,Biotin,A11HA,Other plain vitamin preparations
+DB00277,Theophylline,R03DA,Xanthines
+DB00201,Caffeine,V04CG,Tests for gastric secretion
+DB00201,Caffeine,D11AX,Other dermatologicals
+DB00201,Caffeine,N06BC,Xanthine derivatives
+DB00499,Flutamide,L02BB,Anti-androgens
+DB00613,Amodiaquine,P01BA,Aminoquinolines
+DB00448,Lansoprazole,A02BC,Proton pump inhibitors
+DB00338,Omeprazole,A02BD,Combinations for eradication of Helicobacter pylori
+DB00338,Omeprazole,A02BC,Proton pump inhibitors
+DB01204,Mitoxantrone,L01DB,Anthracyclines and related substances
+DB01087,Primaquine,P01BA,Aminoquinolines
+DB00694,Daunorubicin,L01XY,Combinations of antineoplastic agents
+DB00694,Daunorubicin,L01DB,Anthracyclines and related substances
+DB01248,Docetaxel,L01CD,Taxanes
+DB01229,Paclitaxel,L01CD,Taxanes
+DB01254,Dasatinib,L01EA,BCR-ABL tyrosine kinase inhibitors
+DB12245,Triclabendazole,P02BX,Other antitrematodal agents
+DB06211,Doripenem,J01DH,Carbapenems
+DB01598,Imipenem,J01DH,Carbapenems
+DB06713,Norelgestromin,G03AA,"Progestogens and estrogens, fixed combinations"
+DB00013,Urokinase,B01AD,Enzymes
+DB09116,Calcium carbimide,N07BB,Drugs used in alcohol dependence
+DB00642,Pemetrexed,L01BA,Folic acid analogues
+DB00494,Entacapone,N04BX,Other dopaminergic agents
+DB00968,Methyldopa,C02AB,Methyldopa
+DB00197,Troglitazone,A10BG,Thiazolidinediones
+DB06152,Nylidrin,G02CA,"Sympathomimetics, labour repressants"
+DB06152,Nylidrin,C04AA,2-amino-1-phenylethanol derivatives
+DB01141,Micafungin,J02AX,Other antimycotics for systemic use
+DB00841,Dobutamine,C01CA,Adrenergic and dopaminergic agents
+DB00389,Carbimazole,H03BB,Sulfur-containing imidazole derivatives
+DB00269,Chlorotrianisene,G03CA,"Natural and semisynthetic estrogens, plain"
+DB00974,Edetic acid,S01XA,Other ophthalmologicals
+DB00668,Epinephrine,R03AA,Alpha- and beta-adrenoreceptor agonists
+DB00668,Epinephrine,B02BC,Local hemostatics
+DB00668,Epinephrine,A01AD,Other agents for local oral treatment
+DB00668,Epinephrine,R01AA,"Sympathomimetics, plain"
+DB00668,Epinephrine,C01CA,Adrenergic and dopaminergic agents
+DB00668,Epinephrine,S01EA,Sympathomimetics in glaucoma therapy
+DB00990,Exemestane,L02BG,Aromatase inhibitors
+DB01127,Econazole,D01AC,Imidazole and triazole derivatives
+DB01127,Econazole,G01AF,Imidazole derivatives
+DB04794,Bifonazole,D01AC,Imidazole and triazole derivatives
+DB01007,Tioconazole,D01AC,Imidazole and triazole derivatives
+DB01007,Tioconazole,G01AF,Imidazole derivatives
+DB04839,Cyproterone acetate,G03HA,"Antiandrogens, plain"
+DB06147,Sulfathiazole,J01EB,Short-acting sulfonamides
+DB06147,Sulfathiazole,D06BA,Sulfonamides
+DB06719,Buserelin,L02AE,Gonadotropin releasing hormone analogues
+DB08804,Nandrolone decanoate,A14AB,Estren derivatives
+DB08804,Nandrolone decanoate,S01XA,Other ophthalmologicals
+DB00107,Oxytocin,H01BB,Oxytocin and analogues
+DB00260,Cycloserine,J04AB,Antibiotics
+DB00875,Flupentixol,N05AF,Thioxanthene derivatives
+DB00915,Amantadine,N04BB,Adamantane derivatives
+DB06262,Droxidopa,C01CA,Adrenergic and dopaminergic agents
+DB00140,Riboflavin,S01XA,Other ophthalmologicals
+DB00140,Riboflavin,A11HA,Other plain vitamin preparations
+DB00178,Ramipril,C09BB,ACE inhibitors and calcium channel blockers
+DB00178,Ramipril,C09AA,"ACE inhibitors, plain"
+DB00170,Menadione,B02BA,Vitamin K
+DB00542,Benazepril,C09BB,ACE inhibitors and calcium channel blockers
+DB00542,Benazepril,C09AA,"ACE inhibitors, plain"
+DB00183,Pentagastrin,V04CG,Tests for gastric secretion
+DB00391,Sulpiride,N05AL,Benzamides
+DB00202,Succinylcholine,M03AB,Choline derivatives
+DB00392,Profenamine,N04AA,Tertiary amines
+DB00508,Triflupromazine,N05AA,Phenothiazines with aliphatic side-chain
+DB00711,Diethylcarbamazine,P02CB,Piperazine and derivatives
+DB00527,Cinchocaine,C05AD,Local anesthetics
+DB00527,Cinchocaine,N01BB,Amides
+DB00527,Cinchocaine,D04AB,Anesthetics for topical use
+DB00527,Cinchocaine,S01HA,Local anesthetics
+DB00527,Cinchocaine,S02DA,Analgesics and anesthetics
+DB00790,Perindopril,C09BB,ACE inhibitors and calcium channel blockers
+DB00790,Perindopril,C09AA,"ACE inhibitors, plain"
+DB00585,Nizatidine,A02BA,H2-receptor antagonists
+DB00868,Benzonatate,R05DB,Other cough suppressants
+DB00721,Procaine,C05AD,Local anesthetics
+DB00721,Procaine,N01BA,Esters of aminobenzoic acid
+DB00721,Procaine,S01HA,Local anesthetics
+DB00871,Terbutaline,R03AC,Selective beta-2-adrenoreceptor agonists
+DB00871,Terbutaline,R03CC,Selective beta-2-adrenoreceptor agonists
+DB00888,Mechlorethamine,L01AA,Nitrogen mustard analogues
+DB00979,Cyclopentolate,S01FA,Anticholinergics
+DB01035,Procainamide,C01BA,"Antiarrhythmics, class Ia"
+DB01116,Trimethaphan,C02BA,Sulfonium derivatives
+DB01122,Ambenonium,N07AA,Anticholinesterases
+DB01135,Doxacurium,M03AC,Other quaternary ammonium compounds
+DB01161,Chloroprocaine,N01BA,Esters of aminobenzoic acid
+DB01161,Chloroprocaine,S01HA,Local anesthetics
+DB01199,Tubocurarine,M03AA,Curare alkaloids
+DB01337,Pancuronium,M03AC,Other quaternary ammonium compounds
+DB01408,Bambuterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB01338,Pipecuronium,M03AC,Other quaternary ammonium compounds
+DB01400,Neostigmine,S01EB,Parasympathomimetics
+DB01400,Neostigmine,N07AA,Anticholinesterases
+DB04572,Thiotepa,L01AC,Ethylene imines
+DB04920,Clevidipine,C08CA,Dihydropyridine derivatives
+DB06692,Aprotinin,B02AB,Proteinase inhibitors
+DB09205,Moxisylyte,G04BE,Drugs used in erectile dysfunction
+DB09205,Moxisylyte,C04AX,Other peripheral vasodilators
+DB08897,Aclidinium,R03BB,Anticholinergics
+DB00143,Glutathione,V03AB,Antidotes
+DB09031,Miltefosine,P01CX,Other agents against leishmaniasis and trypanosomiasis
+DB00369,Cidofovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB00184,Nicotine,N07BA,Drugs used in nicotine dependence
+DB00614,Furazolidone,G01AX,Other antiinfectives and antiseptics
+DB00601,Linezolid,J01XX,Other antibacterials
+DB00780,Phenelzine,N06AF,"Monoamine oxidase inhibitors, non-selective"
+DB00388,Phenylephrine,R01BA,Sympathomimetics
+DB00388,Phenylephrine,S01FB,Sympathomimetics excl. antiglaucoma preparations
+DB00388,Phenylephrine,C01CA,Adrenergic and dopaminergic agents
+DB00388,Phenylephrine,R01AB,"Sympathomimetics, combinations excl. corticosteroids"
+DB00388,Phenylephrine,S01GA,Sympathomimetics used as decongestants
+DB00388,Phenylephrine,R01AA,"Sympathomimetics, plain"
+DB00388,Phenylephrine,C05AX,Other agents for treatment of hemorrhoids and anal fissures for topical use
+DB01171,Moclobemide,N06AG,Monoamine oxidase A inhibitors
+DB04818,Iproniazid,N06AF,"Monoamine oxidase inhibitors, non-selective"
+DB09042,Tedizolid phosphate,J01XX,Other antibacterials
+DB14569,Tedizolid,J01XX,Other antibacterials
+DB00397,Phenylpropanolamine,R01BA,Sympathomimetics
+DB00315,Zolmitriptan,N02CC,Selective serotonin (5HT1) agonists
+DB00918,Almotriptan,N02CC,Selective serotonin (5HT1) agonists
+DB00952,Naratriptan,N02CC,Selective serotonin (5HT1) agonists
+DB00669,Sumatriptan,N02CC,Selective serotonin (5HT1) agonists
+DB06654,Safinamide,N04BD,Monoamine oxidase B inhibitors
+DB09245,Toloxatone,N06AG,Monoamine oxidase A inhibitors
+DB00953,Rizatriptan,N02CC,Selective serotonin (5HT1) agonists
+DB12329,Eravacycline,J01AA,Tetracyclines
+DB00336,Nitrofural,D09AA,Medicated dressings with antiinfectives
+DB00336,Nitrofural,B05CA,Antiinfectives
+DB00336,Nitrofural,P01CC,Nitrofuran derivatives
+DB00336,Nitrofural,S02AA,Antiinfectives
+DB00336,Nitrofural,S01AX,Other antiinfectives
+DB00336,Nitrofural,D08AF,Nitrofuran derivatives
+DB15328,Ubrogepant,N02CD,Calcitonin gene-related peptide (CGRP) antagonists
+DB00339,Pyrazinamide,J04AM,Combinations of drugs for treatment of tuberculosis
+DB00339,Pyrazinamide,J04AK,Other drugs for treatment of tuberculosis
+DB00437,Allopurinol,M04AA,Preparations inhibiting uric acid production
+DB00746,Deferoxamine,V03AC,Iron chelating agents
+DB00831,Trifluoperazine,N05AB,Phenothiazines with piperazine structure
+DB01168,Procarbazine,L01XB,Methylhydrazines
+DB04335,Inosine,S01XA,Other ophthalmologicals
+DB04335,Inosine,G01AX,Other antiinfectives and antiseptics
+DB04335,Inosine,D06BB,Antivirals
+DB00194,Vidarabine,S01AD,Antivirals
+DB00194,Vidarabine,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB00640,Adenosine,C01EB,Other cardiac preparations
+DB05057,Erdosteine,R05CB,Mucolytics
+DB01280,Nelarabine,L01BB,Purine analogues
+DB01119,Diazoxide,C02DA,Thiazide derivatives
+DB01119,Diazoxide,V03AH,Drugs for treatment of hypoglycemia
+DB09326,Ammonia N-13,V09GX,Other cardiovascular system diagnostic radiopharmaceuticals
+DB00910,Paricalcitol,H05BX,Other anti-parathyroid agents
+DB00196,Fluconazole,D01AC,Imidazole and triazole derivatives
+DB00196,Fluconazole,J02AC,Triazole and tetrazole derivatives
+DB00091,Cyclosporine,L04AD,Calcineurin inhibitors
+DB00091,Cyclosporine,S01XA,Other ophthalmologicals
+DB00203,Sildenafil,G04BE,Drugs used in erectile dysfunction
+DB00199,Erythromycin,J01FA,Macrolides
+DB00199,Erythromycin,D10AF,Antiinfectives for treatment of acne
+DB00199,Erythromycin,S01AA,Antibiotics
+DB00206,Reserpine,C02AA,Rauwolfia alkaloids
+DB00288,Amcinonide,D07AC,"Corticosteroids, potent (group III)"
+DB00224,Indinavir,J05AE,Protease inhibitors
+DB00342,Terfenadine,R06AX,Other antihistamines for systemic use
+DB00367,Levonorgestrel,G03AA,"Progestogens and estrogens, fixed combinations"
+DB00367,Levonorgestrel,G03AC,Progestogens
+DB00367,Levonorgestrel,G03AD,Emergency contraceptives
+DB00367,Levonorgestrel,G03AB,"Progestogens and estrogens, sequential preparations"
+DB00401,Nisoldipine,C08CA,Dihydropyridine derivatives
+DB00398,Sorafenib,L01EX,Other protein kinase inhibitors
+DB00381,Amlodipine,C09XA,Renin-inhibitors
+DB00381,Amlodipine,C10BX,Lipid modifying agents in combination with other drugs
+DB00381,Amlodipine,C09DX,"Angiotensin II receptor blockers (ARBs), other combinations"
+DB00381,Amlodipine,C09DB,Angiotensin II receptor blockers (ARBs) and calcium channel blockers
+DB00381,Amlodipine,C09BB,ACE inhibitors and calcium channel blockers
+DB00381,Amlodipine,C08CA,Dihydropyridine derivatives
+DB00281,Lidocaine,C01BB,"Antiarrhythmics, class Ib"
+DB00281,Lidocaine,R02AD,"Anesthetics, local"
+DB00281,Lidocaine,C05AD,Local anesthetics
+DB00281,Lidocaine,N01BB,Amides
+DB00281,Lidocaine,S01HA,Local anesthetics
+DB00281,Lidocaine,S02DA,Analgesics and anesthetics
+DB00281,Lidocaine,D04AB,Anesthetics for topical use
+DB00439,Cerivastatin,C10AA,HMG CoA reductase inhibitors
+DB00444,Teniposide,L01CB,Podophyllotoxin derivatives
+DB00446,Chloramphenicol,G01AA,Antibiotics
+DB00446,Chloramphenicol,D06AX,Other antibiotics for topical use
+DB00446,Chloramphenicol,D10AF,Antiinfectives for treatment of acne
+DB00446,Chloramphenicol,S01AA,Antibiotics
+DB00446,Chloramphenicol,S03AA,Antiinfectives
+DB00446,Chloramphenicol,J01BA,Amphenicols
+DB00446,Chloramphenicol,S02AA,Antiinfectives
+DB00528,Lercanidipine,C08CA,Dihydropyridine derivatives
+DB00455,Loratadine,R06AX,Other antihistamines for systemic use
+DB00502,Haloperidol,N05AD,Butyrophenone derivatives
+DB00541,Vincristine,L01CA,Vinca alkaloids and analogues
+DB00564,Carbamazepine,N03AF,Carboxamide derivatives
+DB00531,Cyclophosphamide,L01AA,Nitrogen mustard analogues
+DB00468,Quinine,P01BC,Methanolquinolines
+DB00574,Fenfluramine,N03AX,Other antiepileptics
+DB00574,Fenfluramine,A08AA,Centrally acting antiobesity products
+DB00604,Cisapride,A03FA,Propulsives
+DB00637,Astemizole,R06AX,Other antihistamines for systemic use
+DB00622,Nicardipine,C08CA,Dihydropyridine derivatives
+DB00641,Simvastatin,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors
+DB00641,Simvastatin,C10BA,Combinations of various lipid modifying agents
+DB00641,Simvastatin,C10AA,HMG CoA reductase inhibitors
+DB00656,Trazodone,N06AX,Other antidepressants
+DB00683,Midazolam,N05CD,Benzodiazepine derivatives
+DB00700,Eplerenone,C03DA,Aldosterone antagonists
+DB00701,Amprenavir,J05AE,Protease inhibitors
+DB00705,Delavirdine,J05AG,Non-nucleoside reverse transcriptase inhibitors
+DB00745,Modafinil,N06BA,Centrally acting sympathomimetics
+DB00820,Tadalafil,G04BE,Drugs used in erectile dysfunction
+DB00820,Tadalafil,G04CB,Testosterone-5-alpha reductase inhibitors
+DB00820,Tadalafil,C02KX,Antihypertensives for pulmonary arterial hypertension
+DB00758,Clopidogrel,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00834,Mifepristone,G03XB,Progesterone receptor modulators
+DB00822,Disulfiram,P03AA,Sulfur containing products
+DB00822,Disulfiram,N07BB,Drugs used in alcohol dependence
+DB00764,Mometasone,R01AD,Corticosteroids
+DB00764,Mometasone,D07AC,"Corticosteroids, potent (group III)"
+DB00764,Mometasone,D07XC,"Corticosteroids, potent, other combinations"
+DB00764,Mometasone,R03BA,Glucocorticoids
+DB00764,Mometasone,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB00877,Sirolimus,S01XA,Other ophthalmologicals
+DB00877,Sirolimus,L01EG,Mammalian target of rapamycin (mTOR) kinase inhibitors
+DB00877,Sirolimus,L04AH,Mammalian target of rapamycin (mTOR) kinase inhibitors
+DB00897,Triazolam,N05CD,Benzodiazepine derivatives
+DB00904,Ondansetron,A04AA,Serotonin (5HT3) antagonists
+DB00862,Vardenafil,G04BE,Drugs used in erectile dysfunction
+DB00905,Bimatoprost,S01EE,Prostaglandin analogues
+DB00909,Zonisamide,N03AX,Other antiepileptics
+DB00916,Metronidazole,A02BD,Combinations for eradication of Helicobacter pylori
+DB00916,Metronidazole,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00916,Metronidazole,D06BX,Other chemotherapeutics
+DB00916,Metronidazole,P01AB,Nitroimidazole derivatives
+DB00916,Metronidazole,G01AF,Imidazole derivatives
+DB00916,Metronidazole,J01RA,Combinations of antibacterials
+DB00916,Metronidazole,J01XD,Imidazole derivatives
+DB00921,Buprenorphine,N02AE,Oripavine derivatives
+DB00921,Buprenorphine,N07BC,Drugs used in opioid dependence
+DB00972,Azelastine,R06AX,Other antihistamines for systemic use
+DB00972,Azelastine,S01GX,Other antiallergics
+DB00972,Azelastine,R01AC,"Antiallergic agents, excl. corticosteroids"
+DB00962,Zaleplon,N05CF,Benzodiazepine related drugs
+DB01023,Felodipine,C09BB,ACE inhibitors and calcium channel blockers
+DB01023,Felodipine,C08CA,Dihydropyridine derivatives
+DB01023,Felodipine,C07FB,Beta blocking agents and calcium channel blockers
+DB01103,Quinacrine,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB01100,Pimozide,N05AG,Diphenylbutylpiperidine derivatives
+DB01058,Praziquantel,P02BA,Quinoline derivatives and related substances
+DB01054,Nitrendipine,C08CA,Dihydropyridine derivatives
+DB01095,Fluvastatin,C10AA,HMG CoA reductase inhibitors
+DB01166,Cilostazol,B01AC,Platelet aggregation inhibitors excl. heparin
+DB01174,Phenobarbital,N03AA,Barbiturates and derivatives
+DB01184,Domperidone,A03FA,Propulsives
+DB01167,Itraconazole,J02AC,Triazole and tetrazole derivatives
+DB01114,Chlorpheniramine,R06AB,Substituted alkylamines
+DB01211,Clarithromycin,J01FA,Macrolides
+DB01216,Finasteride,G04CB,Testosterone-5-alpha reductase inhibitors
+DB01216,Finasteride,D11AX,Other dermatologicals
+DB01217,Anastrozole,L02BG,Aromatase inhibitors
+DB01218,Halofantrine,P01BX,Other antimalarials
+DB01259,Lapatinib,L01EH,Human epidermal growth factor receptor 2 (HER2) tyrosine kinase inhibitors
+DB01224,Quetiapine,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB01267,Paliperidone,N05AX,Other antipsychotics
+DB01380,Cortisone acetate,H02AB,Glucocorticoids
+DB01380,Cortisone acetate,S01BA,"Corticosteroids, plain"
+DB01268,Sunitinib,L01EX,Other protein kinase inhibitors
+DB04946,Iloperidone,N05AX,Other antipsychotics
+DB06176,Romidepsin,L01XH,Histone deacetylase (HDAC) inhibitors
+DB05773,Trastuzumab emtansine,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors
+DB06228,Rivaroxaban,B01AF,Direct factor Xa inhibitors
+DB06287,Temsirolimus,L01EG,Mammalian target of rapamycin (mTOR) kinase inhibitors
+DB06403,Ambrisentan,C02KX,Antihypertensives for pulmonary arterial hypertension
+DB06413,Armodafinil,N06BA,Centrally acting sympathomimetics
+DB06335,Saxagliptin,A10BD,Combinations of oral blood glucose lowering drugs
+DB06335,Saxagliptin,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors
+DB06448,Lonafarnib,A16AX,Various alimentary tract and metabolism products
+DB06605,Apixaban,B01AF,Direct factor Xa inhibitors
+DB06595,Midostaurin,L01EX,Other protein kinase inhibitors
+DB06626,Axitinib,L01EK,Vascular endothelial growth factor receptor (VEGFR) tyrosine kinase inhibitors
+DB06697,Artemether,P01BE,"Artemisinin and derivatives, plain"
+DB06697,Artemether,P01BF,"Artemisinin and derivatives, combinations"
+DB06730,Gestodene,G03AB,"Progestogens and estrogens, sequential preparations"
+DB06730,Gestodene,G03AA,"Progestogens and estrogens, fixed combinations"
+DB06772,Cabazitaxel,L01CD,Taxanes
+DB08865,Crizotinib,L01ED,Anaplastic lymphoma kinase (ALK) inhibitors
+DB08873,Boceprevir,J05AP,Antivirals for treatment of HCV infections
+DB08970,Fluprednidene,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB08970,Fluprednidene,D07AB,"Corticosteroids, moderately potent (group II)"
+DB08971,Fluocortolone,C05AA,Corticosteroids
+DB08971,Fluocortolone,D07AC,"Corticosteroids, potent (group III)"
+DB08971,Fluocortolone,D07XC,"Corticosteroids, potent, other combinations"
+DB08971,Fluocortolone,H02AB,Glucocorticoids
+DB08901,Ponatinib,L01EA,BCR-ABL tyrosine kinase inhibitors
+DB08883,Perampanel,N03AX,Other antiepileptics
+DB09054,Idelalisib,L01EM,Phosphatidylinositol-3-kinase (Pi3K) inhibitors
+DB09074,Olaparib,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors
+DB09102,Daclatasvir,J05AP,Antivirals for treatment of HCV infections
+DB09068,Vortioxetine,N06AX,Other antidepressants
+DB09065,Cobicistat,V03AX,Other therapeutic products
+DB09065,Cobicistat,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB11574,Elbasvir,J05AP,Antivirals for treatment of HCV infections
+DB11633,Isavuconazole,J02AC,Triazole and tetrazole derivatives
+DB11586,Asunaprevir,J05AP,Antivirals for treatment of HCV infections
+DB11487,Dexamethasone isonicotinate,D10AA,"Corticosteroids, combinations for treatment of acne"
+DB11487,Dexamethasone isonicotinate,S01CB,Corticosteroids/antiinfectives/mydriatics in combination
+DB11487,Dexamethasone isonicotinate,H02AB,Glucocorticoids
+DB11487,Dexamethasone isonicotinate,R01AD,Corticosteroids
+DB11487,Dexamethasone isonicotinate,A01AC,Corticosteroids for local oral treatment
+DB11487,Dexamethasone isonicotinate,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB11487,Dexamethasone isonicotinate,C05AA,Corticosteroids
+DB11487,Dexamethasone isonicotinate,S02BA,Corticosteroids
+DB11487,Dexamethasone isonicotinate,S03BA,Corticosteroids
+DB11487,Dexamethasone isonicotinate,S01BA,"Corticosteroids, plain"
+DB11487,Dexamethasone isonicotinate,D07AB,"Corticosteroids, moderately potent (group II)"
+DB11712,Tezacaftor,R07AX,Other respiratory system products
+DB11761,Tenapanor,A06AX,Other drugs for constipation
+DB09297,Paritaprevir,J05AP,Antivirals for treatment of HCV infections
+DB11837,Osilodrostat,H02CA,Anticorticosteroids
+DB11750,Clobetasol,D07AD,"Corticosteroids, very potent (group IV)"
+DB11750,Clobetasol,S01BA,"Corticosteroids, plain"
+DB11915,Valbenazine,N07XX,Other nervous system drugs
+DB11951,Lemborexant,N05CJ,Orexin receptor antagonists
+DB12070,Letermovir,J05AX,Other antivirals
+DB11921,Deflazacort,H02AB,Glucocorticoids
+DB12161,Deutetrabenazine,N07XX,Other nervous system drugs
+DB12130,Lorlatinib,L01ED,Anaplastic lymphoma kinase (ALK) inhibitors
+DB13003,Cortivazol,H02AB,Glucocorticoids
+DB12301,Doravirine,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB12301,Doravirine,J05AG,Non-nucleoside reverse transcriptase inhibitors
+DB12332,Rucaparib,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors
+DB13179,Troleandomycin,J01FA,Macrolides
+DB13728,Halometasone,D07AC,"Corticosteroids, potent (group III)"
+DB13843,Cloprednol,H02AB,Glucocorticoids
+DB13208,Prednylidene,H02AB,Glucocorticoids
+DB14634,Fluprednidene acetate,D07XB,"Corticosteroids, moderately potent, other combinations"
+DB14634,Fluprednidene acetate,D07AB,"Corticosteroids, moderately potent (group II)"
+DB14512,Mometasone furoate,R03AK,"Adrenergics in combination with corticosteroids or other drugs, excl. anticholinergics"
+DB14512,Mometasone furoate,R01AD,Corticosteroids
+DB14512,Mometasone furoate,D07AC,"Corticosteroids, potent (group III)"
+DB14512,Mometasone furoate,D07XC,"Corticosteroids, potent, other combinations"
+DB14512,Mometasone furoate,R03BA,Glucocorticoids
+DB14681,Cortisone,H02AB,Glucocorticoids
+DB14681,Cortisone,S01BA,"Corticosteroids, plain"
+DB00022,Peginterferon alfa-2b,L03AB,Interferons
+DB00176,Fluvoxamine,N06AB,Selective serotonin reuptake inhibitors
+DB00185,Cevimeline,N07AX,Other parasympathomimetics
+DB00182,Amphetamine,N06BA,Centrally acting sympathomimetics
+DB00187,Esmolol,C07AB,"Beta blocking agents, selective"
+DB00188,Bortezomib,L01XG,Proteasome inhibitors
+DB00211,Midodrine,C01CA,Adrenergic and dopaminergic agents
+DB00215,Citalopram,N06AB,Selective serotonin reuptake inhibitors
+DB00209,Trospium,N05AX,Other antipsychotics
+DB00209,Trospium,G04BD,Drugs for urinary frequency and incontinence
+DB00195,Betaxolol,S01ED,Beta blocking agents
+DB00195,Betaxolol,C07AB,"Beta blocking agents, selective"
+DB00193,Tramadol,N02AX,Other opioids
+DB00193,Tramadol,N02AJ,Opioids in combination with non-opioid analgesics
+DB00234,Reboxetine,N06AX,Other antidepressants
+DB00259,Sulfanilamide,D06BA,Sulfonamides
+DB00259,Sulfanilamide,J01EB,Short-acting sulfonamides
+DB00257,Clotrimazole,D01AC,Imidazole and triazole derivatives
+DB00257,Clotrimazole,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00257,Clotrimazole,G01AF,Imidazole derivatives
+DB00283,Clemastine,R06AA,Aminoalkyl ethers
+DB00283,Clemastine,D04AA,Antihistamines for topical use
+DB00285,Venlafaxine,N06AX,Other antidepressants
+DB00297,Bupivacaine,N01BB,Amides
+DB00349,Clobazam,N05BA,Benzodiazepine derivatives
+DB00356,Chlorzoxazone,M03BB,"Oxazol, thiazine, and triazine derivatives"
+DB00318,Codeine,R05DA,Opium alkaloids and derivatives
+DB00318,Codeine,N02AJ,Opioids in combination with non-opioid analgesics
+DB00363,Clozapine,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB00361,Vinorelbine,L01CA,Vinca alkaloids and analogues
+DB00370,Mirtazapine,N06AX,Other antidepressants
+DB00377,Palonosetron,A04AA,Serotonin (5HT3) antagonists
+DB00379,Mexiletine,C01BB,"Antiarrhythmics, class Ib"
+DB00420,Promazine,N05AA,Phenothiazines with aliphatic side-chain
+DB00373,Timolol,S01ED,Beta blocking agents
+DB00373,Timolol,C07AA,"Beta blocking agents, non-selective"
+DB00425,Zolpidem,N05CF,Benzodiazepine related drugs
+DB00433,Prochlorperazine,N05AB,Phenothiazines with piperazine structure
+DB00482,Celecoxib,N02AJ,Opioids in combination with non-opioid analgesics
+DB00482,Celecoxib,M01AH,Coxibs
+DB00482,Celecoxib,C08CA,Dihydropyridine derivatives
+DB00482,Celecoxib,L01XX,Other antineoplastic agents
+DB00489,Sotalol,C07AA,"Beta blocking agents, non-selective"
+DB00496,Darifenacin,G04BD,Drugs for urinary frequency and incontinence
+DB00521,Carteolol,S01ED,Beta blocking agents
+DB00521,Carteolol,C07AA,"Beta blocking agents, non-selective"
+DB00568,Cinnarizine,N07CA,Antivertigo preparations
+DB00514,Dextromethorphan,R05DA,Opium alkaloids and derivatives
+DB00514,Dextromethorphan,N06AX,Other antidepressants
+DB00570,Vinblastine,L01CA,Vinca alkaloids and analogues
+DB00590,Doxazosin,C02CA,Alpha-adrenoreceptor antagonists
+DB00592,Piperazine,P02CB,Piperazine and derivatives
+DB00647,Dextropropoxyphene,N02AC,Diphenylpropylamine derivatives
+DB00674,Galantamine,N06DA,Anticholinesterases
+DB00623,Fluphenazine,N05AB,Phenothiazines with piperazine structure
+DB00679,Thioridazine,N05AC,Phenothiazines with piperidine structure
+DB00633,Dexmedetomidine,N05CM,Other hypnotics and sedatives
+DB00699,Nicergoline,C04AE,Ergot alkaloids
+DB00726,Trimipramine,N06AA,Non-selective monoamine reuptake inhibitors
+DB00715,Paroxetine,N06AB,Selective serotonin reuptake inhibitors
+DB00751,Epinastine,S01GX,Other antiallergics
+DB00751,Epinastine,R06AX,Other antihistamines for systemic use
+DB00752,Tranylcypromine,N06AF,"Monoamine oxidase inhibitors, non-selective"
+DB00757,Dolasetron,A04AA,Serotonin (5HT3) antagonists
+DB00763,Methimazole,H03BB,Sulfur-containing imidazole derivatives
+DB00805,Minaprine,N06AX,Other antidepressants
+DB00792,Tripelennamine,D04AA,Antihistamines for topical use
+DB00792,Tripelennamine,R06AC,Substituted ethylene diamines
+DB00810,Biperiden,N04AA,Tertiary amines
+DB00866,Alprenolol,C07AA,"Beta blocking agents, non-selective"
+DB00843,Donepezil,N06DA,Anticholinesterases
+DB00850,Perphenazine,N05AB,Phenothiazines with piperazine structure
+DB00836,Loperamide,A07DA,Antipropulsives
+DB00914,Phenformin,A10BA,Biguanides
+DB00932,Tipranavir,J05AE,Protease inhibitors
+DB00960,Pindolol,C07AA,"Beta blocking agents, non-selective"
+DB01005,Hydroxyurea,L01XX,Other antineoplastic agents
+DB00956,Hydrocodone,N02AJ,Opioids in combination with non-opioid analgesics
+DB00956,Hydrocodone,R05DA,Opium alkaloids and derivatives
+DB01028,Methoxyflurane,N02BG,Other analgesics and antipyretics
+DB01036,Tolterodine,G04BD,Drugs for urinary frequency and incontinence
+DB01071,Mequitazine,R06AD,Phenothiazine derivatives
+DB01074,Perhexiline,C08EX,Other non-selective calcium channel blockers
+DB01037,Selegiline,N04BD,Monoamine oxidase B inhibitors
+DB01079,Tegaserod,A06AX,Other drugs for constipation
+DB01012,Cinacalcet,H05BX,Other anti-parathyroid agents
+DB01131,Proguanil,P01BB,Biguanides
+DB00933,Mesoridazine,N05AC,Phenothiazines with piperidine structure
+DB01149,Nefazodone,N06AX,Other antidepressants
+DB01128,Bicalutamide,L02BB,Anti-androgens
+DB01096,Oxamniquine,P02BA,Quinoline derivatives and related substances
+DB01129,Rabeprazole,A02BC,Proton pump inhibitors
+DB01173,Orphenadrine,N04AB,Ethers chemically close to antihistamines
+DB01173,Orphenadrine,M03BC,"Ethers, chemically close to antihistamines"
+DB01175,Escitalopram,N06AB,Selective serotonin reuptake inhibitors
+DB01177,Idarubicin,L01DB,Anthracyclines and related substances
+DB01182,Propafenone,C01BC,"Antiarrhythmics, class Ic"
+DB01191,Dexfenfluramine,A08AA,Centrally acting antiobesity products
+DB01193,Acebutolol,C07AB,"Beta blocking agents, selective"
+DB01192,Oxymorphone,N02AA,Natural opium alkaloids
+DB01206,Lomustine,L01AD,Nitrosoureas
+DB01210,Levobunolol,S01ED,Beta blocking agents
+DB01244,Bepridil,C08EA,Phenylalkylamine derivatives
+DB01228,Encainide,C01BC,"Antiarrhythmics, class Ic"
+DB01214,Metipranolol,S01ED,Beta blocking agents
+DB01255,Lisdexamfetamine,N06BA,Centrally acting sympathomimetics
+DB01323,St. John's Wort,N06AX,Other antidepressants
+DB01297,Practolol,C07AB,"Beta blocking agents, selective"
+DB01392,Yohimbine,G04BE,Drugs used in erectile dysfunction
+DB01403,Methotrimeprazine,N05AA,Phenothiazines with aliphatic side-chain
+DB01409,Tiotropium,R03BB,Anticholinergics
+DB01435,Antipyrine,S02DA,Analgesics and anesthetics
+DB01435,Antipyrine,N02BB,Pyrazolones
+DB01466,Ethylmorphine,R05DA,Opium alkaloids and derivatives
+DB01466,Ethylmorphine,S01XA,Other ophthalmologicals
+DB01551,Dihydrocodeine,N02AA,Natural opium alkaloids
+DB01576,Dextroamphetamine,N06BA,Centrally acting sympathomimetics
+DB01577,Metamfetamine,N06BA,Centrally acting sympathomimetics
+DB01580,Oxprenolol,C07AA,"Beta blocking agents, non-selective"
+DB01590,Everolimus,L01EG,Mammalian target of rapamycin (mTOR) kinase inhibitors
+DB01590,Everolimus,L04AH,Mammalian target of rapamycin (mTOR) kinase inhibitors
+DB01628,Etoricoxib,M01AH,Coxibs
+DB01624,Zuclopenthixol,N05AF,Thioxanthene derivatives
+DB02703,Fusidic acid,D09AA,Medicated dressings with antiinfectives
+DB02703,Fusidic acid,S01AA,Antibiotics
+DB02703,Fusidic acid,J01XC,Steroid antibacterials
+DB02703,Fusidic acid,D06AX,Other antibiotics for topical use
+DB03783,Phenacetin,N02BE,Anilides
+DB04840,Debrisoquine,C02CC,Guanidine derivatives
+DB04841,Flunarizine,N07CA,Antivertigo preparations
+DB04844,Tetrabenazine,N07XX,Other nervous system drugs
+DB04846,Celiprolol,C07AB,"Beta blocking agents, selective"
+DB04868,Nilotinib,L01EA,BCR-ABL tyrosine kinase inhibitors
+DB04871,Lorcaserin,A08AA,Centrally acting antiobesity products
+DB04938,Ospemifene,G03XC,Selective estrogen receptor modulators
+DB05271,Rotigotine,N04BC,Dopamine agonists
+DB06016,Cariprazine,N05AX,Other antipsychotics
+DB04948,Lofexidine,N07BC,Drugs used in opioid dependence
+DB06144,Sertindole,N05AE,Indole derivatives
+DB06203,Alogliptin,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors
+DB06203,Alogliptin,A10BD,Combinations of oral blood glucose lowering drugs
+DB06148,Mianserin,N06AX,Other antidepressants
+DB06204,Tapentadol,N02AX,Other opioids
+DB06292,Dapagliflozin,A10BD,Combinations of oral blood glucose lowering drugs
+DB06292,Dapagliflozin,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors
+DB06603,Panobinostat,L01XH,Histone deacetylase (HDAC) inhibitors
+DB06589,Pazopanib,L01EX,Other protein kinase inhibitors
+DB06684,Vilazodone,N06AX,Other antidepressants
+DB06702,Fesoterodine,G04BD,Drugs for urinary frequency and incontinence
+DB06608,Tafenoquine,P01BA,Aminoquinolines
+DB06700,Desvenlafaxine,N06AX,Other antidepressants
+DB06708,Lumefantrine,P01BF,"Artemisinin and derivatives, combinations"
+DB06820,Sulconazole,D01AC,Imidazole and triazole derivatives
+DB08807,Bopindolol,C07AA,"Beta blocking agents, non-selective"
+DB08808,Bupranolol,C07AA,"Beta blocking agents, non-selective"
+DB08918,Levomilnacipran,N06AX,Other antidepressants
+DB09039,Eliglustat,A16AX,Various alimentary tract and metabolism products
+DB09049,Naloxegol,A06AH,Peripheral opioid receptor antagonists
+DB09076,Umeclidinium,R03BB,Anticholinergics
+DB09128,Brexpiprazole,N05AX,Other antipsychotics
+DB09118,Stiripentol,N03AX,Other antiepileptics
+DB09078,Lenvatinib,L01EX,Other protein kinase inhibitors
+DB09167,Dosulepin,N06AA,Non-selective monoamine reuptake inhibitors
+DB09183,Dasabuvir,J05AP,Antivirals for treatment of HCV infections
+DB09224,Melperone,N05AD,Butyrophenone derivatives
+DB09238,Manidipine,C08CA,Dihydropyridine derivatives
+DB09291,Rolapitant,A04AD,Other antiemetics
+DB09570,Ixazomib,L01XG,Proteasome inhibitors
+DB11732,Lasmiditan,N02CC,Selective serotonin (5HT1) agonists
+DB11718,Encorafenib,L01EC,B-Raf serine-threonine kinase (BRAF) inhibitors
+DB11770,Talinolol,C07AB,"Beta blocking agents, selective"
+DB11979,Elagolix,H01CC,Anti-gonadotropin-releasing hormones
+DB12212,Landiolol,C07AB,"Beta blocking agents, selective"
+DB12500,Fedratinib,L01EJ,Janus-associated kinase (JAK) inhibitors
+DB12499,Clascoterone,D10AX,Other anti-acne preparations for topical use
+DB12523,Mizolastine,R06AX,Other antihistamines for systemic use
+DB13293,Ipecac,V03AB,Antidotes
+DB13293,Ipecac,R05CA,Expectorants
+DB13530,Mepindolol,C07AA,"Beta blocking agents, non-selective"
+DB13679,Dexchlorpheniramine,R06AB,Substituted alkylamines
+DB13775,Tertatolol,C07AA,"Beta blocking agents, non-selective"
+DB13874,Enasidenib,L01XM,Isocitrate dehydrogenase (IDH) inhibitors
+DB14881,Oliceridine,N02AX,Other opioids
+DB14761,Remdesivir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB15091,Upadacitinib,L04AF,Janus-associated kinase (JAK) inhibitors
+DB00305,Mitomycin,L01DC,Other cytotoxic antibiotics
+DB00698,Nitrofurantoin,J01XE,Nitrofuran derivatives
+DB00665,Nilutamide,L02BB,Anti-androgens
+DB00008,Peginterferon alfa-2a,L03AB,Interferons
+DB00011,Interferon alfa-n1,L03AB,Interferons
+DB00046,Insulin lispro,A10AD,"Insulins and analogues for injection, intermediate- or long-acting combined with fast-acting"
+DB00046,Insulin lispro,A10AC,"Insulins and analogues for injection, intermediate-acting"
+DB00046,Insulin lispro,A10AB,"Insulins and analogues for injection, fast-acting"
+DB00047,Insulin glargine,A10AE,"Insulins and analogues for injection, long-acting"
+DB00060,Interferon beta-1a,L03AB,Interferons
+DB00068,Interferon beta-1b,L03AB,Interferons
+DB00069,Interferon alfacon-1,L03AB,Interferons
+DB00105,Interferon alfa-2b,L03AB,Interferons
+DB00218,Moxifloxacin,J01MA,Fluoroquinolones
+DB00218,Moxifloxacin,S01AE,Fluoroquinolones
+DB00261,Anagrelide,L01XX,Other antineoplastic agents
+DB00296,Ropivacaine,N01BB,Amides
+DB00268,Ropinirole,N04BC,Dopamine agonists
+DB00365,Grepafloxacin,J01MA,Fluoroquinolones
+DB00428,Streptozocin,L01AD,Nitrosoureas
+DB00384,Triamterene,C03DB,Other potassium-sparing agents
+DB00418,Secobarbital,N05CA,"Barbiturates, plain"
+DB00400,Griseofulvin,D01AA,Antibiotics
+DB00400,Griseofulvin,D01BA,Antifungals for systemic use
+DB00440,Trimethoprim,J01EE,"Combinations of sulfonamides and trimethoprim, incl. derivatives"
+DB00440,Trimethoprim,J01EA,Trimethoprim and derivatives
+DB00382,Tacrine,N06DA,Anticholinesterases
+DB00487,Pefloxacin,J01MA,Fluoroquinolones
+DB00518,Albendazole,P02CA,Benzimidazole derivatives
+DB00553,Methoxsalen,D05BA,Psoralens for systemic use
+DB00553,Methoxsalen,D05AD,Psoralens for topical use
+DB00467,Enoxacin,J01MA,Fluoroquinolones
+DB00685,Trovafloxacin,J01MA,Fluoroquinolones
+DB00697,Tizanidine,M03BX,Other centrally acting agents
+DB00730,Thiabendazole,P02CA,Benzimidazole derivatives
+DB00730,Thiabendazole,D01AC,Imidazole and triazole derivatives
+DB00772,Malathion,P03AX,"Other ectoparasiticides, incl. scabicides"
+DB00740,Riluzole,N07XX,Other nervous system drugs
+DB00779,Nalidixic acid,J01MB,Other quinolones
+DB00806,Pentoxifylline,C04AD,Purine derivatives
+DB00817,Rosoxacin,J01MB,Other quinolones
+DB00794,Primidone,N03AA,Barbiturates and derivatives
+DB00927,Famotidine,A02BA,H2-receptor antagonists
+DB00851,Dacarbazine,L01AX,Other alkylating agents
+DB00980,Ramelteon,N05CH,Melatonin receptor agonists
+DB00978,Lomefloxacin,J01MA,Fluoroquinolones
+DB00978,Lomefloxacin,S01AE,Fluoroquinolones
+DB00827,Cinoxacin,J01MB,Other quinolones
+DB00969,Alosetron,A03AE,Serotonin receptor antagonists
+DB00998,Frovatriptan,N02CC,Selective serotonin (5HT1) agonists
+DB01002,Levobupivacaine,N01BB,Amides
+DB01059,Norfloxacin,J01MA,Fluoroquinolones
+DB01059,Norfloxacin,S01AE,Fluoroquinolones
+DB01097,Leflunomide,L04AK,Dihydroorotate dehydrogenase (DHODH) inhibitors
+DB01155,Gemifloxacin,J01MA,Fluoroquinolones
+DB01208,Sparfloxacin,J01MA,Fluoroquinolones
+DB01165,Ofloxacin,S02AA,Antiinfectives
+DB01165,Ofloxacin,J01MA,Fluoroquinolones
+DB01165,Ofloxacin,S01AE,Fluoroquinolones
+DB01223,Aminophylline,R03DA,Xanthines
+DB01405,Temafloxacin,J01MA,Fluoroquinolones
+DB01303,Oxtriphylline,R03DA,Xanthines
+DB01309,Insulin glulisine,A10AB,"Insulins and analogues for injection, fast-acting"
+DB01367,Rasagiline,N04BD,Monoamine oxidase B inhibitors
+DB01412,Theobromine,R03DA,Xanthines
+DB01412,Theobromine,C03BD,Xanthine derivatives
+DB01482,Fenethylline,N06BA,Centrally acting sympathomimetics
+DB01558,Bromazepam,N05BA,Benzodiazepine derivatives
+DB01609,Deferasirox,V03AC,Iron chelating agents
+DB05015,Belinostat,L01XH,Histone deacetylase (HDAC) inhibitors
+DB05990,Obeticholic acid,A05AA,Bile acids and derivatives
+DB05676,Apremilast,L04AA,Selective immunosuppressants
+DB06264,Tolperisone,M02AX,Other topical products for joint and muscular pain
+DB06264,Tolperisone,M03BX,Other centrally acting agents
+DB06210,Eltrombopag,B02BX,Other systemic hemostatics
+DB06479,Propentofylline,N06BC,Xanthine derivatives
+DB06771,Besifloxacin,S01AE,Fluoroquinolones
+DB06769,Bendamustine,L01AA,Nitrogen mustard analogues
+DB09071,Tasimelteon,N05CH,Melatonin receptor agonists
+DB06803,Niclosamide,P02DA,Salicylic acid derivatives
+DB08972,Flumequine,J01MB,Other quinolones
+DB08910,Pomalidomide,L04AX,Other immunosuppressants
+DB08880,Teriflunomide,L04AK,Dihydroorotate dehydrogenase (DHODH) inhibitors
+DB09185,Viloxazine,N06AX,Other antidepressants
+DB09122,Peginterferon beta-1a,L03AB,Interferons
+DB09225,Zotepine,N05AX,Other antipsychotics
+DB11198,Peppermint oil,A03AX,Other drugs for functional gastrointestinal disorders
+DB09330,Osimertinib,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors
+DB11791,Capmatinib,L01EX,Other protein kinase inhibitors
+DB11791,Capmatinib,L01EP,Cellular-mesenchymal-epithelial transition factor (c-MET) kinase inhibitors
+DB11932,Abametapir,P03AX,"Other ectoparasiticides, incl. scabicides"
+DB11967,Binimetinib,L01EE,Mitogen-activated protein kinase (MEK) inhibitors
+DB12945,Dihydralazine,C02DB,Hydrazinophthalazine derivatives
+DB12026,Voxilaprevir,J05AP,Antivirals for treatment of HCV infections
+DB13203,Bamifylline,R03DA,Xanthines
+DB13449,Proxyphylline,R03DA,Xanthines
+DB13627,Oxolinic acid,J01MB,Other quinolones
+DB13634,Pentifylline,C04AD,Purine derivatives
+DB13823,Pipemidic acid,J01MB,Other quinolones
+DB15119,Ropeginterferon alfa-2b,L03AB,Interferons
+DB05381,Histamine,L03AX,Other immunostimulants
+DB05381,Histamine,V04CG,Tests for gastric secretion
+DB00928,Azacitidine,L01BC,Pyrimidine analogues
+DB00441,Gemcitabine,L01BC,Pyrimidine analogues
+DB00191,Phentermine,A08AA,Centrally acting antiobesity products
+DB00186,Lorazepam,N05BA,Benzodiazepine derivatives
+DB00207,Azithromycin,S01AA,Antibiotics
+DB00207,Azithromycin,J01FA,Macrolides
+DB00231,Temazepam,N05CD,Benzodiazepine derivatives
+DB00213,Pantoprazole,A02BC,Proton pump inhibitors
+DB00204,Dofetilide,C01BD,"Antiarrhythmics, class III"
+DB00239,Oxiconazole,D01AC,Imidazole and triazole derivatives
+DB00239,Oxiconazole,G01AF,Imidazole derivatives
+DB00248,Cabergoline,G02CB,Prolactine inhibitors
+DB00248,Cabergoline,N04BC,Dopamine agonists
+DB00247,Methysergide,N02CA,Ergot alkaloids
+DB00254,Doxycycline,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00254,Doxycycline,J01AA,Tetracyclines
+DB00307,Bexarotene,L01XF,Retinoids for cancer treatment
+DB00309,Vindesine,L01CA,Vinca alkaloids and analogues
+DB00312,Pentobarbital,N05CA,"Barbiturates, plain"
+DB00301,Flucloxacillin,J01CF,Beta-lactamase resistant penicillins
+DB00270,Isradipine,C08CA,Dihydropyridine derivatives
+DB00337,Pimecrolimus,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB00346,Alfuzosin,G04CA,Alpha-adrenoreceptor antagonists
+DB00320,Dihydroergotamine,N02CA,Ergot alkaloids
+DB00347,Trimethadione,N03AC,Oxazolidine derivatives
+DB00351,Megestrol acetate,G03AC,Progestogens
+DB00351,Megestrol acetate,G03DB,Pregnadien derivatives
+DB00351,Megestrol acetate,L02AB,Progestogens
+DB00353,Methylergometrine,G02AB,Ergot alkaloids
+DB00378,Dydrogesterone,G03DB,Pregnadien derivatives
+DB00359,Sulfadiazine,J01EE,"Combinations of sulfonamides and trimethoprim, incl. derivatives"
+DB00359,Sulfadiazine,J01EC,Intermediate-acting sulfonamides
+DB00357,Aminoglutethimide,L02BG,Aromatase inhibitors
+DB00393,Nimodipine,C08CA,Dihydropyridine derivatives
+DB00402,Eszopiclone,N05CF,Benzodiazepine related drugs
+DB00539,Toremifene,L02BA,Anti-estrogens
+DB00520,Caspofungin,J02AX,Other antimycotics for systemic use
+DB00485,Dicloxacillin,J01CF,Beta-lactamase resistant penicillins
+DB00580,Valdecoxib,M01AH,Coxibs
+DB00589,Lisuride,N02CA,Ergot alkaloids
+DB00589,Lisuride,G02CB,Prolactine inhibitors
+DB00593,Ethosuximide,N03AD,Succinimide derivatives
+DB00559,Bosentan,C02KX,Antihypertensives for pulmonary arterial hypertension
+DB00602,Ivermectin,D11AX,Other dermatologicals
+DB00602,Ivermectin,P02CF,Avermectines
+DB00615,Rifabutin,A02BD,Combinations for eradication of Helicobacter pylori
+DB00615,Rifabutin,J04AB,Antibiotics
+DB00612,Bisoprolol,C07AB,"Beta blocking agents, selective"
+DB00673,Aprepitant,A04AD,Other antiemetics
+DB00617,Paramethadione,N03AC,Oxazolidine derivatives
+DB00681,Amphotericin B,J02AA,Antibiotics
+DB00681,Amphotericin B,G01AA,Antibiotics
+DB00681,Amphotericin B,A07AA,Antibiotics
+DB00681,Amphotericin B,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00690,Flurazepam,N05CD,Benzodiazepine derivatives
+DB00719,Azatadine,R06AX,Other antihistamines for systemic use
+DB00724,Imiquimod,D06BB,Antivirals
+DB00708,Sufentanil,N01AH,Opioid anesthetics
+DB00778,Roxithromycin,J01FA,Macrolides
+DB00812,Phenylbutazone,M01AA,Butylpyrazolidines
+DB00812,Phenylbutazone,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00736,Esomeprazole,A02BC,Proton pump inhibitors
+DB00736,Esomeprazole,M01AE,Propionic acid derivatives
+DB00696,Ergotamine,N02CA,Ergot alkaloids
+DB00823,Ethynodiol diacetate,G03DC,Estren derivatives
+DB00819,Acetazolamide,S01EC,Carbonic anhydrase inhibitors
+DB00826,Natamycin,G01AA,Antibiotics
+DB00826,Natamycin,S01AA,Antibiotics
+DB00826,Natamycin,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00826,Natamycin,D01AA,Antibiotics
+DB00826,Natamycin,A07AA,Antibiotics
+DB00872,Conivaptan,C03XA,Vasopressin antagonists
+DB00889,Granisetron,A04AA,Serotonin (5HT3) antagonists
+DB00906,Tiagabine,N03AG,Fatty acid derivatives
+DB00949,Felbamate,N03AX,Other antiepileptics
+DB00911,Tinidazole,P01AB,Nitroimidazole derivatives
+DB00911,Tinidazole,G01AF,Imidazole derivatives
+DB00911,Tinidazole,J01XD,Imidazole derivatives
+DB00947,Fulvestrant,L02BA,Anti-estrogens
+DB00954,Dirithromycin,J01FA,Macrolides
+DB00976,Telithromycin,J01FA,Macrolides
+DB00973,Ezetimibe,C10AX,Other lipid modifying agents
+DB00973,Ezetimibe,C10BA,Combinations of various lipid modifying agents
+DB01018,Guanfacine,C02AC,Imidazoline receptor agonists
+DB01030,Topotecan,L01CE,Topoisomerase 1 (TOP1) inhibitors
+DB01134,Desoxycorticosterone pivalate,H02AA,Mineralocorticoids
+DB01117,Atovaquone,P01BB,Biguanides
+DB01117,Atovaquone,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB01105,Sibutramine,A08AA,Centrally acting antiobesity products
+DB01130,Prednicarbate,D07AC,"Corticosteroids, potent (group III)"
+DB01085,Pilocarpine,N07AX,Other parasympathomimetics
+DB01085,Pilocarpine,S01EB,Parasympathomimetics
+DB01186,Pergolide,N04BC,Dopamine agonists
+DB01196,Estramustine,L01XX,Other antineoplastic agents
+DB01194,Brinzolamide,S01EC,Carbonic anhydrase inhibitors
+DB01200,Bromocriptine,G02CB,Prolactine inhibitors
+DB01200,Bromocriptine,N04BC,Dopamine agonists
+DB01220,Rifaximin,D06AX,Other antibiotics for topical use
+DB01220,Rifaximin,A07AA,Antibiotics
+DB01215,Estazolam,N05CD,Benzodiazepine derivatives
+DB01201,Rifapentine,J04AB,Antibiotics
+DB01253,Ergometrine,G02AB,Ergot alkaloids
+DB01333,Cefradine,J01DB,First-generation cephalosporins
+DB01260,Desonide,S01BA,"Corticosteroids, plain"
+DB01260,Desonide,D07AB,"Corticosteroids, moderately potent (group II)"
+DB01263,Posaconazole,J02AC,Triazole and tetrazole derivatives
+DB01256,Retapamulin,D06AX,Other antibiotics for topical use
+DB01319,Fosamprenavir,J05AE,Protease inhibitors
+DB01261,Sitagliptin,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors
+DB01261,Sitagliptin,A10BD,Combinations of oral blood glucose lowering drugs
+DB01352,Aprobarbital,N05CA,"Barbiturates, plain"
+DB01369,Quinupristin,J01FG,Streptogramins
+DB01393,Bezafibrate,C10AB,Fibrates
+DB01483,Barbital,N05CA,"Barbiturates, plain"
+DB01544,Flunitrazepam,N05CD,Benzodiazepine derivatives
+DB01589,Quazepam,N05CD,Benzodiazepine derivatives
+DB01588,Prazepam,N05BA,Benzodiazepine derivatives
+DB01559,Clotiazepam,N05BA,Benzodiazepine derivatives
+DB01656,Roflumilast,D05AX,Other antipsoriatics for topical use
+DB01656,Roflumilast,R03DX,Other systemic drugs for obstructive airway diseases
+DB01595,Nitrazepam,N05CD,Benzodiazepine derivatives
+DB01764,Dalfopristin,J01FG,Streptogramins
+DB01698,Rutin,C05CA,Bioflavonoids
+DB04743,Nimesulide,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB04743,Nimesulide,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB04825,Prenylamine,C01DX,Other vasodilators used in cardiac diseases
+DB04833,Methaqualone,N05CM,Other hypnotics and sedatives
+DB04838,Cyclandelate,C04AX,Other peripheral vasodilators
+DB04835,Maraviroc,J05AX,Other antivirals
+DB04842,Fluspirilene,N05AG,Diphenylbutylpiperidine derivatives
+DB04845,Ixabepilone,L01DC,Other cytotoxic antibiotics
+DB04908,Flibanserin,G02CX,Other gynecologicals
+DB04896,Milnacipran,N06AX,Other antidepressants
+DB05039,Indacaterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB05154,Pretomanid,J04AK,Other drugs for treatment of tuberculosis
+DB05351,Dexlansoprazole,A02BC,Proton pump inhibitors
+DB05541,Brivaracetam,N03AX,Other antiepileptics
+DB06174,Noscapine,R05DA,Opium alkaloids and derivatives
+DB06207,Silodosin,G04CA,Alpha-adrenoreceptor antagonists
+DB06212,Tolvaptan,C03XA,Vasopressin antagonists
+DB06218,Lacosamide,N03AX,Other antiepileptics
+DB06273,Tocilizumab,L04AC,Interleukin inhibitors
+DB06237,Avanafil,G04BE,Drugs used in erectile dysfunction
+DB06414,Etravirine,J05AG,Non-nucleoside reverse transcriptase inhibitors
+DB06470,Clomethiazole,N05CM,Other hypnotics and sedatives
+DB06616,Bosutinib,L01EA,BCR-ABL tyrosine kinase inhibitors
+DB06663,Pasireotide,H01CB,Somatostatin and analogues
+DB06712,Nilvadipine,C08CA,Dihydropyridine derivatives
+DB06742,Ambroxol,R02AD,"Anesthetics, local"
+DB06742,Ambroxol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB06742,Ambroxol,R05CB,Mucolytics
+DB06781,Difluprednate,D07AC,"Corticosteroids, potent (group III)"
+DB06781,Difluprednate,S01BA,"Corticosteroids, plain"
+DB06762,Pinacidil,C02DG,Guanidine derivatives
+DB06780,Desoxycorticosterone acetate,H02AA,Mineralocorticoids
+DB06786,Halcinonide,D07AD,"Corticosteroids, very potent (group IV)"
+DB06791,Lanreotide,H01CB,Somatostatin and analogues
+DB08439,Parecoxib,M01AH,Coxibs
+DB08811,Tofisopam,N05BA,Benzodiazepine derivatives
+DB08815,Lurasidone,N05AE,Indole derivatives
+DB08827,Lomitapide,C10AX,Other lipid modifying agents
+DB08877,Ruxolitinib,L01EJ,Janus-associated kinase (JAK) inhibitors
+DB08877,Ruxolitinib,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB08870,Brentuximab vedotin,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB08874,Fidaxomicin,A07AA,Antibiotics
+DB08875,Cabozantinib,L01EX,Other protein kinase inhibitors
+DB08882,Linagliptin,A10BD,Combinations of oral blood glucose lowering drugs
+DB08882,Linagliptin,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors
+DB08896,Regorafenib,L01EX,Other protein kinase inhibitors
+DB08903,Bedaquiline,J04AK,Other drugs for treatment of tuberculosis
+DB08905,Formestane,L02BG,Aromatase inhibitors
+DB08912,Dabrafenib,L01EC,B-Raf serine-threonine kinase (BRAF) inhibitors
+DB08933,Luliconazole,D01AC,Imidazole and triazole derivatives
+DB08911,Trametinib,L01EE,Mitogen-activated protein kinase (MEK) inhibitors
+DB08980,Fendiline,C08EA,Phenylalkylamine derivatives
+DB09017,Brotizolam,N05CD,Benzodiazepine derivatives
+DB09036,Siltuximab,L04AC,Interleukin inhibitors
+DB09063,Ceritinib,L01ED,Anaplastic lymphoma kinase (ALK) inhibitors
+DB09026,Aliskiren,C09XA,Renin-inhibitors
+DB09026,Aliskiren,C09DX,"Angiotensin II receptor blockers (ARBs), other combinations"
+DB09083,Ivabradine,C01EB,Other cardiac preparations
+DB09034,Suvorexant,N05CJ,Orexin receptor antagonists
+DB09099,Somatostatin,H01CB,Somatostatin and analogues
+DB09089,Trimebutine,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB09090,Pinaverium,A03AX,Other drugs for functional gastrointestinal disorders
+DB09030,Vorapaxar,B01AC,Platelet aggregation inhibitors excl. heparin
+DB09119,Eslicarbazepine acetate,N03AF,Carboxamide derivatives
+DB09101,Elvitegravir,J05AJ,Integrase inhibitors
+DB09101,Elvitegravir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB09123,Dienogest,G03AB,"Progestogens and estrogens, sequential preparations"
+DB09123,Dienogest,G03DB,Pregnadien derivatives
+DB09143,Sonidegib,L01XJ,Hedgehog pathway inhibitors
+DB09227,Barnidipine,C08CA,Dihydropyridine derivatives
+DB09216,Tolfenamic acid,M01AG,Fenamates
+DB09289,Tianeptine,N06AX,Other antidepressants
+DB11362,Selexipag,B01AC,Platelet aggregation inhibitors excl. heparin
+DB11442,Oleandomycin,J01FA,Macrolides
+DB11560,Lesinurad,M04AB,Preparations increasing uric acid excretion
+DB11581,Venetoclax,L01XX,Other antineoplastic agents
+DB11619,Gestrinone,G03XA,Antigonadotropins and similar agents
+DB11613,Velpatasvir,J05AP,Antivirals for treatment of HCV infections
+DB11742,Ebastine,R06AX,Other antihistamines for systemic use
+DB11636,Nomegestrol,G03DB,Pregnadien derivatives
+DB11730,Ribociclib,L01EF,Cyclin-dependent kinase (CDK) inhibitors
+DB11767,Sarilumab,L04AC,Interleukin inhibitors
+DB11799,Bictegravir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB11817,Baricitinib,L04AF,Janus-associated kinase (JAK) inhibitors
+DB11823,Esketamine,N06AX,Other antidepressants
+DB11823,Esketamine,N01AX,Other general anesthetics
+DB11901,Apalutamide,L02BB,Anti-androgens
+DB11942,Selinexor,L01XX,Other antineoplastic agents
+DB11952,Duvelisib,L01EM,Phosphatidylinositol-3-kinase (Pi3K) inhibitors
+DB11986,Entrectinib,L01EX,Other protein kinase inhibitors
+DB12010,Fostamatinib,B02BX,Other systemic hemostatics
+DB12015,Alpelisib,L01EM,Phosphatidylinositol-3-kinase (Pi3K) inhibitors
+DB12147,Erdafitinib,L01EN,Fibroblast growth factor receptor (FGFR) tyrosine kinase inhibitors
+DB12131,Vinpocetine,N06BX,Other psychostimulants and nootropics
+DB12240,Polatuzumab vedotin,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB12267,Brigatinib,L01ED,Anaplastic lymphoma kinase (ALK) inhibitors
+DB12278,Propiverine,G04BD,Drugs for urinary frequency and incontinence
+DB12371,Siponimod,L04AE,Sphingosine-1-phosphate (S1P) receptor modulators
+DB12457,Rimegepant,N02CD,Calcitonin gene-related peptide (CGRP) antagonists
+DB12474,Lynestrenol,G03DC,Estren derivatives
+DB12474,Lynestrenol,G03AC,Progestogens
+DB12474,Lynestrenol,G03AB,"Progestogens and estrogens, sequential preparations"
+DB12474,Lynestrenol,G03AA,"Progestogens and estrogens, fixed combinations"
+DB12489,Mirvetuximab Soravtansine,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB12825,Lefamulin,J01XX,Other antibacterials
+DB12887,Tazemetostat,L01XX,Other antineoplastic agents
+DB12808,Trifarotene,D10AD,Retinoids for topical use in acne
+DB12923,Gallopamil,C08DA,Phenylalkylamine derivatives
+DB13007,Enfortumab vedotin,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB13074,Macimorelin,V04CD,Tests for pituitary function
+DB13158,Clobetasone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB13158,Clobetasone,S01BA,"Corticosteroids, plain"
+DB13287,Miocamycin,J01FA,Macrolides
+DB13345,Dihydroergocristine,C04AE,Ergot alkaloids
+DB13456,Midecamycin,J01FA,Macrolides
+DB13385,Dihydroergocryptine,N04BC,Dopamine agonists
+DB13528,Chlormadinone,G03DB,Pregnadien derivatives
+DB13488,Bencyclane,C04AX,Other peripheral vasodilators
+DB13602,Promegestone,G03DB,Pregnadien derivatives
+DB13766,Lidoflazine,C08EX,Other non-selective calcium channel blockers
+DB13746,Bioallethrin,P03AC,"Pyrethrines, incl. synthetic compounds"
+DB13725,Terodiline,G04BD,Drugs for urinary frequency and incontinence
+DB13791,Penfluridol,N05AG,Diphenylbutylpiperidine derivatives
+DB13857,Demegestone,G03DB,Pregnadien derivatives
+DB13879,Glecaprevir,J05AP,Antivirals for treatment of HCV infections
+DB13981,Nomegestrol acetate,G03DB,Pregnadien derivatives
+DB13997,Baloxavir marboxil,J05AX,Other antivirals
+DB14568,Ivosidenib,L01XM,Isocitrate dehydrogenase (IDH) inhibitors
+DB14575,Eslicarbazepine,N03AF,Carboxamide derivatives
+DB14678,Norethindrone enanthate,G03DC,Estren derivatives
+DB14678,Norethindrone enanthate,G03AC,Progestogens
+DB14723,Larotrectinib,L01EX,Other protein kinase inhibitors
+DB14895,Vibegron,G04BD,Drugs for urinary frequency and incontinence
+DB15035,Zanubrutinib,L01EL,Bruton's tyrosine kinase (BTK) inhibitors
+DB14975,Voxelotor,B06AX,Other hematological agents
+DB15102,Pemigatinib,L01EN,Fibroblast growth factor receptor (FGFR) tyrosine kinase inhibitors
+DB15233,Avapritinib,L01EX,Other protein kinase inhibitors
+DB15685,Selpercatinib,L01EX,Other protein kinase inhibitors
+DB00491,Miglitol,A10BF,Alpha glucosidase inhibitors
+DB00198,Oseltamivir,J05AH,Neuraminidase inhibitors
+DB00519,Trandolapril,C09AA,"ACE inhibitors, plain"
+DB00519,Trandolapril,C09BB,ACE inhibitors and calcium channel blockers
+DB01086,Benzocaine,D04AB,Anesthetics for topical use
+DB01086,Benzocaine,N01BA,Esters of aminobenzoic acid
+DB01086,Benzocaine,R02AD,"Anesthetics, local"
+DB01086,Benzocaine,C05AD,Local anesthetics
+DB11181,Homatropine,S01FA,Anticholinergics
+DB11181,Homatropine,A03BB,"Belladonna alkaloids, semisynthetic, quaternary ammonium compounds"
+DB00222,Glimepiride,A10BD,Combinations of oral blood glucose lowering drugs
+DB00222,Glimepiride,A10BB,Sulfonylureas
+DB00177,Valsartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB00177,Valsartan,C09DX,"Angiotensin II receptor blockers (ARBs), other combinations"
+DB00177,Valsartan,C09DB,Angiotensin II receptor blockers (ARBs) and calcium channel blockers
+DB00263,Sulfisoxazole,J01EB,Short-acting sulfonamides
+DB00263,Sulfisoxazole,S01AB,Sulfonamides
+DB00323,Tolcapone,N04BX,Other dopaminergic agents
+DB00469,Tenoxicam,M01AC,Oxicams
+DB00465,Ketorolac,M01AB,Acetic acid derivatives and related substances
+DB00465,Ketorolac,S01BC,"Antiinflammatory agents, non-steroids"
+DB00465,Ketorolac,S01FB,Sympathomimetics excl. antiglaucoma preparations
+DB00486,Nabilone,A04AD,Other antiemetics
+DB00839,Tolazamide,A10BB,Sulfonylureas
+DB00621,Oxandrolone,A14AA,Androstan derivatives
+DB00869,Dorzolamide,S01EC,Carbonic anhydrase inhibitors
+DB00374,Treprostinil,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00891,Sulfapyridine,J01EB,Short-acting sulfonamides
+DB01251,Gliquidone,A10BB,Sulfonylureas
+DB01176,Cyclizine,R06AE,Piperazine derivatives
+DB01080,Vigabatrin,N03AG,Fatty acid derivatives
+DB06150,Sulfadimethoxine,J01ED,Long-acting sulfonamides
+DB05219,Crisaborole,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB08962,Glibornuride,A10BB,Sulfonylureas
+DB08798,Sulfamoxole,J01EC,Intermediate-acting sulfonamides
+DB08798,Sulfamoxole,J01EE,"Combinations of sulfonamides and trimethoprim, incl. derivatives"
+DB11611,Lifitegrast,S01XA,Other ophthalmologicals
+DB06736,Aceclofenac,M01AB,Acetic acid derivatives and related substances
+DB06736,Aceclofenac,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB06725,Lornoxicam,M01AC,Oxicams
+DB09080,Olodaterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB13136,Fluindione,B01AA,Vitamin K antagonists
+DB11995,Avatrombopag,B02BX,Other systemic hemostatics
+DB13406,Carbutamide,A10BB,Sulfonylureas
+DB00242,Cladribine,L04AA,Selective immunosuppressants
+DB00242,Cladribine,L01BB,Purine analogues
+DB14033,Acetyl sulfisoxazole,J01EB,Short-acting sulfonamides
+DB14033,Acetyl sulfisoxazole,S01AB,Sulfonamides
+DB00631,Clofarabine,L01BB,Purine analogues
+DB00205,Pyrimethamine,P01BD,Diaminopyrimidines
+DB00799,Tazarotene,D05AX,Other antipsoriatics for topical use
+DB09296,Ombitasvir,J05AP,Antivirals for treatment of HCV infections
+DB11632,Opicapone,N04BX,Other dopaminergic agents
+DB01046,Lubiprostone,A06AX,Other drugs for constipation
+DB09212,Loxoprofen,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB09212,Loxoprofen,M01AE,Propionic acid derivatives
+DB00718,Adefovir dipivoxil,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB01043,Memantine,N06DX,Other anti-dementia drugs
+DB01043,Memantine,N06DA,Anticholinesterases
+DB01213,Fomepizole,V03AB,Antidotes
+DB00109,Enfuvirtide,J05AX,Other antivirals
+DB00883,Isosorbide dinitrate,C01DA,Organic nitrates
+DB00883,Isosorbide dinitrate,C05AE,Muscle relaxants
+DB06637,Dalfampridine,N07XX,Other nervous system drugs
+DB08868,Fingolimod,L04AE,Sphingosine-1-phosphate (S1P) receptor modulators
+DB00395,Carisoprodol,M03BA,Carbamic acid esters
+DB00474,Methohexital,N05CA,"Barbiturates, plain"
+DB00474,Methohexital,N01AF,"Barbiturates, plain"
+DB00599,Thiopental,N05CA,"Barbiturates, plain"
+DB00599,Thiopental,N01AF,"Barbiturates, plain"
+DB00966,Telmisartan,C09DB,Angiotensin II receptor blockers (ARBs) and calcium channel blockers
+DB00966,Telmisartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB00849,Methylphenobarbital,N03AA,Barbiturates and derivatives
+DB05246,Methsuximide,N03AD,Succinimide derivatives
+DB12319,Benzbromarone,M04AB,Preparations increasing uric acid excretion
+DB01437,Glutethimide,N05CE,Piperidinedione derivatives
+DB04552,Niflumic acid,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB04552,Niflumic acid,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB01024,Mycophenolic acid,L04AA,Selective immunosuppressants
+DB00390,Digoxin,C01AA,Digitalis glycosides
+DB04953,Ezogabine,N03AX,Other antiepileptics
+DB00426,Famciclovir,S01AD,Antivirals
+DB00426,Famciclovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB09038,Empagliflozin,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors
+DB09038,Empagliflozin,A10BD,Combinations of oral blood glucose lowering drugs
+DB08930,Dolutegravir,J05AJ,Integrase inhibitors
+DB08930,Dolutegravir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00484,Brimonidine,D11AX,Other dermatologicals
+DB00484,Brimonidine,S01EA,Sympathomimetics in glaucoma therapy
+DB00484,Brimonidine,S01GA,Sympathomimetics used as decongestants
+DB00513,Aminocaproic acid,B02AA,Amino acids
+DB01048,Abacavir,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB01048,Abacavir,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB00350,Minoxidil,C02DC,Pyrimidine derivatives
+DB00350,Minoxidil,D11AX,Other dermatologicals
+DB06817,Raltegravir,J05AJ,Integrase inhibitors
+DB05018,Migalastat,A16AX,Various alimentary tract and metabolism products
+DB00704,Naltrexone,N07BB,Drugs used in alcohol dependence
+DB00704,Naltrexone,A08AA,Centrally acting antiobesity products
+DB00704,Naltrexone,N02AA,Natural opium alkaloids
+DB12020,Tecovirimat,J05AX,Other antivirals
+DB13878,Pibrentasvir,J05AP,Antivirals for treatment of HCV infections
+DB00325,Nitroprusside,C02DD,Nitroferricyanide derivatives
+DB12893,Sacituzumab govitecan,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB01407,Clenbuterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB01407,Clenbuterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB01143,Amifostine,V03AF,Detoxifying agents for antineoplastic treatment
+DB00643,Mebendazole,P02CA,Benzimidazole derivatives
+DB13132,Artemisinin,P01BE,"Artemisinin and derivatives, plain"
+DB00867,Ritodrine,G02CA,"Sympathomimetics, labour repressants"
+DB11640,Amifampridine,N07XX,Other nervous system drugs
+DB04930,Permethrin,P03AC,"Pyrethrines, incl. synthetic compounds"
+DB00244,Mesalazine,A07EC,Aminosalicylic acid and similar agents
+DB06230,Nalmefene,N07BB,Drugs used in alcohol dependence
+DB00434,Cyproheptadine,R06AX,Other antihistamines for systemic use
+DB13783,Acemetacin,M01AB,Acetic acid derivatives and related substances
+DB11691,Naldemedine,A06AH,Peripheral opioid receptor antagonists
+DB06401,Bazedoxifene,G03XC,Selective estrogen receptor modulators
+DB06401,Bazedoxifene,G03CC,"Estrogens, combinations with other drugs"
+DB11095,Desirudin,B01AE,Direct thrombin inhibitors
+DB09325,Sodium fluoride,A12CD,Fluoride
+DB09325,Sodium fluoride,A01AA,Caries prophylactic agents
+DB08904,Certolizumab pegol,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors
+DB06822,Tinzaparin,B01AB,Heparin group
+DB00300,Tenofovir disoproxil,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00300,Tenofovir disoproxil,J05AR,"Antivirals for treatment of HIV infections, combinations"
+DB15598,Ferric maltol,B03AB,"Iron trivalent, oral preparations"
+DB00290,Bleomycin,L01DC,Other cytotoxic antibiotics
+DB08826,Deferiprone,V03AC,Iron chelating agents
+DB13141,Ambroxol acefyllinate,R05CB,Mucolytics
+DB13141,Ambroxol acefyllinate,R02AD,"Anesthetics, local"
+DB06698,Betahistine,N07CA,Antivertigo preparations
+DB09303,Evolocumab,C10AX,Other lipid modifying agents
+DB06153,Pizotifen,N02CX,Other antimigraine preparations
+DB00114,Pyridoxal phosphate,A11HA,Other plain vitamin preparations
+DB00125,Arginine,B05XB,Amino acids
+DB11300,Thrombin,B02BC,Local hemostatics
+DB11300,Thrombin,B02BD,Blood coagulation factors
+DB01017,Minocycline,D10AF,Antiinfectives for treatment of acne
+DB01017,Minocycline,J01AA,Tetracyclines
+DB01017,Minocycline,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB09092,Xanthinol,C04AD,Purine derivatives
+DB00651,Dyphylline,R03DA,Xanthines
+DB04932,Defibrotide,B01AX,Other antithrombotic agents
+DB00043,Omalizumab,R03DX,Other systemic drugs for obstructive airway diseases
+DB11312,Protein C,B01AD,Enzymes
+DB00055,Drotrecogin alfa,B01AD,Enzymes
+DB11572,Thrombin alfa,B02BD,Blood coagulation factors
+DB11572,Thrombin alfa,B02BC,Local hemostatics
+DB00795,Sulfasalazine,A07EC,Aminosalicylic acid and similar agents
+DB00991,Oxaprozin,M01AE,Propionic acid derivatives
+DB01014,Balsalazide,A07EC,Aminosalicylic acid and similar agents
+DB01399,Salsalate,N02BA,Salicylic acid and derivatives
+DB01600,Tiaprofenic acid,M01AE,Propionic acid derivatives
+DB06802,Nepafenac,S01BC,"Antiinflammatory agents, non-steroids"
+DB09215,Droxicam,M01AC,Oxicams
+DB11071,Phenyl salicylate,G04BX,Other urologicals
+DB13346,Bufexamac,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB13346,Bufexamac,M01AB,Acetic acid derivatives and related substances
+DB00408,Loxapine,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB00800,Fenoldopam,C01CA,Adrenergic and dopaminergic agents
+DB01608,Periciazine,N05AC,Phenothiazines with piperidine structure
+DB01239,Chlorprothixene,N05AF,Thioxanthene derivatives
+DB09286,Pipamperone,N05AD,Butyrophenone derivatives
+DB00048,Collagenase clostridium histolyticum,M09AB,Enzymes
+DB08871,Eribulin,L01XX,Other antineoplastic agents
+DB06151,Acetylcysteine,R05CB,Mucolytics
+DB06151,Acetylcysteine,V03AB,Antidotes
+DB06151,Acetylcysteine,S01XA,Other ophthalmologicals
+DB14751,Mecasermin rinfabate,H01AC,Somatropin and somatropin agonists
+DB08862,Cholecystokinin,V04CK,Tests for pancreatic function
+DB00147,Pyridoxal,A11HA,Other plain vitamin preparations
+DB00376,Trihexyphenidyl,N04AA,Tertiary amines
+DB00383,Oxyphencyclimine,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB00424,Hyoscyamine,A03BA,"Belladonna alkaloids, tertiary amines"
+DB00387,Procyclidine,N04AA,Tertiary amines
+DB00462,Methscopolamine bromide,A03BB,"Belladonna alkaloids, semisynthetic, quaternary ammonium compounds"
+DB00462,Methscopolamine bromide,S01FA,Anticholinergics
+DB00505,Tridihexethyl,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB00809,Tropicamide,S01FA,Anticholinergics
+DB00725,Homatropine methylbromide,S01FA,Anticholinergics
+DB00725,Homatropine methylbromide,A03BB,"Belladonna alkaloids, semisynthetic, quaternary ammonium compounds"
+DB00572,Atropine,S01FA,Anticholinergics
+DB00572,Atropine,A03BA,"Belladonna alkaloids, tertiary amines"
+DB00572,Atropine,V03AB,Antidotes
+DB00747,Scopolamine,A04AD,Other antiemetics
+DB00747,Scopolamine,S01FA,Anticholinergics
+DB00747,Scopolamine,N05CM,Other hypnotics and sedatives
+DB01226,Mivacurium,M03AC,Other quaternary ammonium compounds
+DB00835,Brompheniramine,R06AB,Substituted alkylamines
+DB00986,Glycopyrronium,D11AA,Antihidrotics
+DB01019,Bethanechol,N07AB,Choline esters
+DB01625,Isopropamide,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB03128,Acetylcholine,S01EB,Parasympathomimetics
+DB04843,Mepenzolate,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB06709,Methacholine,V04CX,Other diagnostic agents
+DB06787,Hexocyclium,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB13720,Diphemanil,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB09300,Butylscopolamine,A03BB,"Belladonna alkaloids, semisynthetic, quaternary ammonium compounds"
+DB11235,Thonzylamine,D04AA,Antihistamines for topical use
+DB11235,Thonzylamine,R06AC,Substituted ethylene diamines
+DB11235,Thonzylamine,R01AC,"Antiallergic agents, excl. corticosteroids"
+DB00761,Potassium chloride,B05XA,Electrolyte solutions
+DB00761,Potassium chloride,A12BA,Potassium
+DB00001,Lepirudin,B01AE,Direct thrombin inhibitors
+DB09109,Turoctocog alfa,B02BD,Blood coagulation factors
+DB11166,Antithrombin Alfa,B01AB,Heparin group
+DB00855,Aminolevulinic acid,L01XD,Sensitizers used in photodynamic/radiation therapy
+DB00123,L-Lysine,B05XB,Amino acids
+DB00431,Lindane,P03AB,Chlorine containing products
+DB01108,Trilostane,H02CA,Anticorticosteroids
+DB01296,Glucosamine,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB00275,Olmesartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB00876,Eprosartan,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB08822,Azilsartan medoxomil,C09CA,"Angiotensin II receptor blockers (ARBs), plain"
+DB00429,Carboprost tromethamine,G02AD,Prostaglandins
+DB11842,Angiotensin II,C01CX,Other cardiac stimulants
+DB00917,Dinoprostone,G02AD,Prostaglandins
+DB00770,Alprostadil,G04BE,Drugs used in erectile dysfunction
+DB00770,Alprostadil,C01EA,Prostaglandins
+DB00929,Misoprostol,G02AD,Prostaglandins
+DB00929,Misoprostol,A02BB,Prostaglandins
+DB00929,Misoprostol,M01AE,Propionic acid derivatives
+DB01088,Iloprost,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00073,Rituximab,L01FA,CD20 (Clusters of Differentiation 20) inhibitors
+DB00081,Tositumomab,V10XA,Iodine (131I) compounds
+DB06650,Ofatumumab,L01FA,CD20 (Clusters of Differentiation 20) inhibitors
+DB06650,Ofatumumab,L04AG,Monoclonal antibodies
+DB08935,Obinutuzumab,L01FA,CD20 (Clusters of Differentiation 20) inhibitors
+DB11988,Ocrelizumab,L04AG,Monoclonal antibodies
+DB05187,Elafibranor,A05AX,Other drugs for bile therapy
+DB09064,Ciprofibrate,C10AB,Fibrates
+DB13873,Fenofibric acid,C10AB,Fibrates
+DB09098,Somatrem,H01AC,Somatropin and somatropin agonists
+DB00210,Adapalene,D10AD,Retinoids for topical use in acne
+DB00087,Alemtuzumab,L04AG,Monoclonal antibodies
+DB08810,Cinitapride,A03FA,Propulsives
+DB00276,Amsacrine,L01XX,Other antineoplastic agents
+DB01162,Terazosin,G04CA,Alpha-adrenoreceptor antagonists
+DB00308,Ibutilide,C01BD,"Antiarrhythmics, class III"
+DB00219,Oxyphenonium,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB11186,Pentoxyverine,R05DB,Other cough suppressants
+DB11386,Chlorobutanol,A04AD,Other antiemetics
+DB00354,Buclizine,R06AE,Piperazine derivatives
+DB00483,Gallamine triethiodide,M03AC,Other quaternary ammonium compounds
+DB00670,Pirenzepine,A02BX,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD)
+DB00782,Propantheline,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB00804,Dicyclomine,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB01618,Molindone,N05AE,Indole derivatives
+DB01148,Flavoxate,G04BD,Drugs for urinary frequency and incontinence
+DB00716,Nedocromil,R03BC,"Antiallergic agents, excl. corticosteroids"
+DB00716,Nedocromil,S01GX,Other antiallergics
+DB00716,Nedocromil,R01AC,"Antiallergic agents, excl. corticosteroids"
+DB00583,Levocarnitine,A16AA,Amino acids and derivatives
+DB01240,Epoprostenol,B01AC,Platelet aggregation inhibitors excl. heparin
+DB06441,Cangrelor,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00797,Tolazoline,C04AB,Imidazoline derivatives
+DB00797,Tolazoline,M02AX,Other topical products for joint and muscular pain
+DB08806,Roxatidine acetate,A02BA,H2-receptor antagonists
+DB14488,Ferrous gluconate,B03AA,"Iron bivalent, oral preparations"
+DB14489,Ferrous succinate,B03AA,"Iron bivalent, oral preparations"
+DB14490,Ferrous ascorbate,B03AA,"Iron bivalent, oral preparations"
+DB14501,Ferrous glycine sulfate,B03AA,"Iron bivalent, oral preparations"
+DB14491,Ferrous fumarate,B03AA,"Iron bivalent, oral preparations"
+DB14491,Ferrous fumarate,B03AD,Iron in combination with folic acid
+DB04272,Citric acid,A09AB,Acid preparations
+DB00368,Norepinephrine,C01CA,Adrenergic and dopaminergic agents
+DB06706,Isometheptene,A03AX,Other drugs for functional gastrointestinal disorders
+DB01089,Deserpidine,C02AA,Rauwolfia alkaloids
+DB00579,Mazindol,A08AA,Centrally acting antiobesity products
+DB01599,Probucol,C10AX,Other lipid modifying agents
+DB00756,Hexachlorophene,D08AE,Phenol and derivatives
+DB01431,Allylestrenol,G03DC,Estren derivatives
+DB00890,Dienestrol,G03CB,"Synthetic estrogens, plain"
+DB00890,Dienestrol,G03CC,"Estrogens, combinations with other drugs"
+DB04573,Estriol,G03CC,"Estrogens, combinations with other drugs"
+DB04573,Estriol,G03CA,"Natural and semisynthetic estrogens, plain"
+DB04824,Phenolphthalein,A06AB,Contact laxatives
+DB06374,Elacestrant,L02BA,Anti-estrogens
+DB09369,Polyestradiol phosphate,L02AA,Estrogens
+DB01025,Amlexanox,A01AD,Other agents for local oral treatment
+DB01025,Amlexanox,R03DX,Other systemic drugs for obstructive airway diseases
+DB01063,Acetophenazine,N05AB,Phenothiazines with piperazine structure
+DB00984,Nandrolone phenpropionate,A14AB,Estren derivatives
+DB00984,Nandrolone phenpropionate,S01XA,Other ophthalmologicals
+DB06718,Stanozolol,A14AA,Androstan derivatives
+DB08604,Triclosan,D09AA,Medicated dressings with antiinfectives
+DB08604,Triclosan,D08AE,Phenol and derivatives
+DB00014,Goserelin,L02AE,Gonadotropin releasing hormone analogues
+DB00050,Cetrorelix,H01CC,Anti-gonadotropin-releasing hormones
+DB00044,Lutropin alfa,G03GA,Gonadotropins
+DB01179,Podofilox,D06BB,Antivirals
+DB01438,Phenazopyridine,G04BX,Other urologicals
+DB01121,Phenacemide,N03AX,Other antiepileptics
+DB00097,Choriogonadotropin alfa,G03GA,Gonadotropins
+DB01620,Pheniramine,R06AB,Substituted alkylamines
+DB01620,Pheniramine,D04AA,Antihistamines for topical use
+DB12874,Quizartinib,L01EX,Other protein kinase inhibitors
+DB01677,Fumaric Acid,D05AX,Other antipsoriatics for topical use
+DB00652,Pentazocine,N02AD,Benzomorphan derivatives
+DB04895,Pegaptanib,S01LA,Antineovascularisation agents
+DB09014,Captodiame,N05BB,Diphenylmethane derivatives
+DB01270,Ranibizumab,S01LA,Antineovascularisation agents
+DB00112,Bevacizumab,S01LA,Antineovascularisation agents
+DB00112,Bevacizumab,L01FG,VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors
+DB14864,Brolucizumab,S01LA,Antineovascularisation agents
+DB08885,Aflibercept,L01XX,Other antineoplastic agents
+DB08885,Aflibercept,S01LA,Antineovascularisation agents
+DB15303,Faricimab,S01LA,Antineovascularisation agents
+DB09059,Atosiban,G02CX,Other gynecologicals
+DB14642,Lypressin,H01BA,Vasopressin and analogues
+DB01102,Arbutamine,C01CA,Adrenergic and dopaminergic agents
+DB02638,Terlipressin,H01BA,Vasopressin and analogues
+DB00221,Isoetharine,R03AC,Selective beta-2-adrenoreceptor agonists
+DB00221,Isoetharine,R03CC,Selective beta-2-adrenoreceptor agonists
+DB01288,Fenoterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB01288,Fenoterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB01288,Fenoterol,G02CA,"Sympathomimetics, labour repressants"
+DB01291,Pirbuterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB01291,Pirbuterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB13781,Xamoterol,C01CX,Other cardiac stimulants
+DB00807,Proparacaine,S01HA,Local anesthetics
+DB00645,Dyclonine,N01BX,Other local anesthetics
+DB00645,Dyclonine,R02AD,"Anesthetics, local"
+DB00961,Mepivacaine,N01BB,Amides
+DB11081,Aluminum chloride,D10AX,Other anti-acne preparations for topical use
+DB00975,Dipyridamole,B01AC,Platelet aggregation inhibitors excl. heparin
+DB05889,Inotuzumab ozogamicin,L01FB,CD22 (Clusters of Differentiation 22) inhibitors
+DB12688,Moxetumomab Pasudotox,L01FB,CD22 (Clusters of Differentiation 22) inhibitors
+DB00680,Moricizine,C01BG,"Other antiarrhythmics, class I and III"
+DB00106,Abarelix,L02BX,Other hormone antagonists and related agents
+DB00750,Prilocaine,N01BB,Amides
+DB00644,Gonadorelin,V04CM,Tests for fertility disturbances
+DB00644,Gonadorelin,H01CA,Gonadotropin-releasing hormones
+DB00007,Leuprolide,L02AE,Gonadotropin releasing hormone analogues
+DB00666,Nafarelin,H01CA,Gonadotropin-releasing hormones
+DB06699,Degarelix,L02BX,Other hormone antagonists and related agents
+DB06785,Ganirelix,H01CC,Anti-gonadotropin-releasing hormones
+DB06788,Histrelin,L02AE,Gonadotropin releasing hormone analogues
+DB06825,Triptorelin,L02AE,Gonadotropin releasing hormone analogues
+DB00102,Becaplermin,D03AX,Other cicatrizants
+DB00102,Becaplermin,A01AD,Other agents for local oral treatment
+DB09283,Trapidil,C01DX,Other vasodilators used in cardiac diseases
+DB00029,Anistreplase,B01AD,Enzymes
+DB00009,Alteplase,B01AD,Enzymes
+DB00009,Alteplase,S01XA,Other ophthalmologicals
+DB01382,Glymidine,A10BC,Sulfonamides (heterocyclic)
+DB00031,Tenecteplase,B01AD,Enzymes
+DB00302,Tranexamic acid,B02AA,Amino acids
+DB00015,Reteplase,B01AD,Enzymes
+DB00331,Metformin,A10BD,Combinations of oral blood glucose lowering drugs
+DB00331,Metformin,A10BA,Biguanides
+DB00569,Fondaparinux,B01AX,Other antithrombotic agents
+DB09075,Edoxaban,B01AF,Direct factor Xa inhibitors
+DB09258,Bemiparin,B01AB,Heparin group
+DB13923,Emicizumab,B02BX,Other systemic hemostatics
+DB00837,Progabide,N03AG,Fatty acid derivatives
+DB00181,Baclofen,M03BX,Other centrally acting agents
+DB00492,Fosinopril,C09AA,"ACE inhibitors, plain"
+DB00691,Moexipril,C09AA,"ACE inhibitors, plain"
+DB01180,Rescinnamine,C02AA,Rauwolfia alkaloids
+DB00722,Lisinopril,C09AA,"ACE inhibitors, plain"
+DB01340,Cilazapril,C09AA,"ACE inhibitors, plain"
+DB01348,Spirapril,C09AA,"ACE inhibitors, plain"
+DB13166,Zofenopril,C09AA,"ACE inhibitors, plain"
+DB00606,Cyclothiazide,C03AA,"Thiazides, plain"
+DB06439,Tyloxapol,R05CA,Expectorants
+DB05254,Fibrinolysin,B06AA,Enzymes
+DB05254,Fibrinolysin,B01AD,Enzymes
+DB09401,Isosorbide,C01DA,Organic nitrates
+DB11994,Diacerein,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB00600,Monobenzone,D11AX,Other dermatologicals
+DB00548,Azelaic acid,D10AX,Other anti-acne preparations for topical use
+DB11254,Hexylresorcinol,R02AA,Antiseptics
+DB00480,Lenalidomide,L04AX,Other immunosuppressants
+DB09292,Sacubitril,C09DX,"Angiotensin II receptor blockers (ARBs), other combinations"
+DB00232,Methyclothiazide,C03AA,"Thiazides, plain"
+DB00423,Methocarbamol,M03BA,Carbamic acid esters
+DB00880,Chlorothiazide,C03AA,"Thiazides, plain"
+DB00703,Methazolamide,S01EC,Carbonic anhydrase inhibitors
+DB01144,Diclofenamide,S01EC,Carbonic anhydrase inhibitors
+DB01325,Quinethazone,C03BA,"Sulfonamides, plain"
+DB09472,Sodium sulfate,A06AD,Osmotically acting laxatives
+DB09472,Sodium sulfate,A12CA,Sodium
+DB09121,Aurothioglucose,M01CB,Gold preparations
+DB06754,Danaparoid,B01AB,Heparin group
+DB08813,Nadroparin,B01AB,Heparin group
+DB03904,Urea,D02AE,Carbamide products
+DB03904,Urea,B05BC,Solutions producing osmotic diuresis
+DB03904,Urea,V04CX,Other diagnostic agents
+DB00413,Pramipexole,N04BC,Dopamine agonists
+DB00449,Dipivefrin,S01EA,Sympathomimetics in glaucoma therapy
+DB00692,Phentolamine,C04AB,Imidazoline derivatives
+DB00692,Phentolamine,V03AB,Antidotes
+DB00935,Oxymetazoline,R01AB,"Sympathomimetics, combinations excl. corticosteroids"
+DB00935,Oxymetazoline,S01GA,Sympathomimetics used as decongestants
+DB00935,Oxymetazoline,R01AA,"Sympathomimetics, plain"
+DB00935,Oxymetazoline,D11AX,Other dermatologicals
+DB00925,Phenoxybenzamine,C04AX,Other peripheral vasodilators
+DB00964,Apraclonidine,S01EA,Sympathomimetics in glaucoma therapy
+DB06623,Flupirtine,N02BG,Other analgesics and antipyretics
+DB06711,Naphazoline,R01AB,"Sympathomimetics, combinations excl. corticosteroids"
+DB06711,Naphazoline,S01GA,Sympathomimetics used as decongestants
+DB06711,Naphazoline,R01AA,"Sympathomimetics, plain"
+DB06694,Xylometazoline,R01AA,"Sympathomimetics, plain"
+DB06694,Xylometazoline,R01AB,"Sympathomimetics, combinations excl. corticosteroids"
+DB06694,Xylometazoline,S01GA,Sympathomimetics used as decongestants
+DB09242,Moxonidine,C02AC,Imidazoline receptor agonists
+DB11738,Rilmenidine,C02AC,Imidazoline receptor agonists
+DB01616,Alverine,A03AX,Other drugs for functional gastrointestinal disorders
+DB00422,Methylphenidate,N06BA,Centrally acting sympathomimetics
+DB00618,Demeclocycline,J01AA,Tetracyclines
+DB00618,Demeclocycline,D06AA,Tetracycline and derivatives
+DB00728,Rocuronium,M03AC,Other quaternary ammonium compounds
+DB00509,Dextrothyroxine,C10AX,Other lipid modifying agents
+DB11699,Tropisetron,A04AA,Serotonin (5HT3) antagonists
+DB03604,Tiratricol,H03AA,Thyroid hormones
+DB03604,Tiratricol,D11AX,Other dermatologicals
+DB08329,Sulthiame,N03AX,Other antiepileptics
+DB00293,Raltitrexed,L01BA,Folic acid analogues
+DB01073,Fludarabine,L01BB,Purine analogues
+DB00686,Pentosan polysulfate,G04BX,Other urologicals
+DB00686,Pentosan polysulfate,C05BA,Heparins or heparinoids for topical use
+DB02329,Carbenoxolone,A02BX,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD)
+DB00798,Gentamicin,J01GB,Other aminoglycosides
+DB00798,Gentamicin,S03AA,Antiinfectives
+DB00798,Gentamicin,S02AA,Antiinfectives
+DB00798,Gentamicin,D06AX,Other antibiotics for topical use
+DB00798,Gentamicin,S01AA,Antibiotics
+DB11644,Tafamidis,N07XX,Other nervous system drugs
+DB11693,Voclosporin,L04AD,Calcineurin inhibitors
+DB06283,Ziconotide,N02BG,Other analgesics and antipyretics
+DB11363,Alectinib,L01ED,Anaplastic lymphoma kinase (ALK) inhibitors
+DB08954,Ifenprodil,C04AX,Other peripheral vasodilators
+DB08964,Gemeprost,G02AD,Prostaglandins
+DB05578,Ramucirumab,L01FG,VEGF/VEGFR (Vascular Endothelial Growth Factor / -Receptor) inhibitors
+DB00464,Sodium tetradecyl sulfate,C05BB,Sclerosing agents for local injection
+DB00306,Talbutal,N05CA,"Barbiturates, plain"
+DB00463,Metharbital,N03AA,Barbiturates and derivatives
+DB00371,Meprobamate,N05BC,Carbamates
+DB01351,Amobarbital,N05CA,"Barbiturates, plain"
+DB01353,Butobarbital,N05CA,"Barbiturates, plain"
+DB05087,Ganaxolone,N03AX,Other antiepileptics
+DB00094,Urofollitropin,G03GA,Gonadotropins
+DB00099,Filgrastim,L03AA,Colony stimulating factors
+DB06243,Eflornithine,P01CX,Other agents against leishmaniasis and trypanosomiasis
+DB06243,Eflornithine,L01XX,Other antineoplastic agents
+DB06243,Eflornithine,D11AX,Other dermatologicals
+DB14783,Diroximel fumarate,L04AX,Other immunosuppressants
+DB00038,Oprelvekin,L03AC,Interleukins
+DB00524,Metolazone,C03BA,"Sulfonamides, plain"
+DB00611,Butorphanol,N02AF,Morphinan derivatives
+DB13800,Calcium levulinate,A12AA,Calcium
+DB00844,Nalbuphine,N02AF,Morphinan derivatives
+DB00899,Remifentanil,N01AH,Opioid anesthetics
+DB01081,Diphenoxylate,A07DA,Antipropulsives
+DB09272,Eluxadoline,A07DA,Antipropulsives
+DB09209,Pholcodine,R05DA,Opium alkaloids and derivatives
+DB06274,Alvimopan,A06AH,Peripheral opioid receptor antagonists
+DB00545,Pyridostigmine,N07AA,Anticholinesterases
+DB00733,Pralidoxime,V03AB,Antidotes
+DB00944,Demecarium,S01EB,Parasympathomimetics
+DB00989,Rivastigmine,N06DA,Anticholinesterases
+DB00981,Physostigmine,S01EB,Parasympathomimetics
+DB00981,Physostigmine,V03AB,Antidotes
+DB01010,Edrophonium,V04CX,Other diagnostic agents
+DB13503,Tyrothricin,R02AB,Antibiotics
+DB13503,Tyrothricin,S01AA,Antibiotics
+DB13503,Tyrothricin,D06AX,Other antibiotics for topical use
+DB06751,Drotaverine,A03AD,Papaverine and derivatives
+DB00017,Salmon calcitonin,H05BA,Calcitonin preparations
+DB01278,Pramlintide,A10BX,"Other blood glucose lowering drugs, excl. insulins"
+DB11582,Thiocolchicoside,M03BX,Other centrally acting agents
+DB00235,Milrinone,C01CE,Phosphodiesterase inhibitors
+DB01427,Amrinone,C01CE,Phosphodiesterase inhibitors
+DB00922,Levosimendan,C01CX,Other cardiac stimulants
+DB04880,Enoximone,C01CE,Phosphodiesterase inhibitors
+DB00054,Abciximab,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00775,Tirofiban,B01AC,Platelet aggregation inhibitors excl. heparin
+DB00341,Cetirizine,R06AE,Piperazine derivatives
+DB00341,Cetirizine,S01GX,Other antiallergics
+DB00405,Dexbrompheniramine,R06AB,Substituted alkylamines
+DB00366,Doxylamine,R06AA,Aminoalkyl ethers
+DB00427,Triprolidine,R06AX,Other antihistamines for systemic use
+DB00777,Propiomazine,N05CM,Other hypnotics and sedatives
+DB00748,Carbinoxamine,R06AA,Aminoalkyl ethers
+DB00902,Methdilazine,R06AD,Phenothiazine derivatives
+DB00920,Ketotifen,R06AX,Other antihistamines for systemic use
+DB00920,Ketotifen,S01GX,Other antiallergics
+DB00967,Desloratadine,R06AX,Other antihistamines for systemic use
+DB01106,Levocabastine,S01GX,Other antiallergics
+DB01106,Levocabastine,R01AC,"Antiallergic agents, excl. corticosteroids"
+DB01084,Emedastine,S01GX,Other antiallergics
+DB00985,Dimenhydrinate,R06AA,Aminoalkyl ethers
+DB01146,Diphenylpyraline,R06AA,Aminoalkyl ethers
+DB01237,Bromodiphenhydramine,R06AA,Aminoalkyl ethers
+DB01246,Alimemazine,R06AD,Phenothiazine derivatives
+DB01619,Phenindamine,R06AX,Other antihistamines for systemic use
+DB06766,Alcaftadine,S01GX,Other antiallergics
+DB08799,Antazoline,R06AX,Other antihistamines for systemic use
+DB08799,Antazoline,R01AC,"Antiallergic agents, excl. corticosteroids"
+DB08800,Chloropyramine,D04AA,Antihistamines for topical use
+DB08800,Chloropyramine,R06AC,Substituted ethylene diamines
+DB08801,Dimetindene,R06AB,Substituted alkylamines
+DB08801,Dimetindene,D04AA,Antihistamines for topical use
+DB08802,Isothipendyl,R06AD,Phenothiazine derivatives
+DB08802,Isothipendyl,D04AA,Antihistamines for topical use
+DB08936,Chlorcyclizine,R06AE,Piperazine derivatives
+DB09016,Butriptyline,N06AA,Non-selective monoamine reuptake inhibitors
+DB09488,Acrivastine,R06AX,Other antihistamines for systemic use
+DB04599,Aniracetam,N06BX,Other psychostimulants and nootropics
+DB05316,Pimavanserin,N05AX,Other antipsychotics
+DB06288,Amisulpride,N05AL,Benzamides
+DB12465,Ketanserin,C02KD,Serotonin antagonists
+DB13985,Lutetium Lu 177 dotatate,V10XX,Various therapeutic radiopharmaceuticals
+DB15494,Edotreotide gallium Ga-68,V09IX,Other diagnostic radiopharmaceuticals for tumour detection
+DB09103,Ancestim,L03AA,Colony stimulating factors
+DB00348,Nitisinone,A16AX,Various alimentary tract and metabolism products
+DB09220,Nicorandil,C01DX,Other vasodilators used in cardiac diseases
+DB01205,Flumazenil,V03AB,Antidotes
+DB01160,Dinoprost tromethamine,G02AD,Prostaglandins
+DB00419,Miglustat,A16AX,Various alimentary tract and metabolism products
+DB00344,Protriptyline,N06AA,Non-selective monoamine reuptake inhibitors
+DB00937,Diethylpropion,A08AA,Centrally acting antiobesity products
+DB04836,Amineptine,N06AA,Non-selective monoamine reuptake inhibitors
+DB01170,Guanethidine,S01EX,Other antiglaucoma preparations
+DB01170,Guanethidine,C02CC,Guanidine derivatives
+DB06701,Dexmethylphenidate,N06BA,Centrally acting sympathomimetics
+DB13931,Netarsudil,S01EE,Prostaglandin analogues
+DB13931,Netarsudil,S01EX,Other antiglaucoma preparations
+DB14754,Solriamfetol,N06BA,Centrally acting sympathomimetics
+DB01113,Papaverine,A03AD,Papaverine and derivatives
+DB01113,Papaverine,G04BE,Drugs used in erectile dysfunction
+DB00024,Thyrotropin alfa,H01AB,Thyrotropin
+DB00298,Dapiprazole,S01EX,Other antiglaucoma preparations
+DB00707,Porfimer sodium,L01XD,Sensitizers used in photodynamic/radiation therapy
+DB00450,Droperidol,N05AD,Butyrophenone derivatives
+DB00610,Metaraminol,C01CA,Adrenergic and dopaminergic agents
+DB00723,Methoxamine,C01CA,Adrenergic and dopaminergic agents
+DB08950,Indoramin,C02CA,Alpha-adrenoreceptor antagonists
+DB11085,Resorcinol,S01AX,Other antiinfectives
+DB11085,Resorcinol,D10AX,Other anti-acne preparations for topical use
+DB02925,Piretanide,C03CA,"Sulfonamides, plain"
+DB00994,Neomycin,B05CA,Antiinfectives
+DB00994,Neomycin,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB00994,Neomycin,R02AB,Antibiotics
+DB00994,Neomycin,J01GB,Other aminoglycosides
+DB00994,Neomycin,S01AA,Antibiotics
+DB00994,Neomycin,D06AX,Other antibiotics for topical use
+DB00994,Neomycin,S03AA,Antiinfectives
+DB00994,Neomycin,S02AA,Antiinfectives
+DB00994,Neomycin,A07AA,Antibiotics
+DB12865,Etelcalcetide,H05BX,Other anti-parathyroid agents
+DB00072,Trastuzumab,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors
+DB06366,Pertuzumab,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors
+DB08916,Afatinib,L01EB,Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors
+DB14967,Margetuximab,L01FD,HER2 (Human Epidermal Growth Factor Receptor 2) inhibitors
+DB00095,Efalizumab,L04AG,Monoclonal antibodies
+DB12548,Sparsentan,C09XX,Other agents acting on the renin-angiotensin system
+DB00040,Glucagon,H04AA,Glycogenolytic hormones
+DB00493,Cefotaxime,J01DD,Third-generation cephalosporins
+DB12965,Silver,D08AL,Silver compounds
+DB03255,Phenol,N01BX,Other local anesthetics
+DB03255,Phenol,D08AE,Phenol and derivatives
+DB03255,Phenol,C05BB,Sclerosing agents for local injection
+DB03255,Phenol,R02AA,Antiseptics
+DB05099,Ancrod,B01AD,Enzymes
+DB04209,Dequalinium,R02AA,Antiseptics
+DB04209,Dequalinium,D08AH,Quinoline derivatives
+DB04209,Dequalinium,G01AC,Quinoline derivatives
+DB01613,Erythrityl tetranitrate,C01DA,Organic nitrates
+DB04899,Nesiritide,C01DX,Other vasodilators used in cardiac diseases
+DB00026,Anakinra,L04AC,Interleukin inhibitors
+DB00175,Pravastatin,C10AA,HMG CoA reductase inhibitors
+DB01091,Butenafine,D01AE,Other antifungals for topical use
+DB00735,Naftifine,D01AE,Other antifungals for topical use
+DB12478,Piribedil,N04BC,Dopamine agonists
+DB13025,Tiapride,N05AL,Benzamides
+DB00108,Natalizumab,L04AG,Monoclonal antibodies
+DB09033,Vedolizumab,L04AG,Monoclonal antibodies
+DB01077,Etidronic acid,M05BA,Bisphosphonates
+DB00287,Travoprost,S01EE,Prostaglandin analogues
+DB00654,Latanoprost,S01EE,Prostaglandin analogues
+DB11660,Latanoprostene bunod,S01EE,Prostaglandin analogues
+DB00765,Metyrosine,C02KB,Tyrosine hydroxylase inhibitors
+DB00010,Sermorelin,H01AC,Somatropin and somatropin agonists
+DB00010,Sermorelin,V04CD,Tests for pituitary function
+DB00020,Sargramostim,L03AA,Colony stimulating factors
+DB08869,Tesamorelin,H01AC,Somatropin and somatropin agonists
+DB01209,Dezocine,N02AX,Other opioids
+DB06800,Methylnaltrexone,A06AH,Peripheral opioid receptor antagonists
+DB00217,Bethanidine,C02CC,Guanidine derivatives
+DB00262,Carmustine,L01AD,Nitrosoureas
+DB00004,Denileukin diftitox,L01XX,Other antineoplastic agents
+DB00074,Basiliximab,L04AC,Interleukin inhibitors
+DB00012,Darbepoetin alfa,B03XA,Other antianemic preparations
+DB00111,Daclizumab,L04AC,Interleukin inhibitors
+DB08894,Peginesatide,B03XA,Other antianemic preparations
+DB09107,Methoxy polyethylene glycol-epoetin beta,B03XA,Other antianemic preparations
+DB00056,Gemtuzumab ozogamicin,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB08872,Gabapentin enacarbil,N02BF,Gabapentinoids
+DB00901,Bitolterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB00230,Pregabalin,N02BF,Gabapentinoids
+DB01366,Procaterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB01366,Procaterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB12248,Tulobuterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB12248,Tulobuterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB00005,Etanercept,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors
+DB00065,Infliximab,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors
+DB00051,Adalimumab,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors
+DB06674,Golimumab,L04AB,Tumor necrosis factor alpha (TNF-alpha) inhibitors
+DB00002,Cetuximab,L01FE,EGFR (Epidermal Growth Factor Receptor) inhibitors
+DB00110,Palivizumab,J06BD,Antiviral monoclonal antibodies
+DB00498,Phenindione,B01AA,Vitamin K antagonists
+DB00092,Alefacept,L04AA,Selective immunosuppressants
+DB05667,Levoketoconazole,D01AC,Imidazole and triazole derivatives
+DB05667,Levoketoconazole,H02CA,Anticorticosteroids
+DB05667,Levoketoconazole,G01AF,Imidazole derivatives
+DB05667,Levoketoconazole,J02AB,Imidazole derivatives
+DB00511,Acetyldigitoxin,C01AA,Digitalis glycosides
+DB01078,Deslanoside,C01AA,Digitalis glycosides
+DB01158,Bretylium,C01BD,"Antiarrhythmics, class III"
+DB01092,Ouabain,C01AC,Strophanthus glycosides
+DB01188,Ciclopirox,G01AX,Other antiinfectives and antiseptics
+DB01188,Ciclopirox,D01AE,Other antifungals for topical use
+DB01430,Almitrine,R07AB,Respiratory stimulants
+DB14498,Potassium acetate,B05XA,Electrolyte solutions
+DB14500,Potassium,C03AB,Thiazides and potassium in combination
+DB14500,Potassium,C03CB,Sulfonamides and potassium in combination
+DB14515,Magnesium lactate,A12CC,Magnesium
+DB03614,Mecobalamin,B03BA,Vitamin B12 (cyanocobalamin and analogues)
+DB00565,Cisatracurium,M03AC,Other quaternary ammonium compounds
+DB00732,Atracurium besylate,M03AC,Other quaternary ammonium compounds
+DB01339,Vecuronium,M03AC,Other quaternary ammonium compounds
+DB00657,Mecamylamine,C02BB,Secondary and tertiary amines
+DB09085,Tetracaine,S01HA,Local anesthetics
+DB09085,Tetracaine,D04AB,Anesthetics for topical use
+DB09085,Tetracaine,N01BA,Esters of aminobenzoic acid
+DB09085,Tetracaine,C05AD,Local anesthetics
+DB00380,Dexrazoxane,V03AF,Detoxifying agents for antineoplastic treatment
+DB00385,Valrubicin,L01DB,Anthracyclines and related substances
+DB04576,Fleroxacin,J01MA,Fluoroquinolones
+DB02383,Tolrestat,A10XA,Aldose reductase inhibitors
+DB00039,Palifermin,V03AF,Detoxifying agents for antineoplastic treatment
+DB01425,Alizapride,A03FA,Propulsives
+DB00372,Thiethylperazine,R06AD,Phenothiazine derivatives
+DB09018,Bromopride,A03FA,Propulsives
+DB09097,Quinagolide,G02CB,Prolactine inhibitors
+DB01269,Panitumumab,L01FE,EGFR (Epidermal Growth Factor Receptor) inhibitors
+DB09559,Necitumumab,L01FE,EGFR (Epidermal Growth Factor Receptor) inhibitors
+DB00913,Anileridine,N01AH,Opioid anesthetics
+DB00282,Pamidronic acid,M05BA,Bisphosphonates
+DB00399,Zoledronic acid,M05BA,Bisphosphonates
+DB00630,Alendronic acid,M05BA,Bisphosphonates
+DB00710,Ibandronate,M05BA,Bisphosphonates
+DB01070,Dihydrotachysterol,A11CC,Vitamin D and analogues
+DB13144,Lenograstim,L03AA,Colony stimulating factors
+DB13200,Lipegfilgrastim,L03AA,Colony stimulating factors
+DB00547,Desoximetasone,D07AC,"Corticosteroids, potent (group III)"
+DB00547,Desoximetasone,D07XC,"Corticosteroids, potent, other combinations"
+DB00838,Clocortolone,D07AB,"Corticosteroids, moderately potent (group II)"
+DB00223,Diflorasone,D07AC,"Corticosteroids, potent (group III)"
+DB09091,Tixocortol,R01AD,Corticosteroids
+DB09091,Tixocortol,A07EA,Corticosteroids acting locally
+DB01107,Methyprylon,N05CE,Piperidinedione derivatives
+DB03619,Deoxycholic acid,D11AX,Other dermatologicals
+DB04339,Carbocisteine,R05CB,Mucolytics
+DB14508,Lithium succinate,D11AX,Other dermatologicals
+DB00284,Acarbose,A10BF,Alpha glucosidase inhibitors
+DB06681,Belatacept,L04AA,Selective immunosuppressants
+DB01281,Abatacept,L04AA,Selective immunosuppressants
+DB01284,Tetracosactide,H01AA,ACTH
+DB11653,Bremelanotide,G02CX,Other gynecologicals
+DB01273,Varenicline,N07BA,Drugs used in nicotine dependence
+DB01273,Varenicline,S01XA,Other ophthalmologicals
+DB09028,Cytisine,N07BA,Drugs used in nicotine dependence
+DB06043,Olaratumab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB04876,Vildagliptin,A10BH,Dipeptidyl peptidase 4 (DPP-4) inhibitors
+DB01257,Eculizumab,L04AJ,Complement inhibitors
+DB11580,Ravulizumab,L04AJ,Complement inhibitors
+DB01271,Idursulfase,A16AB,Enzymes
+DB09043,Albiglutide,A10BJ,Glucagon-like peptide-1 (GLP-1) analogues
+DB09265,Lixisenatide,A10BJ,Glucagon-like peptide-1 (GLP-1) analogues
+DB09265,Lixisenatide,A10AE,"Insulins and analogues for injection, long-acting"
+DB09045,Dulaglutide,A10BJ,Glucagon-like peptide-1 (GLP-1) analogues
+DB01279,Galsulfase,A16AB,Enzymes
+DB06343,Teprotumumab,L04AG,Monoclonal antibodies
+DB01164,Calcium chloride,B05XA,Electrolyte solutions
+DB01164,Calcium chloride,A12AA,Calcium
+DB01164,Calcium chloride,G04BA,Acidifiers
+DB06186,Ipilimumab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB11771,Tremelimumab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB04445,Mercuric iodide,D08AK,Mercurial products
+DB01099,Flucytosine,D01AE,Other antifungals for topical use
+DB01099,Flucytosine,J02AX,Other antimycotics for systemic use
+DB00848,Levamisole,P02CE,Imidazothiazole derivatives
+DB00626,Bacitracin,D06AX,Other antibiotics for topical use
+DB00626,Bacitracin,J01XX,Other antibacterials
+DB00626,Bacitracin,R02AB,Antibiotics
+DB00626,Bacitracin,S01AA,Antibiotics
+DB08888,Ocriplasmin,S01XA,Other ophthalmologicals
+DB12698,Ibalizumab,J05AX,Other antivirals
+DB06809,Plerixafor,L03AX,Other immunostimulants
+DB00061,Pegademase,L03AX,Other immunostimulants
+DB06083,Tapinarof,D05AX,Other antipsoriatics for topical use
+DB00452,Framycetin,R01AX,Other nasal preparations
+DB00452,Framycetin,D09AA,Medicated dressings with antiinfectives
+DB00452,Framycetin,S01AA,Antibiotics
+DB06213,Regadenoson,C01EB,Other cardiac preparations
+DB01250,Olsalazine,A07EC,Aminosalicylic acid and similar agents
+DB11626,Tasonermin,L03AX,Other immunostimulants
+DB14724,Emapalumab,L04AG,Monoclonal antibodies
+DB00364,Sucralfate,A02BX,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD)
+DB11087,Pyrethrum extract,P03AC,"Pyrethrines, incl. synthetic compounds"
+DB14562,Andexanet alfa,V03AB,Antidotes
+DB05630,Sodium stibogluconate,P01CB,Antimony compounds
+DB06720,Velaglucerase alfa,A16AB,Enzymes
+DB05679,Ustekinumab,L04AC,Interleukin inhibitors
+DB14740,Hyaluronidase,B06AA,Enzymes
+DB01202,Levetiracetam,N03AX,Other antiepileptics
+DB08879,Belimumab,L04AG,Monoclonal antibodies
+DB00417,Phenoxymethylpenicillin,J01CE,Beta-lactamase sensitive penicillins
+DB00713,Oxacillin,J01CF,Beta-lactamase resistant penicillins
+DB14731,Tagraxofusp,L01XX,Other antineoplastic agents
+DB09108,Simoctocog alfa,B02BD,Blood coagulation factors
+DB13926,Cenegermin,S01XA,Other ophthalmologicals
+DB06081,Caplacizumab,B01AX,Other antithrombotic agents
+DB11606,Susoctocog alfa,B02BD,Blood coagulation factors
+DB06168,Canakinumab,L04AC,Interleukin inhibitors
+DB06372,Rilonacept,L04AC,Interleukin inhibitors
+DB08818,Hyaluronic acid,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB08818,Hyaluronic acid,R01AX,Other nasal preparations
+DB08818,Hyaluronic acid,D03AX,Other cicatrizants
+DB08818,Hyaluronic acid,S01KA,Viscoelastic substances
+DB00535,Cefdinir,J01DD,Third-generation cephalosporins
+DB06196,Icatibant,B06AC,Drugs used in hereditary angioedema
+DB01082,Streptomycin,A07AA,Antibiotics
+DB01082,Streptomycin,J01GA,Streptomycins
+DB06688,Sipuleucel-T,L03AX,Other immunostimulants
+DB05013,Ingenol mebutate,D06BX,Other chemotherapeutics
+DB01597,Cilastatin,J01DH,Carbapenems
+DB00063,Eptifibatide,B01AC,Platelet aggregation inhibitors excl. heparin
+DB15271,Crizanlizumab,B06AX,Other hematological agents
+DB00659,Acamprosate,N07BB,Drugs used in alcohol dependence
+DB04941,Crofelemer,A07XA,Other antidiarrheals
+DB00551,Acetohydroxamic acid,G04BX,Other urologicals
+DB06602,Reslizumab,R03DX,Other systemic drugs for obstructive airway diseases
+DB06612,Mepolizumab,R03DX,Other systemic drugs for obstructive airway diseases
+DB01422,Nitroxoline,J01XX,Other antibacterials
+DB02640,Fumagillin,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB02546,Vorinostat,L01XH,Histone deacetylase (HDAC) inhibitors
+DB11760,Talazoparib,L01XK,Poly (ADP-ribose) polymerase (PARP) inhibitors
+DB13520,Metergoline,G02CB,Prolactine inhibitors
+DB04820,Nialamide,N06AF,"Monoamine oxidase inhibitors, non-selective"
+DB12023,Benralizumab,R03DX,Other systemic drugs for obstructive airway diseases
+DB06752,Chymopapain,M09AB,Enzymes
+DB00522,Bentiromide,V04CK,Tests for pancreatic function
+DB08900,Teduglutide,A16AX,Various alimentary tract and metabolism products
+DB07477,Felbinac,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB00941,Hexafluronium,M03AC,Other quaternary ammonium compounds
+DB01247,Isocarboxazid,N06AF,"Monoamine oxidase inhibitors, non-selective"
+DB01626,Pargyline,C02KC,MAO inhibitors
+DB14914,Flortaucipir F-18,V09AX,Other central nervous system diagnostic radiopharmaceuticals
+DB04854,Febuxostat,M04AA,Preparations inhibiting uric acid production
+DB00552,Pentostatin,L01XX,Other antineoplastic agents
+DB08889,Carfilzomib,L01XG,Proteasome inhibitors
+DB14041,Fremanezumab,N02CD,Calcitonin gene-related peptide (CGRP) antagonists
+DB14040,Eptinezumab,N02CD,Calcitonin gene-related peptide (CGRP) antagonists
+DB14042,Galcanezumab,N02CD,Calcitonin gene-related peptide (CGRP) antagonists
+DB11113,Castor oil,A06AB,Contact laxatives
+DB05025,Arimoclomol,N07XX,Other nervous system drugs
+DB05259,Glatiramer,L03AX,Other immunostimulants
+DB12159,Dupilumab,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB11914,Lebrikizumab,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB14597,Lanadelumab,B06AC,Drugs used in hereditary angioedema
+DB05311,Ecallantide,B06AC,Drugs used in hereditary angioedema
+DB04931,Afamelanotide,D02BB,Protectives against UV-radiation for systemic use
+DB11075,Hypromellose,S01KA,Viscoelastic substances
+DB00558,Zanamivir,J05AH,Neuraminidase inhibitors
+DB09046,Metreleptin,A16AA,Amino acids and derivatives
+DB03754,Tromethamine,B05XX,Other i.v. solution additives
+DB03754,Tromethamine,B05BB,Solutions affecting the electrolyte balance
+DB06782,Dimercaprol,V03AB,Antidotes
+DB09149,Florbetapir (18F),V09AX,Other central nervous system diagnostic radiopharmaceuticals
+DB09151,Flutemetamol (18F),V09AX,Other central nervous system diagnostic radiopharmaceuticals
+DB11834,Guselkumab,L04AC,Interleukin inhibitors
+DB09035,Nivolumab,L01FY,Combinations of monoclonal antibodies and antibody drug conjugates
+DB09035,Nivolumab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB14707,Cemiplimab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB15627,Dostarlimab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB09037,Pembrolizumab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB14922,Tislelizumab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB05332,Romiplostim,B02BX,Other systemic hemostatics
+DB15043,Toripalimab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB11595,Atezolizumab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB11714,Durvalumab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB11945,Avelumab,L01FF,PD-1/PD-L1 (Programmed cell death protein 1/death ligand 1) inhibitors
+DB09052,Blinatumomab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB12118,Sotatercept,C02KX,Antihypertensives for pulmonary arterial hypertension
+DB06317,Elotuzumab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB15044,Tafasitamab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB12530,Inebilizumab,L04AG,Monoclonal antibodies
+DB13915,Axicabtagene ciloleucel,L01XL,Antineoplastic cell and gene therapy
+DB08890,Linaclotide,A06AX,Other drugs for constipation
+DB13881,Tisagenlecleucel,L01XL,Antineoplastic cell and gene therapy
+DB05829,Parathyroid hormone,H05AA,Parathyroid hormones and analogues
+DB05084,Abaloparatide,H05AA,Parathyroid hormones and analogues
+DB06285,Teriparatide,H05AA,Parathyroid hormones and analogues
+DB06643,Denosumab,M05BX,Other drugs affecting bone structure and mineralization
+DB12789,Dinoprost,G02AD,Prostaglandins
+DB13170,Plecanatide,A06AX,Other drugs for constipation
+DB00561,Doxapram,R07AB,Respiratory stimulants
+DB13173,Cerliponase alfa,A16AB,Enzymes
+DB06795,Mafenide,D06BA,Sulfonamides
+DB08995,Diosmin,C05CA,Bioflavonoids
+DB11157,Anthralin,D05AC,Antracen derivatives
+DB04865,Omacetaxine mepesuccinate,L01XX,Other antineoplastic agents
+DB00693,Fluorescein,S01JA,Colouring agents
+DB11588,Carbon monoxide,V04CX,Other diagnostic agents
+DB01272,Alglucosidase alfa,A16AB,Enzymes
+DB09069,Trimetazidine,C01EB,Other cardiac preparations
+DB03312,Brivudine,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB04485,Thymidine,A16AX,Various alimentary tract and metabolism products
+DB06775,Carglumic acid,A16AA,Amino acids and derivatives
+DB06689,Ethanolamine oleate,C05BB,Sclerosing agents for local injection
+DB08908,Dimethyl fumarate,L04AX,Other immunosuppressants
+DB00189,Ethchlorvynol,N05CM,Other hypnotics and sedatives
+DB00801,Halazepam,N05BA,Benzodiazepine derivatives
+DB01545,Ethyl loflazepate,N05BA,Benzodiazepine derivatives
+DB00475,Chlordiazepoxide,N05BA,Benzodiazepine derivatives
+DB01553,Cloxazolam,N05BA,Benzodiazepine derivatives
+DB13437,Medazepam,N05BA,Benzodiazepine derivatives
+DB13643,Loprazolam,N05CD,Benzodiazepine derivatives
+DB13872,Lormetazepam,N05CD,Benzodiazepine derivatives
+DB14028,Nordazepam,N05BA,Benzodiazepine derivatives
+DB09481,Magnesium carbonate,A06AD,Osmotically acting laxatives
+DB09481,Magnesium carbonate,A02AD,"Combinations and complexes of aluminium, calcium and magnesium compounds"
+DB09481,Magnesium carbonate,A02AA,Magnesium compounds
+DB09481,Magnesium carbonate,V03AE,Drugs for treatment of hyperkalemia and hyperphosphatemia
+DB09203,Synephrine,C01CA,Adrenergic and dopaminergic agents
+DB09203,Synephrine,S01GA,Sympathomimetics used as decongestants
+DB01365,Mephentermine,C01CA,Adrenergic and dopaminergic agents
+DB00340,Metixene,N04AA,Tertiary amines
+DB13269,Dichlorobenzyl alcohol,R02AA,Antiseptics
+DB14811,Isatuximab,L01FC,CD38 (Clusters of Differentiation 38) inhibitors
+DB00970,Dactinomycin,L01DA,Actinomycines
+DB09029,Secukinumab,L04AC,Interleukin inhibitors
+DB09331,Daratumumab,L01FC,CD38 (Clusters of Differentiation 38) inhibitors
+DB09302,Alirocumab,C10AX,Other lipid modifying agents
+DB11569,Ixekizumab,L04AC,Interleukin inhibitors
+DB14901,Inclisiran,C10AX,Other lipid modifying agents
+DB09421,Protirelin,V04CJ,Tests for thyreoidea function
+DB09105,Asfotase alfa,A16AB,Enzymes
+DB14762,Risankizumab,L04AC,Interleukin inhibitors
+DB00874,Guaifenesin,R05CA,Expectorants
+DB15067,Volanesorsen,C10AX,Other lipid modifying agents
+DB00653,Magnesium sulfate,V04CC,Tests for bile duct patency
+DB00653,Magnesium sulfate,D11AX,Other dermatologicals
+DB00653,Magnesium sulfate,A12CC,Magnesium
+DB00653,Magnesium sulfate,A06AD,Osmotically acting laxatives
+DB00653,Magnesium sulfate,B05XA,Electrolyte solutions
+DB14039,Erenumab,N02CD,Calcitonin gene-related peptide (CGRP) antagonists
+DB13932,Voretigene neparvovec,S01XA,Other ophthalmologicals
+DB11866,Romosozumab,M05BX,Other drugs affecting bone structure and mineralization
+DB11700,Setmelanotide,A08AA,Centrally acting antiobesity products
+DB12498,Mogamulizumab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB15593,Golodirsen,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB08834,Tauroursodeoxycholic acid,A05AA,Bile acids and derivatives
+DB00345,Aminohippuric acid,V04CH,Tests for renal function and ureteral injuries
+DB00671,Cefixime,J01DD,Third-generation cephalosporins
+DB00438,Ceftazidime,J01DD,Third-generation cephalosporins
+DB01140,Cefadroxil,J01DB,First-generation cephalosporins
+DB08795,Azidocillin,J01CE,Beta-lactamase sensitive penicillins
+DB01413,Cefepime,J01DE,Fourth-generation cephalosporins
+DB08842,Acetylcarnitine,N06BX,Other psychostimulants and nootropics
+DB01042,Melphalan,L01AA,Nitrogen mustard analogues
+DB11098,Potassium bicarbonate,A12BA,Potassium
+DB01610,Valganciclovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB04398,Lactic acid,G01AD,Organic acids
+DB09154,Sodium citrate,B05CB,Salt solutions
+DB08824,Ioflupane I-123,V09AB,Iodine (123I) compounds
+DB00529,Foscarnet,J05AD,Phosphonic acid derivatives
+DB03166,Acetic acid,S02AA,Antiinfectives
+DB03166,Acetic acid,G01AD,Organic acids
+DB01326,Cefamandole,J01DC,Second-generation cephalosporins
+DB12377,Relebactam,J01DH,Carbapenems
+DB00646,Nystatin,A07AA,Antibiotics
+DB00646,Nystatin,G01AA,Antibiotics
+DB00646,Nystatin,J01RA,Combinations of antibacterials
+DB00646,Nystatin,D01AA,Antibiotics
+DB00859,Penicillamine,M01CC,Penicillamine and similar agents
+DB00447,Loracarbef,J01DC,Second-generation cephalosporins
+DB01112,Cefuroxime,J01DC,Second-generation cephalosporins
+DB01112,Cefuroxime,S01AA,Antibiotics
+DB01332,Ceftizoxime,J01DD,Third-generation cephalosporins
+DB01415,Ceftibuten,J01DD,Third-generation cephalosporins
+DB09027,Ledipasvir,J05AP,Antivirals for treatment of HCV infections
+DB12035,Sarecycline,J01AA,Tetracyclines
+DB00229,Cefotiam,J01DC,Second-generation cephalosporins
+DB00319,Piperacillin,J01CA,Penicillins with extended spectrum
+DB01004,Ganciclovir,S01AD,Antivirals
+DB01004,Ganciclovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB01606,Tazobactam,J01CG,Beta-lactamase inhibitors
+DB11751,Cabotegravir,J05AJ,Integrase inhibitors
+DB09008,Cefaloridine,J01DB,First-generation cephalosporins
+DB12243,Edaravone,N07XX,Other nervous system drugs
+DB00781,Polymyxin B,S02AA,Antiinfectives
+DB00781,Polymyxin B,S01AA,Antibiotics
+DB00781,Polymyxin B,S03AA,Antiinfectives
+DB00781,Polymyxin B,J01XB,Polymyxins
+DB00781,Polymyxin B,A07AA,Antibiotics
+DB00650,Leucovorin,V03AF,Detoxifying agents for antineoplastic treatment
+DB09142,Sincalide,V04CC,Tests for bile duct patency
+DB12615,Plazomicin,J01GB,Other aminoglycosides
+DB00103,Agalsidase beta,A16AB,Enzymes
+DB01390,Sodium bicarbonate,B05CB,Salt solutions
+DB01390,Sodium bicarbonate,B05XA,Electrolyte solutions
+DB13178,Inositol,C04AC,Nicotinic acid and derivatives
+DB13178,Inositol,A11HA,Other plain vitamin preparations
+DB11783,Imidapril,C09AA,"ACE inhibitors, plain"
+DB04819,Methapyrilene,R06AC,Substituted ethylene diamines
+DB09125,Potassium citrate,A12BA,Potassium
+DB12710,Perazine,N05AB,Phenothiazines with piperazine structure
+DB06715,Potassium Iodide,V03AB,Antidotes
+DB06715,Potassium Iodide,S01XA,Other ophthalmologicals
+DB06715,Potassium Iodide,R05CA,Expectorants
+DB08797,Salicylamide,N02BA,Salicylic acid and derivatives
+DB11248,Zinc gluconate,A12CB,Zinc
+DB06402,Telavancin,J01XA,Glycopeptide antibacterials
+DB08987,Etidocaine,N01BB,Amides
+DB11126,Calcium gluconate,A12AA,Calcium
+DB11126,Calcium gluconate,D11AX,Other dermatologicals
+DB11126,Calcium gluconate,B05XA,Electrolyte solutions
+DB01501,Difenoxin,A07DA,Antipropulsives
+DB09009,Articaine,N01BB,Amides
+DB00634,Sulfacetamide,S01AB,Sulfonamides
+DB00634,Sulfacetamide,D10AF,Antiinfectives for treatment of acne
+DB13803,Xipamide,C03BA,"Sulfonamides, plain"
+DB11315,Methscopolamine,S01FA,Anticholinergics
+DB11315,Methscopolamine,A03BB,"Belladonna alkaloids, semisynthetic, quaternary ammonium compounds"
+DB13064,Tramazoline,R01AA,"Sympathomimetics, plain"
+DB06767,Ammonium chloride,B05XA,Electrolyte solutions
+DB06767,Ammonium chloride,G04BA,Acidifiers
+DB09004,Clobutinol,R05DB,Other cough suppressants
+DB08946,Iopanoic acid,V08AC,"Watersoluble, hepatotropic X-ray contrast media"
+DB06799,Methenamine,J01XX,Other antibacterials
+DB11396,Dichlorophen,P02DX,Other anticestodals
+DB09260,Parnaparin,B01AB,Heparin group
+DB15404,"Heparin, bovine",C05BA,Heparins or heparinoids for topical use
+DB15404,"Heparin, bovine",S01XA,Other ophthalmologicals
+DB15404,"Heparin, bovine",B01AB,Heparin group
+DB00853,Temozolomide,L01AX,Other alkylating agents
+DB00609,Ethionamide,J04AD,Thiocarbamide derivatives
+DB00742,Mannitol,B05BC,Solutions producing osmotic diuresis
+DB00742,Mannitol,A06AD,Osmotically acting laxatives
+DB00742,Mannitol,V04CX,Other diagnostic agents
+DB00742,Mannitol,R05CB,Mucolytics
+DB00742,Mannitol,B05CX,Other irrigating solutions
+DB08948,Iodamide,V08AA,"Watersoluble, nephrotropic, high osmolar X-ray contrast media"
+DB01563,Chloral hydrate,N05CC,Aldehydes and derivatives
+DB00560,Tigecycline,J01AA,Tetracyclines
+DB01627,Lincomycin,J01FF,Lincosamides
+DB09403,Iocetamic acid,V08AC,"Watersoluble, hepatotropic X-ray contrast media"
+DB13732,Meglumine antimoniate,P01CB,Antimony compounds
+DB00760,Meropenem,J01DH,Carbapenems
+DB00832,Phensuximide,N03AD,Succinimide derivatives
+DB09020,Bisacodyl,A06AG,Enemas
+DB09020,Bisacodyl,A06AB,Contact laxatives
+DB06812,Povidone-iodine,S01AX,Other antiinfectives
+DB06812,Povidone-iodine,D11AC,Medicated shampoos
+DB06812,Povidone-iodine,G01AX,Other antiinfectives and antiseptics
+DB06812,Povidone-iodine,D08AG,Iodine products
+DB06812,Povidone-iodine,R02AA,Antiseptics
+DB06812,Povidone-iodine,D09AA,Medicated dressings with antiinfectives
+DB00303,Ertapenem,J01DH,Carbapenems
+DB13817,Carbromal,N05CM,Other hypnotics and sedatives
+DB01377,Magnesium oxide,A02AA,Magnesium compounds
+DB01377,Magnesium oxide,A12CC,Magnesium
+DB01377,Magnesium oxide,A06AD,Osmotically acting laxatives
+DB00478,Rimantadine,J05AC,Cyclic amines
+DB01153,Sertaconazole,D01AC,Imidazole and triazole derivatives
+DB01153,Sertaconazole,G01AF,Imidazole derivatives
+DB00793,Haloprogin,D01AE,Other antifungals for topical use
+DB00525,Tolnaftate,D01AE,Other antifungals for topical use
+DB04815,Clioquinol,S02AA,Antiinfectives
+DB04815,Clioquinol,P01AA,Hydroxyquinoline derivatives
+DB04815,Clioquinol,D09AA,Medicated dressings with antiinfectives
+DB04815,Clioquinol,G01AC,Quinoline derivatives
+DB04815,Clioquinol,D08AH,Quinoline derivatives
+DB12086,Oxitropium,R03BB,Anticholinergics
+DB11117,Undecylenic acid,D01AE,Other antifungals for topical use
+DB11739,Vonoprazan,A02BC,Proton pump inhibitors
+DB06723,Aluminum hydroxide,A02AB,Aluminium compounds
+DB06723,Aluminum hydroxide,A02AD,"Combinations and complexes of aluminium, calcium and magnesium compounds"
+DB00992,Methyl aminolevulinate,L01XD,Sensitizers used in photodynamic/radiation therapy
+DB04571,Trioxsalen,D05AD,Psoralens for topical use
+DB04571,Trioxsalen,D05BA,Psoralens for systemic use
+DB09104,Magnesium hydroxide,G04BX,Other urologicals
+DB09104,Magnesium hydroxide,A02AA,Magnesium compounds
+DB09516,Mequinol,D11AX,Other dermatologicals
+DB09096,Benzoyl peroxide,D10AE,Peroxides
+DB12930,Opipramol,N06AA,Non-selective monoamine reuptake inhibitors
+DB13411,Lofepramine,N06AA,Non-selective monoamine reuptake inhibitors
+DB11561,Aminacrine,D08AA,Acridine derivatives
+DB05245,Silver sulfadiazine,D06BA,Sulfonamides
+DB00460,Verteporfin,S01LA,Antineovascularisation agents
+DB13231,Calcium lactate,A12AA,Calcium
+DB00355,Aztreonam,J01DF,Monobactams
+DB09407,Magnesium chloride,B05XA,Electrolyte solutions
+DB09407,Magnesium chloride,A12CC,Magnesium
+DB01421,Paromomycin,A07AA,Antibiotics
+DB13595,Almasilate,A02AD,"Combinations and complexes of aluminium, calcium and magnesium compounds"
+DB00330,Ethambutol,J04AM,Combinations of drugs for treatment of tuberculosis
+DB00330,Ethambutol,J04AK,Other drugs for treatment of tuberculosis
+DB09324,Sulbactam,J01CG,Beta-lactamase inhibitors
+DB09324,Sulbactam,J01CR,"Combinations of penicillins, incl. beta-lactamase inhibitors"
+DB00258,Calcium acetate,V03AE,Drugs for treatment of hyperkalemia and hyperphosphatemia
+DB00955,Netilmicin,S01AA,Antibiotics
+DB00955,Netilmicin,J01GB,Other aminoglycosides
+DB01172,Kanamycin,A07AA,Antibiotics
+DB01172,Kanamycin,S01AA,Antibiotics
+DB01172,Kanamycin,J01GB,Other aminoglycosides
+DB00948,Mezlocillin,J01CA,Penicillins with extended spectrum
+DB01602,Bacampicillin,J01CA,Penicillins with extended spectrum
+DB00479,Amikacin,D06AX,Other antibiotics for topical use
+DB00479,Amikacin,S01AA,Antibiotics
+DB00479,Amikacin,J01GB,Other aminoglycosides
+DB01061,Azlocillin,J01CA,Penicillins with extended spectrum
+DB01331,Cefoxitin,J01DC,Second-generation cephalosporins
+DB01265,Telbivudine,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB01607,Ticarcillin,J01CA,Penicillins with extended spectrum
+DB11110,Magnesium citrate,B05CB,Salt solutions
+DB11110,Magnesium citrate,A06AD,Osmotically acting laxatives
+DB11110,Magnesium citrate,A12CC,Magnesium
+DB00326,Calcium glucoheptonate,A12AA,Calcium
+DB00684,Tobramycin,S01AA,Antibiotics
+DB00684,Tobramycin,J01GB,Other aminoglycosides
+DB00828,Fosfomycin,J01XX,Other antibacterials
+DB00828,Fosfomycin,S02AA,Antiinfectives
+DB02362,Aminobenzoic acid,D02BA,Protectives against UV-radiation for topical use
+DB00662,Trimethobenzamide,R06AA,Aminoalkyl ethers
+DB13092,Meclocycline,D10AF,Antiinfectives for treatment of acne
+DB00803,Colistin,J01XB,Polymyxins
+DB00803,Colistin,A07AA,Antibiotics
+DB00314,Capreomycin,J04AB,Antibiotics
+DB09115,Diiodohydroxyquinoline,G01AC,Quinoline derivatives
+DB13169,Nandrolone,A14AB,Estren derivatives
+DB13169,Nandrolone,S01XA,Other ophthalmologicals
+DB00362,Anidulafungin,J02AX,Other antimycotics for systemic use
+DB00488,Altretamine,L01XX,Other antineoplastic agents
+DB14713,Inotersen,N07XX,Other nervous system drugs
+DB09357,Dexpanthenol,A11HA,Other plain vitamin preparations
+DB09357,Dexpanthenol,S01XA,Other ophthalmologicals
+DB09357,Dexpanthenol,D03AX,Other cicatrizants
+DB00249,Idoxuridine,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB00249,Idoxuridine,S01AD,Antivirals
+DB00249,Idoxuridine,D06BB,Antivirals
+DB11776,Brodalumab,L04AC,Interleukin inhibitors
+DB13507,Poldine,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB11089,Docusate,A06AA,"Softeners, emollients"
+DB13262,Aceclidine,S01EB,Parasympathomimetics
+DB13527,Proglumetacin,M01AB,Acetic acid derivatives and related substances
+DB00410,Mupirocin,D06AX,Other antibiotics for topical use
+DB00410,Mupirocin,R01AX,Other nasal preparations
+DB00080,Daptomycin,J01XX,Other antibacterials
+DB13295,Atracurium,M03AC,Other quaternary ammonium compounds
+DB12846,Reproterol,R03CC,Selective beta-2-adrenoreceptor agonists
+DB12846,Reproterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB13640,Acetoxolone,A02BX,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD)
+DB11191,Cobamamide,B03BA,Vitamin B12 (cyanocobalamin and analogues)
+DB13808,Mebhydrolin,R06AX,Other antihistamines for systemic use
+DB09114,Colfosceril palmitate,R07AA,Lung surfactants
+DB00581,Lactulose,A06AD,Osmotically acting laxatives
+DB13896,Talimogene laherparepvec,L01XL,Antineoplastic cell and gene therapy
+DB00442,Entecavir,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB00791,Uracil mustard,L01AD,Nitrosoureas
+DB13218,Mandelic acid,J01XX,Other antibacterials
+DB13218,Mandelic acid,B05CA,Antiinfectives
+DB01139,Cefapirin,J01DB,First-generation cephalosporins
+DB01150,Cefprozil,J01DC,Second-generation cephalosporins
+DB09208,Pegloticase,M04AX,Other antigout preparations
+DB08941,Isoxsuprine,C04AA,2-amino-1-phenylethanol derivatives
+DB00049,Rasburicase,V03AF,Detoxifying agents for antineoplastic treatment
+DB13374,Vincamine,C04AX,Other peripheral vasodilators
+DB12924,Ozenoxacin,D06AX,Other antibiotics for topical use
+DB04145,Nicotinyl alcohol,C04AC,Nicotinic acid and derivatives
+DB04145,Nicotinyl alcohol,C10AD,Nicotinic acid and derivatives
+DB11073,Cetylpyridinium,R02AA,Antiseptics
+DB11073,Cetylpyridinium,B05CA,Antiinfectives
+DB11073,Cetylpyridinium,D08AJ,Quaternary ammonium compounds
+DB11073,Cetylpyridinium,D09AA,Medicated dressings with antiinfectives
+DB09152,Nitrogen,V03AN,Medical gases
+DB00930,Colesevelam,C10AC,Bile acid sequestrants
+DB13463,Oxetorone,N02CX,Other antimigraine preparations
+DB06724,Calcium carbonate,A12AA,Calcium
+DB06724,Calcium carbonate,A02AC,Calcium compounds
+DB15066,Givosiran,A16AX,Various alimentary tract and metabolism products
+DB09055,Acipimox,C10AD,Nicotinic acid and derivatives
+DB13852,Mefenorex,A08AA,Centrally acting antiobesity products
+DB06792,Lanthanum carbonate,V03AE,Drugs for treatment of hyperkalemia and hyperphosphatemia
+DB15071,Omidenepag isopropyl,S01EX,Other antiglaucoma preparations
+DB00971,Selenium Sulfide,D01AE,Other antifungals for topical use
+DB14638,Diloxanide furoate,P01AC,Dichloroacetamide derivatives
+DB13694,Distigmine,N07AA,Anticholinesterases
+DB12713,Sotagliflozin,A10BK,Sodium-glucose co-transporter 2 (SGLT2) inhibitors
+DB12184,Gepirone,N06AX,Other antidepressants
+DB05336,Obiltoxaximab,J06BC,Antibacterial monoclonal antibodies
+DB09146,Iron sucrose,B03AB,"Iron trivalent, oral preparations"
+DB08902,Raxibacumab,J06BC,Antibacterial monoclonal antibodies
+DB06810,Plicamycin,L01DC,Other cytotoxic antibiotics
+DB01638,Sorbitol,B05CX,Other irrigating solutions
+DB01638,Sorbitol,V04CC,Tests for bile duct patency
+DB01638,Sorbitol,A06AG,Enemas
+DB01638,Sorbitol,A06AD,Osmotically acting laxatives
+DB04823,Oxyphenisatin,A06AB,Contact laxatives
+DB13618,Ipriflavone,M05BX,Other drugs affecting bone structure and mineralization
+DB13827,Indanazoline,R01AA,"Sympathomimetics, plain"
+DB13550,Bifemelane,N06AX,Other antidepressants
+DB13588,Naftidrofuryl,C04AX,Other peripheral vasodilators
+DB06794,Lodoxamide,S01GX,Other antiallergics
+DB00003,Dornase alfa,R05CB,Mucolytics
+DB09041,Tavaborole,D01AE,Other antifungals for topical use
+DB13684,Omoconazole,D01AC,Imidazole and triazole derivatives
+DB13684,Omoconazole,G01AF,Imidazole derivatives
+DB13403,Oxypertine,N05AE,Indole derivatives
+DB09040,Efinaconazole,D01AC,Imidazole and triazole derivatives
+DB13489,Bamipine,R06AX,Other antihistamines for systemic use
+DB13489,Bamipine,D04AA,Antihistamines for topical use
+DB09259,Reviparin,B01AB,Heparin group
+DB09051,Elosulfase alfa,A16AB,Enzymes
+DB06811,Polidocanol,C05BB,Sclerosing agents for local injection
+DB11431,Moxidectin,P02CX,Other antinematodals
+DB00658,Sevelamer,V03AE,Drugs for treatment of hyperkalemia and hyperphosphatemia
+DB13363,Oxaceprol,D11AX,Other dermatologicals
+DB13363,Oxaceprol,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB00088,Alglucerase,A16AB,Enzymes
+DB08876,Taliglucerase alfa,A16AB,Enzymes
+DB13140,Bezlotoxumab,J06BC,Antibacterial monoclonal antibodies
+DB06014,Eteplirsen,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB00919,Spectinomycin,J01XX,Other antibacterials
+DB12554,Mebeverine,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB13434,Fenticonazole,G01AF,Imidazole derivatives
+DB13434,Fenticonazole,D01AC,Imidazole and triazole derivatives
+DB11092,Stannous fluoride,A01AA,Caries prophylactic agents
+DB12148,Menatetrenone,M05BX,Other drugs affecting bone structure and mineralization
+DB06760,Sacrosidase,A16AB,Enzymes
+DB00251,Terconazole,G01AG,Triazole derivatives
+DB06219,Dalbavancin,J01XA,Glycopeptide antibacterials
+DB01178,Chlormezanone,M03BB,"Oxazol, thiazine, and triazine derivatives"
+DB03404,Hemin,B06AB,Heme products
+DB11800,Tivozanib,L01EK,Vascular endothelial growth factor receptor (VEGFR) tyrosine kinase inhibitors
+DB13316,Ibopamine,S01FB,Sympathomimetics excl. antiglaucoma preparations
+DB13316,Ibopamine,C01CA,Adrenergic and dopaminergic agents
+DB09081,Idebenone,N06BX,Other psychostimulants and nootropics
+DB00053,Imiglucerase,A16AB,Enzymes
+DB12834,Secnidazole,P01AB,Nitroimidazole derivatives
+DB01230,Pemoline,N06BA,Centrally acting sympathomimetics
+DB11696,Racecadotril,A07XA,Other antidiarrheals
+DB13388,Phenylmercuric nitrate,D09AA,Medicated dressings with antiinfectives
+DB13259,Ethyl chloride,N01BX,Other local anesthetics
+DB06149,Teicoplanin,J01XA,Glycopeptide antibacterials
+DB13311,Trepibutone,A03AX,Other drugs for functional gastrointestinal disorders
+DB12942,Lactitol,A06AD,Osmotically acting laxatives
+DB00632,Docosanol,D06BB,Antivirals
+DB00299,Penciclovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB00299,Penciclovir,D06BB,Antivirals
+DB00085,Pancrelipase,A09AA,Enzyme preparations
+DB13717,Phenothrin,P03AC,"Pyrethrines, incl. synthetic compounds"
+DB13515,Levomethadone,N07BC,Drugs used in opioid dependence
+DB14012,Burosumab,M05BX,Other drugs affecting bone structure and mineralization
+DB06614,Peramivir,J05AH,Neuraminidase inhibitors
+DB13659,Tenonitrozole,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB13597,Moroxydine,J05AX,Other antivirals
+DB11630,Temoporfin,L01XD,Sensitizers used in photodynamic/radiation therapy
+DB12281,Luspatercept,B03XA,Other antianemic preparations
+DB09144,Uridine triacetate,A16AX,Various alimentary tract and metabolism products
+DB03808,Hexamidine,S03AA,Antiinfectives
+DB03808,Hexamidine,R02AA,Antiseptics
+DB03808,Hexamidine,D08AC,Biguanides and amidines
+DB03808,Hexamidine,R01AX,Other nasal preparations
+DB03808,Hexamidine,S01AX,Other antiinfectives
+DB12661,Urapidil,C02CA,Alpha-adrenoreceptor antagonists
+DB11989,Benznidazole,P01CA,Nitroimidazole derivatives
+DB12867,Benperidol,N05AD,Butyrophenone derivatives
+DB00090,Laronidase,A16AB,Enzymes
+DB12366,Vestronidase alfa,A16AB,Enzymes
+DB06783,Prussian blue,V03AB,Antidotes
+DB11563,Sebelipase alfa,A16AB,Enzymes
+DB13161,Nusinersen,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB01066,Cefditoren,J01DD,Third-generation cephalosporins
+DB00923,Ceforanide,J01DC,Second-generation cephalosporins
+DB01416,Cefpodoxime,J01DD,Third-generation cephalosporins
+DB06206,Sugammadex,V03AB,Antidotes
+DB04570,Latamoxef,J01DD,Third-generation cephalosporins
+DB06590,Ceftaroline fosamil,J01DI,Other cephalosporins and penems
+DB08940,Kebuzone,M01AA,Butylpyrazolidines
+DB08976,Floctafenine,N02BG,Other analgesics and antipyretics
+DB08981,Fenbufen,M01AE,Propionic acid derivatives
+DB09084,Benzydamine,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB09084,Benzydamine,G02CC,Antiinflammatory products for vaginal administration
+DB09084,Benzydamine,A01AD,Other agents for local oral treatment
+DB09084,Benzydamine,R02AX,Other throat preparations
+DB09084,Benzydamine,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB09255,Dextran,B05AA,Blood substitutes and plasma protein fractions
+DB12545,Indobufen,B01AC,Platelet aggregation inhibitors excl. heparin
+DB13124,Troxerutin,C05CA,Bioflavonoids
+DB13197,Kallidinogenase,C04AF,Enzymes
+DB13266,Cefatrizine,J01DB,First-generation cephalosporins
+DB13286,Bumadizone,M01AB,Acetic acid derivatives and related substances
+DB13314,Alminoprofen,M01AE,Propionic acid derivatives
+DB13451,Tioclomarol,B01AA,Vitamin K antagonists
+DB13432,Lonazolac,M01AB,Acetic acid derivatives and related substances
+DB13470,Cefodizime,J01DD,Third-generation cephalosporins
+DB13504,Cefetamet,J01DD,Third-generation cephalosporins
+DB13510,Buflomedil,C04AX,Other peripheral vasodilators
+DB13509,Aloxiprin,B01AC,Platelet aggregation inhibitors excl. heparin
+DB13509,Aloxiprin,N02BA,Salicylic acid and derivatives
+DB13524,Propyphenazone,N02BB,Pyrazolones
+DB13499,Cefsulodin,J01DD,Third-generation cephalosporins
+DB13532,Cyclopenthiazide,C03AA,"Thiazides, plain"
+DB13563,Norgestrienone,G03AC,Progestogens
+DB13629,Mofebutazone,M01AA,Butylpyrazolidines
+DB13629,Mofebutazone,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB13544,Ethenzamide,N02BA,Salicylic acid and derivatives
+DB13649,Proquazone,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB13657,Benorilate,N02BA,Salicylic acid and derivatives
+DB13682,Cefpirome,J01DE,Fourth-generation cephalosporins
+DB13804,Benzylthiouracil,H03BA,Thiouracils
+DB13860,Imidazole salicylate,N02BA,Salicylic acid and derivatives
+DB14725,Cefamandole nafate,J01DC,Second-generation cephalosporins
+DB00225,Gadodiamide,V08CA,Paramagnetic contrast media
+DB01111,Colistimethate,J01XB,Polymyxins
+DB01111,Colistimethate,A07AA,Antibiotics
+DB00597,Gadoteridol,V08CA,Paramagnetic contrast media
+DB01249,Iodixanol,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB08938,Magaldrate,A02AD,"Combinations and complexes of aluminium, calcium and magnesium compounds"
+DB06696,Arbekacin,J01GB,Other aminoglycosides
+DB09106,Hydroxyethyl Starch,B05AA,Blood substitutes and plasma protein fractions
+DB09133,Iothalamic acid,V08AA,"Watersoluble, nephrotropic, high osmolar X-ray contrast media"
+DB09134,Ioversol,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB09135,Ioxilan,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB09156,Iopromide,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB09210,Piracetam,N06BX,Other psychostimulants and nootropics
+DB09264,Idarucizumab,V03AB,Antidotes
+DB09496,Octinoxate,D02BA,Protectives against UV-radiation for topical use
+DB11121,Chloroxylenol,D08AE,Phenol and derivatives
+DB11364,Pidotimod,L03AX,Other immunostimulants
+DB11145,Oxyquinoline,R02AA,Antiseptics
+DB11145,Oxyquinoline,G01AC,Quinoline derivatives
+DB11145,Oxyquinoline,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB11145,Oxyquinoline,D08AH,Quinoline derivatives
+DB11512,Dihydrostreptomycin,S01AA,Antibiotics
+DB12604,Sisomicin,J01GB,Other aminoglycosides
+DB12151,Brincidofovir,J05AB,Nucleosides and nucleotides excl. reverse transcriptase inhibitors
+DB12107,Vaborbactam,J01DH,Carbapenems
+DB12766,Cicletanine,C03BX,Other low-ceiling diuretics
+DB12221,Canrenone,C03DA,Aldosterone antagonists
+DB13156,Inosine pranobex,J05AX,Other antivirals
+DB13209,Bismuth subnitrate,A02BX,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD)
+DB13249,Magnesium silicate,A02AA,Magnesium compounds
+DB13405,Mefruside,C03BA,"Sulfonamides, plain"
+DB13322,Hydrotalcite,A02AD,"Combinations and complexes of aluminium, calcium and magnesium compounds"
+DB13626,Aluminium glycinate,A02AB,Aluminium compounds
+DB13486,Magnesium peroxide,A06AD,Osmotically acting laxatives
+DB13486,Magnesium peroxide,A02AA,Magnesium compounds
+DB13650,Aloglutamol,A02AB,Aluminium compounds
+DB13792,Clopamide,C03BA,"Sulfonamides, plain"
+DB13829,Calcium silicate,A02AC,Calcium compounds
+DB13868,Adefovir,J05AF,Nucleoside and nucleotide reverse transcriptase inhibitors
+DB14048,Sodium zirconium cyclosilicate,V03AE,Drugs for treatment of hyperkalemia and hyperphosphatemia
+DB01423,Stepronin,R05CB,Mucolytics
+DB06662,Abetimus,L04AA,Selective immunosuppressants
+DB09001,Barbexaclone,N03AA,Barbiturates and derivatives
+DB09057,Anthrax immune globulin human,J06BB,Specific immunoglobulins
+DB11616,Pirarubicin,L01DB,Anthracyclines and related substances
+DB12645,Givinostat,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB12926,Cafedrine,C01CA,Adrenergic and dopaminergic agents
+DB12877,Oxatomide,R06AE,Piperazine derivatives
+DB12902,Trofosfamide,L01AA,Nitrogen mustard analogues
+DB12927,Theodrenaline,C01CA,Adrenergic and dopaminergic agents
+DB13273,Sultopride,N05AL,Benzamides
+DB13555,Prajmaline,C01BA,"Antiarrhythmics, class Ia"
+DB13358,Cibenzoline,C01BG,"Other antiarrhythmics, class I and III"
+DB13691,Acetyldigoxin,C01AA,Digitalis glycosides
+DB13856,Fluclorolone,D07AC,"Corticosteroids, potent (group III)"
+DB14219,Monomethyl fumarate,L04AX,Other immunosuppressants
+DB14919,Rozanolixizumab,L04AG,Monoclonal antibodies
+DB14919,Rozanolixizumab,L04AL,Neonatal fragment crystallizable receptor (FcRn) inhibitors
+DB15263,Thyrotropin,V04CJ,Tests for thyreoidea function
+DB01575,Kaolin,A07BC,Other intestinal adsorbents
+DB00375,Colestipol,C10AC,Bile acid sequestrants
+DB13359,Magnesium aspartate,A12CC,Magnesium
+DB13786,Magnesium orotate,A12CC,Magnesium
+DB14479,Acetylcysteine zinc,V03AB,Antidotes
+DB14479,Acetylcysteine zinc,S01XA,Other ophthalmologicals
+DB14479,Acetylcysteine zinc,R05CB,Mucolytics
+DB08983,Etofibrate,C10AB,Fibrates
+DB01529,Dextromoramide,N02AC,Diphenylpropylamine derivatives
+DB08997,Dexetimide,N04AA,Tertiary amines
+DB09007,Chlorphenoxamine,D04AA,Antihistamines for topical use
+DB09007,Chlorphenoxamine,R06AA,Aminoalkyl ethers
+DB11057,Mineral oil,A06AA,"Softeners, emollients"
+DB13380,Difemerine,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB12492,Piritramide,N02AC,Diphenylpropylamine derivatives
+DB13254,Prifinium,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB13252,Tropatepine,N04AA,Tertiary amines
+DB11609,Normethadone,R05DA,Opium alkaloids and derivatives
+DB13351,Piperidolate,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB11228,Methylcellulose,A06AC,Bulk-forming laxatives
+DB13478,Meptazinol,N02AX,Other opioids
+DB13505,Emepronium,G04BD,Drugs for urinary frequency and incontinence
+DB13584,Gallamine,M03AC,Other quaternary ammonium compounds
+DB13605,Phenoperidine,N01AH,Opioid anesthetics
+DB13606,Phenazocine,N02AD,Benzomorphan derivatives
+DB13678,Dihexyverine,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB13619,Bornaprine,N04AA,Tertiary amines
+DB13787,Tilidine,N02AX,Other opioids
+DB13738,Camylofin,A03AA,"Synthetic anticholinergics, esters with tertiary amino group"
+DB13707,Sodium tartrate,A06AD,Osmotically acting laxatives
+DB13648,Alcuronium,M03AA,Curare alkaloids
+DB13844,Pipenzolate,A03AB,"Synthetic anticholinergics, quaternary ammonium compounds"
+DB14684,Calcium polycarbophil,A06AC,Bulk-forming laxatives
+DB11604,Tetanus Immune Globulin,J06BB,Specific immunoglobulins
+DB06606,Teplizumab,A10XX,Other drugs used in diabetes
+DB11850,Ublituximab,L04AG,Monoclonal antibodies
+DB11976,Anifrolumab,L04AG,Monoclonal antibodies
+DB12274,Aducanumab,N06DX,Other anti-dementia drugs
+DB12169,Tralokinumab,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB12487,Promestriene,G03CA,"Natural and semisynthetic estrogens, plain"
+DB12820,Concizumab,B02BX,Other systemic hemostatics
+DB12917,Bimekizumab,L04AC,Interleukin inhibitors
+DB13375,Edrecolomab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB13631,Methoserpidine,C02AA,Rauwolfia alkaloids
+DB14125,Benazeprilat,C09AA,"ACE inhibitors, plain"
+DB14580,Lecanemab,N06DX,Other anti-dementia drugs
+DB15090,Tezepelumab,R03DX,Other systemic drugs for obstructive airway diseases
+DB15118,Zolbetuximab,L01FX,Other monoclonal antibodies and antibody drug conjugates
+DB15252,Nemolizumab,D11AH,"Agents for dermatitis, excluding corticosteroids"
+DB15354,Evinacumab,C10AX,Other lipid modifying agents
+DB13225,Dibenzepin,N06AA,Non-selective monoamine reuptake inhibitors
+DB13384,Melitracen,N06AA,Non-selective monoamine reuptake inhibitors
+DB13496,Iprindole,N06AA,Non-selective monoamine reuptake inhibitors
+DB13246,Quinupramine,N06AA,Non-selective monoamine reuptake inhibitors
+DB09022,Benfluorex,A10BX,"Other blood glucose lowering drugs, excl. insulins"
+DB13401,Metildigoxin,C01AA,Digitalis glycosides
+DB13446,Guar gum,A10BX,"Other blood glucose lowering drugs, excl. insulins"
+DB15171,Tirzepatide,A10BX,"Other blood glucose lowering drugs, excl. insulins"
+DB15357,Xanomeline,N05AX,Other antipsychotics
+DB06690,Nitrous oxide,N01AX,Other general anesthetics
+DB13307,Proscillaridin,C01AB,Scilla glycosides
+DB13467,Lanatoside C,C01AA,Digitalis glycosides
+DB00256,Lymecycline,J01AA,Tetracyclines
+DB00453,Clomocycline,J01AA,Tetracyclines
+DB13809,Paclitaxel poliglumex,L01CD,Taxanes
+DB01301,Rolitetracycline,J01AA,Tetracyclines
+DB01321,Josamycin,J01FA,Macrolides
+DB01495,Dichloralphenazone,N05CC,Aldehydes and derivatives
+DB02959,Oxitriptan,N06AX,Other antidepressants
+DB06753,Triclofos,N05CM,Other hypnotics and sedatives
+DB08986,Etifoxine,N05BX,Other anxiolytics
+DB06826,Unoprostone,S01EE,Prostaglandin analogues
+DB09000,Cyamemazine,N05AA,Phenothiazines with aliphatic side-chain
+DB09011,Beclamide,N03AX,Other antiepileptics
+DB08999,Cyclopentamine,R01AA,"Sympathomimetics, plain"
+DB11230,Magnesium Aluminum Silicate,A02AD,"Combinations and complexes of aluminium, calcium and magnesium compounds"
+DB11371,Alfaxalone,N01AX,Other general anesthetics
+DB11675,Mosapride,A03FA,Propulsives
+DB12401,Bromperidol,N05AD,Butyrophenone derivatives
+DB13219,Medifoxamine,N06AX,Other antidepressants
+DB12958,Prothipendyl,N05AX,Other antipsychotics
+DB13253,Proxibarbal,N05CA,"Barbiturates, plain"
+DB13256,Clothiapine,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB13234,Propanidid,N01AX,Other general anesthetics
+DB13248,Phthalylsulfathiazole,A07AB,Sulfonamides
+DB13303,Febarbamate,M03BA,Carbamic acid esters
+DB13283,Sulfaisodimidine,J01EB,Short-acting sulfonamides
+DB13323,Trichloroethylene,N01AB,Halogenated hydrocarbons
+DB13324,Tetrazepam,M03BX,Other centrally acting agents
+DB13357,Styramate,M03BA,Carbamic acid esters
+DB13352,Deanol,N06BX,Other psychostimulants and nootropics
+DB13377,Vinbarbital,N05CA,"Barbiturates, plain"
+DB13382,Chlorproethazine,N05AA,Phenothiazines with aliphatic side-chain
+DB13541,Iprazochrome,N02CX,Other antimigraine preparations
+DB13523,Veralipride,N05AL,Benzamides
+DB13557,Thiopropazate,N05AB,Phenothiazines with piperazine structure
+DB13577,Allobarbital,N05CA,"Barbiturates, plain"
+DB13580,Succinylsulfathiazole,A07AB,Sulfonamides
+DB13552,Trifluperidol,N05AD,Butyrophenone derivatives
+DB13601,Oxiracetam,N06BX,Other psychostimulants and nootropics
+DB13687,Niaprazine,N05CM,Other hypnotics and sedatives
+DB13587,Mesterolone,G03BB,5-androstanon (3) derivatives
+DB13726,Sulfaguanidine,A07AB,Sulfonamides
+DB13642,Pridinol,M03BX,Other centrally acting agents
+DB13773,Sulfamethoxypyridazine,J01ED,Long-acting sulfonamides
+DB13862,Magnesium phosphate,B05XA,Electrolyte solutions
+DB13737,Cyclobarbital,N05CA,"Barbiturates, plain"
+DB00873,Loteprednol,S01BA,"Corticosteroids, plain"
+DB14651,Perphenazine enanthate,N05AB,Phenothiazines with piperazine structure
+DB14643,Methylprednisolone aceponate,D07AA,"Corticosteroids, weak (group I)"
+DB14643,Methylprednisolone aceponate,H02AB,Glucocorticoids
+DB14643,Methylprednisolone aceponate,D10AA,"Corticosteroids, combinations for treatment of acne"
+DB14643,Methylprednisolone aceponate,D07AC,"Corticosteroids, potent (group III)"
+DB08925,Adrafinil,N06BX,Other psychostimulants and nootropics
+DB08957,Hexoprenaline,R03AC,Selective beta-2-adrenoreceptor agonists
+DB08957,Hexoprenaline,R03CC,Selective beta-2-adrenoreceptor agonists
+DB08985,Etilefrine,C01CA,Adrenergic and dopaminergic agents
+DB11473,Metrifonate,P02BB,Organophosphorous compounds
+DB12313,Dopexamine,C01CA,Adrenergic and dopaminergic agents
+DB13251,Octopamine,C01CA,Adrenergic and dopaminergic agents
+DB13398,Oxyfedrine,C01DX,Other vasodilators used in cardiac diseases
+DB13378,Norfenefrine,C01CA,Adrenergic and dopaminergic agents
+DB13453,Xenon,V09EX,Other respiratory system diagnostic radiopharmaceuticals
+DB13453,Xenon,N01AX,Other general anesthetics
+DB13453,Xenon,V04CX,Other diagnostic agents
+DB13559,Rimiterol,R03AC,Selective beta-2-adrenoreceptor agonists
+DB13341,Fenozolone,N06BA,Centrally acting sympathomimetics
+DB13703,Gepefrine,C01CA,Adrenergic and dopaminergic agents
+DB13624,Methoxyphenamine,R03CB,Non-selective beta-adrenoreceptor agonists
+DB13718,Hydroquinine,M09AA,Quinine and derivatives
+DB13863,Fosfructose,C01EB,Other cardiac preparations
+DB15300,Hydroquinidine,C01BA,"Antiarrhythmics, class Ia"
+DB05528,Mipomersen,C10AX,Other lipid modifying agents
+DB00739,Hetacillin,J01CA,Penicillins with extended spectrum
+DB01163,Amdinocillin,J01CA,Penicillins with extended spectrum
+DB01605,Pivmecillinam,J01CA,Penicillins with extended spectrum
+DB01604,Pivampicillin,J01CA,Penicillins with extended spectrum
+DB12343,Temocillin,J01CA,Penicillins with extended spectrum
+DB13660,Propicillin,J01CE,Beta-lactamase sensitive penicillins
+DB13337,Pheneticillin,J01CE,Beta-lactamase sensitive penicillins
+DB13693,Sulbenicillin,J01CA,Penicillins with extended spectrum
+DB13814,Talampicillin,J01CA,Penicillins with extended spectrum
+DB14730,Calaspargase pegol,L01XX,Other antineoplastic agents
+DB09483,Potassium lactate,B05XA,Electrolyte solutions
+DB13364,Feprazone,M01AX,"Other antiinflammatory and antirheumatic agents, non-steroids"
+DB13364,Feprazone,M02AA,"Antiinflammatory preparations, non-steroids for topical use"
+DB13735,Potassium Guaiacolsulfonate,R05CA,Expectorants
+DB13831,Potassium permanganate,D08AX,Other antiseptics and disinfectants
+DB13831,Potassium permanganate,V03AB,Antidotes
+DB13590,Calcium pangamate,A12AA,Calcium
+DB11697,Pacritinib,L01EJ,Janus-associated kinase (JAK) inhibitors
+DB13393,Emetine,P01AX,Other agents against amoebiasis and other protozoal diseases
+DB09275,Bismuth subcitrate potassium,A02BX,Other drugs for peptic ulcer and gastro-oesophageal reflux disease (GORD)
+DB11387,Chloroform,N01AB,Halogenated hydrocarbons
+DB13244,Aminomethylbenzoic acid,B02AA,Amino acids
+DB13689,Tacalcitol,D05AX,Other antipsoriatics for topical use
+DB09501,Ferric ammonium citrate,V08CA,Paramagnetic contrast media
+DB09507,Ferumoxsil,V08CB,Superparamagnetic contrast media
+DB13381,Sodium feredetate,B03AB,"Iron trivalent, oral preparations"
+DB13423,Ferric hydroxide,B03AB,"Iron trivalent, oral preparations"
+DB05321,PEG-uricase,M04AX,Other antigout preparations
+DB14712,Elapegademase,L03AX,Other immunostimulants
+DB12839,Pegvaliase,A16AB,Enzymes
+DB13569,Ferrous chloride,B03AA,"Iron bivalent, oral preparations"
+DB08967,Dimetotiazine,N02CX,Other antimigraine preparations
+DB13583,Mephenesin,M03BX,Other centrally acting agents
+DB13711,Tritoqualine,R06AX,Other antihistamines for systemic use
+DB06145,Spiramycin,J01FA,Macrolides
+DB06145,Spiramycin,J01RA,Combinations of antibacterials
+DB08958,Hexetidine,G01AX,Other antiinfectives and antiseptics
+DB08958,Hexetidine,A01AB,Antiinfectives and antiseptics for local oral treatment
+DB08965,Fusafungine,R02AB,Antibiotics
+DB08621,Thiamphenicol,J01BA,Amphenicols
+DB12667,Protionamide,J04AD,Thiocarbamide derivatives
+DB13704,Pristinamycin,J01FG,Streptogramins
+DB13724,Nifuratel,G01AX,Other antiinfectives and antiseptics
+DB09056,Amorolfine,D01AE,Other antifungals for topical use
+DB08947,Iopamidol,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB08898,Glucarpidase,V03AF,Detoxifying agents for antineoplastic treatment
+DB01362,Iohexol,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB12525,Molgramostim,L03AA,Colony stimulating factors
+DB08974,Flubendazole,P02CA,Benzimidazole derivatives
+DB11410,Fenbendazole,P02CA,Benzimidazole derivatives
+DB04996,Satraplatin,L01XA,Platinum compounds
+DB13710,Metenolone,A14AA,Androstan derivatives
+DB13807,Tisopurine,M04AA,Preparations inhibiting uric acid production
+DB00236,Pipobroman,L01AX,Other alkylating agents
+DB04900,Thymalfasin,L03AX,Other immunostimulants
+DB11617,Aclarubicin,L01DB,Anthracyclines and related substances
+DB11678,Treosulfan,L01AB,Alkyl sulfonates
+DB11886,Infigratinib,L01EN,Fibroblast growth factor receptor (FGFR) tyrosine kinase inhibitors
+DB12473,Taurolidine,B05CA,Antiinfectives
+DB12832,Prednimustine,L01AA,Nitrogen mustard analogues
+DB13339,Etoglucid,L01AG,Epoxides
+DB13543,Mitobronitol,L01AX,Other alkylating agents
+DB09278,Activated charcoal,A07BA,Charcoal preparations
+DB06234,Maribavir,J05AX,Other antivirals
+DB15528,Onasemnogene abeparvovec,M09AX,Other drugs for disorders of the musculo-skeletal system
+DB06261,Hexaminolevulinate,V04CX,Other diagnostic agents
+DB13270,Dibekacin,S01AA,Antibiotics
+DB13270,Dibekacin,J01GB,Other aminoglycosides
+DB13274,Micronomicin,S01AA,Antibiotics
+DB13511,Clebopride,A03FA,Propulsives
+DB13502,Budipine,N04BX,Other dopaminergic agents
+DB11342,Aluminum oxide,D10AX,Other anti-acne preparations for topical use
+DB13292,Pimethixene,R06AX,Other antihistamines for systemic use
+DB12543,Samidorphan,N05AH,"Diazepines, oxazepines, thiazepines and oxepines"
+DB13472,Cyclofenil,G03GB,"Ovulation stimulants, synthetic"
+DB12293,Nefopam,N02BG,Other analgesics and antipyretics
+DB07118,Hymecromone,A05AX,Other drugs for bile therapy
+DB12216,Bergapten,D05BA,Psoralens for systemic use
+DB13279,Carbocromen,C01DX,Other vasodilators used in cardiac diseases
+DB13394,Adrenalone,B02BC,Local hemostatics
+DB13394,Adrenalone,A01AD,Other agents for local oral treatment
+DB13464,Ornipressin,H01BA,Vasopressin and analogues
+DB09153,Sodium chloride,A12CA,Sodium
+DB09153,Sodium chloride,B05CB,Salt solutions
+DB09153,Sodium chloride,B05XA,Electrolyte solutions
+DB13795,Brodimoprim,J01EA,Trimethoprim and derivatives
+DB13206,Bamethan,C04AA,2-amino-1-phenylethanol derivatives
+DB13228,Flosequinan,C01DB,Quinolone vasodilators
+DB13265,Hexobendine,C01DX,Other vasodilators used in cardiac diseases
+DB13422,Nicofuranose,C10AD,Nicotinic acid and derivatives
+DB13681,Butalamine,C04AX,Other peripheral vasodilators
+DB13753,Cetiedil,C04AX,Other peripheral vasodilators
+DB13793,Vinburnine,C04AX,Other peripheral vasodilators
+DB13026,Ornidazole,J01XD,Imidazole derivatives
+DB13026,Ornidazole,G01AF,Imidazole derivatives
+DB13026,Ornidazole,P01AB,Nitroimidazole derivatives
+DB11282,Diethyltoluamide,P03BX,Other insecticides and repellents
+DB11074,Dimethicone,P03AX,"Other ectoparasiticides, incl. scabicides"
+DB11735,Galactose,V04CE,Tests for liver functional capacity
+DB00676,Benzyl benzoate,P03AX,"Other ectoparasiticides, incl. scabicides"
+DB09487,Iotrolan,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB09313,Ioxaglic acid,V08AB,"Watersoluble, nephrotropic, low osmolar X-ray contrast media"
+DB09019,Bromhexine,R05CB,Mucolytics
+DB13700,Protamine,V03AB,Antidotes
+DB01486,Cathine,A08AA,Centrally acting antiobesity products
+DB00639,Butoconazole,G01AF,Imidazole derivatives
+DB00538,Gadoversetamide,V08CA,Paramagnetic contrast media
+DB06703,Gadobutrol,V08CA,Paramagnetic contrast media
