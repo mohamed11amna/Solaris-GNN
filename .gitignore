@@ -11,3 +11,4 @@ raw_data/ddinter/
 *.log
 .DS_Store
 Thumbs.db
+.medai_kg_index_cache_*.pkl

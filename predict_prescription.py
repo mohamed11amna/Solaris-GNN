@@ -5,6 +5,7 @@ os.environ["DGLBACKEND"] = "pytorch"
 import re
 import sys
 import json
+import pickle
 import torch
 import numpy as np
 import pandas as pd
@@ -20,47 +21,131 @@ GENERIC_ATC_NAMES = {
     "combinations of antibacterials"
 }
 
+COMBINATION_ATC_KEYWORDS = (
+    "in combination",
+    "combinations of",
+    "combinations,",
+    "combined with",
+    "incl. combinations",
+)
+
+SALT_SUFFIXES = (
+    "hydrochloride",
+    "dihydrochloride",
+    "hcl",
+    "sodium",
+    "potassium",
+    "calcium",
+    "magnesium",
+    "maleate",
+    "tartrate",
+    "fumarate",
+    "besylate",
+    "besilate",
+    "mesylate",
+    "mesilate",
+    "monohydrate",
+    "dihydrate",
+    "trihydrate",
+    "hemihydrate",
+    "acetate",
+    "succinate",
+    "sulfate",
+    "sulphate",
+    "citrate",
+    "phosphate",
+    "nitrate",
+    "bromide",
+    "chloride",
+    "gluconate",
+    "lactate",
+    "propionate",
+    "valerate",
+    "furoate",
+    "dipropionate",
+    "disodium",
+    "tromethamine",
+)
+
 COMMON_DRUG_ALIASES = {
     "aspirin": ("DB00945", "acetylsalicylic acid"),
     "aspocid": ("DB00945", "acetylsalicylic acid"),
     "jusprin": ("DB00945", "acetylsalicylic acid"),
+    "rivo": ("DB00945", "acetylsalicylic acid"),
+    "ecosprin": ("DB00945", "acetylsalicylic acid"),
     "acetylsalicylic acid": ("DB00945", "acetylsalicylic acid"),
+    "asa": ("DB00945", "acetylsalicylic acid"),
     "paracetamol": ("DB00316", "acetaminophen"),
     "panadol": ("DB00316", "acetaminophen"),
     "tylenol": ("DB00316", "acetaminophen"),
     "abimol": ("DB00316", "acetaminophen"),
+    "cetal": ("DB00316", "acetaminophen"),
+    "paramol": ("DB00316", "acetaminophen"),
+    "adol": ("DB00316", "acetaminophen"),
     "advil": ("DB01050", "ibuprofen"),
     "brufen": ("DB01050", "ibuprofen"),
+    "motrin": ("DB01050", "ibuprofen"),
     "voltaren": ("DB00586", "diclofenac"),
     "cataflam": ("DB00586", "diclofenac"),
+    "declophen": ("DB00586", "diclofenac"),
+    "aleve": ("DB00788", "naproxen"),
+    "celebrex": ("DB00482", "celecoxib"),
+    "mobic": ("DB00814", "meloxicam"),
     "coumadin": ("DB00682", "warfarin"),
     "marevan": ("DB00682", "warfarin"),
     "glucophage": ("DB00331", "metformin"),
     "cidophage": ("DB00331", "metformin"),
+    "amaryl": ("DB00222", "glimepiride"),
     "glibenclamide": ("DB01016", "glyburide"),
     "daonil": ("DB01016", "glyburide"),
     "plavix": ("DB00758", "clopidogrel"),
     "lipitor": ("DB01076", "atorvastatin"),
+    "ator": ("DB01076", "atorvastatin"),
+    "crestor": ("DB01098", "rosuvastatin"),
+    "zocor": ("DB00641", "simvastatin"),
     "lasix": ("DB00695", "furosemide"),
     "augmentin": ("DB01060", "amoxicillin"),
     "hibiotic": ("DB01060", "amoxicillin"),
+    "curam": ("DB01060", "amoxicillin"),
+    "megamox": ("DB01060", "amoxicillin"),
     "zithromax": ("DB00207", "azithromycin"),
+    "zithrokan": ("DB00207", "azithromycin"),
+    "klacid": ("DB01211", "clarithromycin"),
     "cipro": ("DB00537", "ciprofloxacin"),
+    "ciprofar": ("DB00537", "ciprofloxacin"),
+    "tavanic": ("DB01137", "levofloxacin"),
+    "vibramycin": ("DB00254", "doxycycline"),
     "valium": ("DB00829", "diazepam"),
+    "xanax": ("DB00404", "alprazolam"),
     "benadryl": ("DB01075", "diphenhydramine"),
     "concor": ("DB00612", "bisoprolol"),
     "norvasc": ("DB00381", "amlodipine"),
     "prilosec": ("DB00338", "omeprazole"),
     "nexium": ("DB00736", "esomeprazole"),
+    "controloc": ("DB00213", "pantoprazole"),
     "flagyl": ("DB00916", "metronidazole"),
+    "amrizole": ("DB00916", "metronidazole"),
     "ventolin": ("DB01001", "salbutamol"),
     "albuterol": ("DB01001", "salbutamol"),
     "adrenaline": ("DB00668", "epinephrine"),
     "noradrenaline": ("DB00368", "norepinephrine"),
     "lignocaine": ("DB00281", "lidocaine"),
     "glyceryl trinitrate": ("DB00727", "nitroglycerin"),
+    "nitromak": ("DB00727", "nitroglycerin"),
+    "dinitra": ("DB00883", "isosorbide dinitrate"),
+    "viagra": ("DB00203", "sildenafil"),
+    "cialis": ("DB00820", "tadalafil"),
+    "cordarone": ("DB01118", "amiodarone"),
     "eliquis": ("DB06605", "apixaban"),
     "xarelto": ("DB06228", "rivaroxaban"),
+    "tegretol": ("DB00564", "carbamazepine"),
+    "depakine": ("DB00313", "valproic acid"),
+    "diflucan": ("DB00196", "fluconazole"),
+    "zoloft": ("DB01104", "sertraline"),
+    "prozac": ("DB00472", "fluoxetine"),
+    "lexapro": ("DB01175", "escitalopram"),
+    "tramal": ("DB00193", "tramadol"),
+    "priadel": ("DB01356", "lithium"),
 }
 
 DISEASE_SYNONYMS = {
@@ -130,6 +215,52 @@ ALLERGY_SYNONYMS = {
     "lidocaine": "Allergy_Local_Anesthetic",
 }
 
+FALSE_POSITIVE_ALLERGY_PAIRS = {
+    ("diphenhydramine", "Allergy_NSAID_Aspirin"),
+    ("esomeprazole", "Allergy_NSAID_Aspirin"),
+    ("misoprostol", "Allergy_NSAID_Aspirin"),
+    ("choline", "Allergy_NSAID_Aspirin"),
+    ("glucosamine", "Allergy_NSAID_Aspirin"),
+    ("acetaminophen", "Allergy_Opioid"),
+    ("paracetamol", "Allergy_Opioid"),
+    ("ibuprofen", "Allergy_Opioid"),
+    ("celecoxib", "Allergy_Opioid"),
+    ("naloxone", "Allergy_Opioid"),
+    ("naltrexone", "Allergy_Opioid"),
+    ("meloxicam", "Allergy_Local_Anesthetic"),
+    ("probenecid", "Allergy_Penicillin"),
+    ("cilastatin", "Allergy_Penicillin"),
+    ("trimethoprim", "Allergy_Sulfonamide"),
+    ("brodimoprim", "Allergy_Sulfonamide"),
+    ("liraglutide", "Allergy_Insulin"),
+    ("lixisenatide", "Allergy_Insulin"),
+}
+
+TRUNCATED_PATHWAY_REPAIRS = {
+    "peptic_ulcer_dise": "peptic_ulcer_disease",
+    "gallbladder_disea": "gallbladder_disease",
+    "clostridium_diffi": "Clostridium_difficile_infection",
+    "intracerebral_hem": "intracerebral_hemorrhage",
+    "chronic_obstructi": "chronic_obstructive_pulmonary_disease",
+    "atrial_fibrillati": "atrial_fibrillation",
+    "myocardial_infarc": "myocardial_infarction",
+    "congestive_heart_": "congestive_heart_failure",
+    "gastroesophageal_": "gastroesophageal_reflux_disease",
+    "rheumatoid_arthri": "rheumatoid_arthritis",
+    "inflammatory_bowe": "inflammatory_bowel_disease",
+    "coronary_artery_d": "coronary_artery_disease",
+    "hypertensive_diso": "hypertensive_disorder",
+    "acute_kidney_inju": "acute_kidney_injury",
+    "chronic_kidney_di": "chronic_kidney_disease",
+}
+
+STATE_DISPLAY_LABELS = {
+    "State_Pregnancy": "Pregnancy",
+    "State_Lactation": "Breastfeeding / Lactation",
+    "State_Geriatric": "Geriatric Patient (65+ yrs)",
+    "State_Pediatric": "Pediatric Patient (<12 yrs)",
+}
+
 PDE5_INHIBITORS = {"sildenafil", "tadalafil", "vardenafil", "avanafil"}
 ORGANIC_NITRATES = {
     "nitroglycerin",
@@ -159,13 +290,14 @@ GERIATRIC_EXPLANATION_OVERRIDES = {
 
 
 class MedAIConflictEngine:
-    def __init__(self, base_dir=None, sumgnn_dir=None, novel_ddi_threshold=0.85, mc_passes=3, use_gpu=True):
+    def __init__(self, base_dir=None, sumgnn_dir=None, novel_ddi_threshold=0.85, mc_passes=3, use_gpu=True, use_cache=True):
         self.base_dir = os.path.abspath(base_dir) if base_dir else os.path.dirname(os.path.abspath(__file__))
         self.processed_dir = os.path.join(self.base_dir, "processed_graph")
         self.phase3_dir = os.path.join(self.base_dir, "raw_data", "allergy_physiology")
         self.checkpoints_dir = os.path.join(self.base_dir, "checkpoints")
         self.novel_ddi_threshold = novel_ddi_threshold
         self.mc_passes = mc_passes
+        self.use_cache = use_cache
 
         local_bundle_sumgnn = os.path.join(self.base_dir, "SumGNN")
         if sumgnn_dir and os.path.exists(sumgnn_dir):
@@ -186,6 +318,12 @@ class MedAIConflictEngine:
         with open(os.path.join(self.processed_dir, "specific_clinical_explanations.json"), "r", encoding="utf-8") as f:
             self.specific_explanations = json.load(f)
 
+        self.ddi_class_descriptions = {}
+        ddi_desc_path = os.path.join(self.processed_dir, "ddi_class_descriptions.json")
+        if os.path.exists(ddi_desc_path):
+            with open(ddi_desc_path, "r", encoding="utf-8") as f:
+                self.ddi_class_descriptions = json.load(f)
+
         drug_name_path = os.path.join(self.processed_dir, "drug_id_to_name.json")
         if os.path.exists(drug_name_path):
             with open(drug_name_path, "r", encoding="utf-8") as f:
@@ -197,6 +335,80 @@ class MedAIConflictEngine:
         for db_id, d_name in self.drug_id_to_name.items():
             self.name_to_drugbank[d_name.strip().lower()] = db_id
             self.name_to_drugbank[db_id.strip().upper()] = db_id
+
+        self._load_or_build_indices()
+
+        self.disease_lookup = {}
+        self.allergy_lookup = {}
+        self.state_lookup = {}
+        for ent_key in self.entity2id.keys():
+            low = ent_key.lower()
+            norm = self._normalize_term(ent_key)
+            if ent_key.startswith("Disease_"):
+                stripped = self._normalize_term(ent_key[len("Disease_"):])
+                self.disease_lookup[low] = ent_key
+                self.disease_lookup[norm] = ent_key
+                self.disease_lookup[stripped] = ent_key
+            elif ent_key.startswith("Allergy_"):
+                stripped = self._normalize_term(ent_key[len("Allergy_"):])
+                self.allergy_lookup[low] = ent_key
+                self.allergy_lookup[norm] = ent_key
+                self.allergy_lookup[stripped] = ent_key
+            elif ent_key.startswith("State_"):
+                stripped = self._normalize_term(ent_key[len("State_"):])
+                self.state_lookup[low] = ent_key
+                self.state_lookup[norm] = ent_key
+                self.state_lookup[stripped] = ent_key
+
+        self.device = torch.device("cuda:0" if (use_gpu and torch.cuda.is_available()) else "cpu")
+        self.ckpt_path = self._find_checkpoint()
+        self.trained_model = None
+        self.neural_ready = False
+        self.neural_status = "Not initialized"
+        self.dgl_graph = None
+        self.adj_csr = None
+        self.entity_type = None
+        self.sumgnn_entity2id = {}
+        self.sumgnn_id2relation = {}
+        self._init_neural_sumgnn()
+
+    def _compute_index_signature(self):
+        tracked = [
+            os.path.join(self.processed_dir, "train.txt"),
+            os.path.join(self.processed_dir, "valid.txt"),
+            os.path.join(self.processed_dir, "test.txt"),
+            os.path.join(self.processed_dir, "relations_2hop.txt"),
+            os.path.join(self.processed_dir, "ddinter_combined_severity.csv"),
+            os.path.join(self.phase3_dir, "drugbank_atc_mappings.csv"),
+            os.path.join(self.sumgnn_dir, "data", "drugbank", "train.txt"),
+        ]
+        sig = ["v1.1"]
+        for p in tracked:
+            if os.path.exists(p):
+                st = os.stat(p)
+                sig.append((os.path.basename(p), st.st_size, int(st.st_mtime)))
+        return tuple(sig)
+
+    def _load_or_build_indices(self):
+        cache_path = os.path.join(self.processed_dir, ".medai_kg_index_cache_v11.pkl")
+        sig = self._compute_index_signature()
+        if self.use_cache and os.path.exists(cache_path):
+            try:
+                with open(cache_path, "rb") as f:
+                    cached = pickle.load(f)
+                if cached.get("signature") == sig:
+                    self.conflict_index = cached["conflict_index"]
+                    self.nodes_with_conflicts = cached["nodes_with_conflicts"]
+                    self.kg_neighbors = cached["kg_neighbors"]
+                    self.ddinter_severity = cached["ddinter_severity"]
+                    self.drug_to_atc = cached["drug_to_atc"]
+                    self.atc_to_drugs = cached["atc_to_drugs"]
+                    for db_id, d_name in cached.get("extra_drug_names", {}).items():
+                        self.name_to_drugbank[d_name.lower()] = db_id
+                        self.drug_id_to_name[db_id] = d_name
+                    return
+            except Exception:
+                pass
 
         self.conflict_index = {}
         self.nodes_with_conflicts = set()
@@ -229,34 +441,12 @@ class MedAIConflictEngine:
                                 self.nodes_with_conflicts.add(u)
                                 self.nodes_with_conflicts.add(v)
 
-        self.disease_lookup = {}
-        self.allergy_lookup = {}
-        self.state_lookup = {}
-        for ent_key in self.entity2id.keys():
-            low = ent_key.lower()
-            norm = self._normalize_term(ent_key)
-            if ent_key.startswith("Disease_"):
-                stripped = self._normalize_term(ent_key[len("Disease_"):])
-                self.disease_lookup[low] = ent_key
-                self.disease_lookup[norm] = ent_key
-                self.disease_lookup[stripped] = ent_key
-            elif ent_key.startswith("Allergy_"):
-                stripped = self._normalize_term(ent_key[len("Allergy_"):])
-                self.allergy_lookup[low] = ent_key
-                self.allergy_lookup[norm] = ent_key
-                self.allergy_lookup[stripped] = ent_key
-            elif ent_key.startswith("State_"):
-                stripped = self._normalize_term(ent_key[len("State_"):])
-                self.state_lookup[low] = ent_key
-                self.state_lookup[norm] = ent_key
-                self.state_lookup[stripped] = ent_key
-
         self.kg_neighbors = defaultdict(dict)
         kg_file = os.path.join(self.processed_dir, "relations_2hop.txt")
         if os.path.exists(kg_file):
             with open(kg_file, "r", encoding="utf-8") as f:
                 for line in f:
-                    parts = line.strip().split()
+                    parts = line.split()
                     if len(parts) >= 3:
                         u, v, r = int(parts[0]), int(parts[1]), int(parts[2])
                         self.kg_neighbors[u][v] = r
@@ -266,48 +456,88 @@ class MedAIConflictEngine:
         ddinter_path = os.path.join(self.processed_dir, "ddinter_combined_severity.csv")
         if os.path.exists(ddinter_path):
             dd_df = pd.read_csv(ddinter_path, low_memory=False)
-            for _, row in dd_df.iterrows():
-                da = str(row.get("Drug_A", "")).strip().lower()
-                db = str(row.get("Drug_B", "")).strip().lower()
-                lvl = str(row.get("Level", "Major")).strip()
+            col_a = dd_df["Drug_A"].astype(str).str.strip().str.lower().tolist()
+            col_b = dd_df["Drug_B"].astype(str).str.strip().str.lower().tolist()
+            col_l = dd_df["Level"].astype(str).str.strip().tolist()
+            for da, db, lvl in zip(col_a, col_b, col_l):
                 if da and db and lvl and lvl != "nan":
                     self.ddinter_severity[(da, db)] = lvl
                     self.ddinter_severity[(db, da)] = lvl
 
         self.drug_to_atc = defaultdict(set)
         self.atc_to_drugs = defaultdict(list)
+        extra_drug_names = {}
         atc_path = os.path.join(self.phase3_dir, "drugbank_atc_mappings.csv")
         if os.path.exists(atc_path):
             atc_df = pd.read_csv(atc_path)
-            for _, row in atc_df.iterrows():
-                db_id = str(row["drugbank_id"]).strip()
-                d_name = str(row["drug_name"]).strip()
-                atc_code = str(row["atc_code"]).strip()
-                atc_name = str(row["atc_class_name"]).strip()
+            raw_single = defaultdict(set)
+            raw_combo = defaultdict(set)
+            ids = atc_df["drugbank_id"].astype(str).str.strip().tolist()
+            names = atc_df["drug_name"].astype(str).str.strip().tolist()
+            codes = atc_df["atc_code"].astype(str).str.strip().tolist()
+            cnames = atc_df["atc_class_name"].astype(str).str.strip().tolist()
+
+            for db_id, d_name, atc_code, atc_name in zip(ids, names, codes, cnames):
                 self.name_to_drugbank[d_name.lower()] = db_id
                 self.drug_id_to_name[db_id] = d_name
+                extra_drug_names[db_id] = d_name
                 sub_code = atc_code[:5] if len(atc_code) >= 5 else atc_code
-                self.drug_to_atc[db_id].add((sub_code, atc_name))
-                self.atc_to_drugs[sub_code].append({
-                    "drugbank_id": db_id,
-                    "drug_name": d_name,
-                    "atc_class": atc_name
-                })
+                low_cname = atc_name.lower()
+                is_combo = any(kw in low_cname for kw in COMBINATION_ATC_KEYWORDS)
+                if is_combo:
+                    raw_combo[db_id].add((sub_code, atc_name))
+                else:
+                    raw_single[db_id].add((sub_code, atc_name))
 
-        self.device = torch.device("cuda:0" if (use_gpu and torch.cuda.is_available()) else "cpu")
-        self.ckpt_path = self._find_checkpoint()
-        self.trained_model = None
-        self.neural_ready = False
-        self.neural_status = "Not initialized"
-        self.dgl_graph = None
-        self.adj_csr = None
-        self.entity_type = None
-        self.sumgnn_entity2id = {}
-        self.sumgnn_id2relation = {}
-        self._init_neural_sumgnn()
+            all_atc_ids = set(raw_single.keys()) | set(raw_combo.keys())
+            seen_atc_entries = set()
+            for db_id in all_atc_ids:
+                chosen = raw_single[db_id] if raw_single[db_id] else raw_combo[db_id]
+                d_name = self.drug_id_to_name.get(db_id, db_id)
+                for sub_code, atc_name in chosen:
+                    self.drug_to_atc[db_id].add((sub_code, atc_name))
+                    dedup_key = (sub_code, db_id)
+                    if dedup_key not in seen_atc_entries:
+                        seen_atc_entries.add(dedup_key)
+                        self.atc_to_drugs[sub_code].append({
+                            "drugbank_id": db_id,
+                            "drug_name": d_name,
+                            "atc_class": atc_name
+                        })
+
+        if self.use_cache:
+            try:
+                with open(cache_path, "wb") as f:
+                    pickle.dump({
+                        "signature": sig,
+                        "conflict_index": self.conflict_index,
+                        "nodes_with_conflicts": self.nodes_with_conflicts,
+                        "kg_neighbors": self.kg_neighbors,
+                        "ddinter_severity": self.ddinter_severity,
+                        "drug_to_atc": self.drug_to_atc,
+                        "atc_to_drugs": self.atc_to_drugs,
+                        "extra_drug_names": extra_drug_names,
+                    }, f, protocol=pickle.HIGHEST_PROTOCOL)
+            except Exception:
+                pass
 
     def _normalize_term(self, text):
         return re.sub(r"[^a-z0-9]+", " ", str(text).strip().lower()).strip()
+
+    def _strip_salt_suffixes(self, text):
+        tokens = self._normalize_term(text).split()
+        while len(tokens) > 1 and tokens[-1] in SALT_SUFFIXES:
+            tokens.pop()
+        return " ".join(tokens)
+
+    def _is_false_positive_allergy(self, drug_name, raw_name, target_allergy_node):
+        low_d = str(drug_name).strip().lower()
+        low_r = str(raw_name).strip().lower()
+        if (low_d, target_allergy_node) in FALSE_POSITIVE_ALLERGY_PAIRS:
+            return True
+        if (low_r, target_allergy_node) in FALSE_POSITIVE_ALLERGY_PAIRS:
+            return True
+        return False
 
     def _get_specific_atc_classes(self, drugbank_id):
         all_classes = {c[0]: c[1] for c in self.drug_to_atc.get(drugbank_id, set())}
@@ -538,25 +768,40 @@ class MedAIConflictEngine:
     def resolve_drug_id(self, identifier):
         clean = str(identifier).strip()
         low = clean.lower()
+        stripped_salt = self._strip_salt_suffixes(clean)
+
         if clean.upper().startswith("DB") and clean.upper() in self.entity2id:
             db_id = clean.upper()
             return db_id, self.drug_id_to_name.get(db_id, db_id)
-        db_id = self.name_to_drugbank.get(low)
-        if db_id:
-            return db_id, self.drug_id_to_name.get(db_id, clean)
-        if low in COMMON_DRUG_ALIASES:
-            alias_db, alias_generic = COMMON_DRUG_ALIASES[low]
-            if alias_db in self.entity2id:
-                return alias_db, self.drug_id_to_name.get(alias_db, clean)
-            mapped = self.name_to_drugbank.get(alias_generic)
-            if mapped:
-                return mapped, self.drug_id_to_name.get(mapped, clean)
-            return alias_db, alias_generic.title()
+
+        for candidate in (low, stripped_salt):
+            db_id = self.name_to_drugbank.get(candidate)
+            if db_id:
+                return db_id, self.drug_id_to_name.get(db_id, clean)
+
+        for candidate in (low, stripped_salt):
+            if candidate in COMMON_DRUG_ALIASES:
+                alias_db, alias_generic = COMMON_DRUG_ALIASES[candidate]
+                if alias_db in self.entity2id:
+                    return alias_db, self.drug_id_to_name.get(alias_db, alias_generic.title())
+                mapped = self.name_to_drugbank.get(alias_generic)
+                if mapped:
+                    return mapped, self.drug_id_to_name.get(mapped, alias_generic.title())
+                return alias_db, alias_generic.title()
+
         return clean, clean
 
     def _ddinter_lookup(self, d1, d2):
-        names1 = {d1["name"].strip().lower(), d1.get("raw_name", "").strip().lower()}
-        names2 = {d2["name"].strip().lower(), d2.get("raw_name", "").strip().lower()}
+        names1 = {
+            d1["name"].strip().lower(),
+            d1.get("raw_name", "").strip().lower(),
+            self._strip_salt_suffixes(d1["name"]),
+        }
+        names2 = {
+            d2["name"].strip().lower(),
+            d2.get("raw_name", "").strip().lower(),
+            self._strip_salt_suffixes(d2["name"]),
+        }
         for nm in list(names1):
             if nm in COMMON_DRUG_ALIASES:
                 names1.add(COMMON_DRUG_ALIASES[nm][1])
@@ -572,8 +817,8 @@ class MedAIConflictEngine:
     def _check_redline_class_pair(self, d1, d2):
         atc1 = {c[0] for c in self.drug_to_atc.get(d1["drugbank_id"], set())}
         atc2 = {c[0] for c in self.drug_to_atc.get(d2["drugbank_id"], set())}
-        n1 = d1["name"].strip().lower()
-        n2 = d2["name"].strip().lower()
+        n1 = self._strip_salt_suffixes(d1["name"])
+        n2 = self._strip_salt_suffixes(d2["name"])
 
         is_pde5_1 = ("G04BE" in atc1) or (n1 in PDE5_INHIBITORS)
         is_pde5_2 = ("G04BE" in atc2) or (n2 in PDE5_INHIBITORS)
@@ -636,7 +881,7 @@ class MedAIConflictEngine:
             if norm in k or (len(k) >= 4 and k in norm):
                 ent_id = self.entity2id.get(target)
                 has_edges = 0 if ent_id in self.nodes_with_conflicts else 1
-                word_match = 0 if re.search(r"\b" + re.escape(norm) + r"\b", k) else 1
+                word_match = 0 if re.search(r"" + re.escape(norm) + r"", k) else 1
                 candidates.append((has_edges, word_match, len(target), target))
 
         if candidates:
@@ -644,18 +889,91 @@ class MedAIConflictEngine:
             return candidates[0][3]
         return raw
 
+    def _clean_bridge_label(self, raw_name, tail_label=""):
+        name = str(raw_name).strip()
+        name = name.replace("Pathway_Disease_Disease_", "Pathway_Disease_")
+
+        if name.startswith("Pathway_Disease_"):
+            suffix = name[len("Pathway_Disease_"):]
+            if tail_label.startswith("Disease_"):
+                full_dis = tail_label[len("Disease_"):]
+                if full_dis.lower().startswith(suffix.lower()):
+                    return f"Pathway_Disease_{full_dis}"
+            repaired = TRUNCATED_PATHWAY_REPAIRS.get(suffix.lower())
+            if repaired:
+                return f"Pathway_Disease_{repaired}"
+            return name
+
+        return name
+
+    def _bridge_priority(self, name):
+        low = name.lower()
+        if name.startswith("Protein_") or name.startswith("Enzyme_") or "cyp" in low:
+            return (0, len(name), name)
+        if name.startswith("Class_"):
+            return (1, len(name), name)
+        if name.startswith("Pathway_") and not name.startswith("Pathway_Disease_"):
+            return (2, len(name), name)
+        if name.startswith("Pathway_Disease_"):
+            return (3, len(name), name)
+        if name.startswith("Disease_"):
+            return (4, len(name), name)
+        if not name.startswith("DB"):
+            return (5, len(name), name)
+        return (6, len(name), name)
+
+    def _format_target_display(self, target_node):
+        if target_node in STATE_DISPLAY_LABELS:
+            return STATE_DISPLAY_LABELS[target_node]
+        if target_node.startswith("Disease_"):
+            return target_node[len("Disease_"):].replace("_", " ")
+        if target_node.startswith("Allergy_"):
+            return target_node[len("Allergy_"):].replace("_", " ") + " allergy"
+        return target_node.replace("_", " ")
+
     def extract_2hop_pathway(self, u_id, v_id, head_label, tail_label):
         u_nbrs = self.kg_neighbors.get(u_id, {})
         v_nbrs = self.kg_neighbors.get(v_id, {})
         shared_nodes = set(u_nbrs.keys()).intersection(set(v_nbrs.keys()))
         if not shared_nodes:
-            return f"{head_label} --[Direct Pharmacological Conflict]--> {tail_label}"
+            return f"{head_label} --[Direct Pharmacological Conflict]--> {tail_label}", None
 
-        named_bridges = [n for n in shared_nodes if str(n) in self.id2entity]
-        best_mid = named_bridges[0] if named_bridges else next(iter(shared_nodes))
-        mid_name = self.id2entity.get(str(best_mid), f"Hetionet_BioTarget_Node_{best_mid}")
-        mid_name = mid_name.replace("Pathway_Disease_Disease_", "Pathway_Disease_")
-        return f"{head_label} --[interacts_via]--> [{mid_name}] <--[linked_to]-- {tail_label}"
+        named_candidates = []
+        for n in shared_nodes:
+            raw_name = self.id2entity.get(str(n))
+            if raw_name:
+                cleaned = self._clean_bridge_label(raw_name, tail_label=tail_label)
+                named_candidates.append((self._bridge_priority(cleaned), cleaned))
+
+        if named_candidates:
+            named_candidates.sort(key=lambda x: x[0])
+            mid_name = named_candidates[0][1]
+            return f"{head_label} --[interacts_via]--> [{mid_name}] <--[linked_to]-- {tail_label}", mid_name
+
+        return f"{head_label} --[interacts_via]--> [Shared_Biomedical_Target_Hetionet] <--[linked_to]-- {tail_label}", None
+
+    def _build_ddi_reason(self, rel_id, d1_name, d2_name, dd_sev, is_timing, req_spacing, bridge_name, meta):
+        custom_desc = self.ddi_class_descriptions.get(str(rel_id))
+        if custom_desc:
+            return custom_desc.format(head=d1_name, tail=d2_name)
+
+        if is_timing:
+            return (
+                f"Drug-Drug Absorption & Timing Conflict (Class {rel_id}, Severity: {dd_sev}): "
+                f"Simultaneous administration of {d1_name} and {d2_name} alters gastrointestinal absorption or clearance. "
+                f"Space doses by at least {req_spacing} hours."
+            )
+
+        if bridge_name and (bridge_name.startswith("Protein_") or "cyp" in bridge_name.lower()):
+            target = bridge_name.replace("Protein_", "").replace("_", " ")
+            return (
+                f"Pharmacological Drug-Drug Interaction (Class {rel_id}, Severity: {dd_sev}): "
+                f"Co-administration of {d1_name} and {d2_name} interacts via shared metabolic/target pathway ({target}), "
+                f"altering systemic exposure or therapeutic safety."
+            )
+
+        tmpl = meta.get("default_template", "Pharmacological interaction between {head} and {tail}.")
+        return tmpl.format(head=d1_name, tail=d2_name)
 
     def _safe_hour(self, val, default=8.0):
         try:
@@ -695,6 +1013,7 @@ class MedAIConflictEngine:
             resolved_drugs.append({
                 "drugbank_id": db_id,
                 "name": str(item.get("name", d_name)).strip(),
+                "canonical_name": d_name,
                 "raw_name": str(raw_id).strip(),
                 "in_graph": in_graph,
                 "hour": self._safe_hour(item.get("hour", 8))
@@ -799,7 +1118,7 @@ class MedAIConflictEngine:
                 else:
                     dd_sev = "Moderate - Monitor Closely" if not is_timing else "Moderate"
 
-                pathway_str = self.extract_2hop_pathway(u, v, d1["name"], d2["name"])
+                pathway_str, bridge_name = self.extract_2hop_pathway(u, v, d1["name"], d2["name"])
 
                 if is_timing and hour_diff >= req_spacing:
                     alerts.append({
@@ -817,8 +1136,9 @@ class MedAIConflictEngine:
                         "patient_educational_info": f"Take {d1['name']} and {d2['name']} at least {req_spacing} hours apart as scheduled so your body absorbs both medications properly."
                     })
                 else:
-                    tmpl = meta.get("default_template", "Pharmacological interaction between {head} and {tail}.")
-                    doc_reason = tmpl.format(head=d1["name"], tail=d2["name"])
+                    doc_reason = self._build_ddi_reason(
+                        rel_id, d1["name"], d2["name"], dd_sev, is_timing, req_spacing, bridge_name, meta
+                    )
                     should_lock = dd_sev.lower() not in ("minor", "low")
                     alerts.append({
                         "phase": "Phase 1B: Dosage Timing & Absorption Conflict" if is_timing else "Phase 1A: Drug-to-Drug Interaction",
@@ -851,15 +1171,19 @@ class MedAIConflictEngine:
             for category, target_node in clinical_targets:
                 if not target_node:
                     continue
+                if category == "Allergy" and self._is_false_positive_allergy(d["canonical_name"], d["name"], target_node):
+                    continue
                 v = self.entity2id.get(target_node)
+                target_display = self._format_target_display(target_node)
+
                 if u is not None and v is not None and (u, v) in self.conflict_index:
                     rel_id = self.conflict_index[(u, v)]
                     meta = self.relation_meta.get(str(rel_id), {})
-                    pathway_str = self.extract_2hop_pathway(u, v, d["name"], target_node)
+                    pathway_str, _ = self.extract_2hop_pathway(u, v, d["name"], target_node)
                     specific_reason = (
                         self.specific_explanations.get(f"{u}_{v}_{rel_id}") or
                         self.specific_explanations.get(f"{v}_{u}_{rel_id}") or
-                        meta.get("default_template", "{head} conflicts with {tail}.").format(head=d["name"], tail=target_node)
+                        meta.get("default_template", "{head} conflicts with {tail}.").format(head=d["name"], tail=target_display)
                     )
 
                     if target_node == "State_Pediatric" and specific_reason.startswith("PrimeKG Clinical Contraindication:"):
@@ -868,7 +1192,7 @@ class MedAIConflictEngine:
                             continue
 
                     if target_node == "State_Geriatric" and "Propionic acid derivatives" in specific_reason:
-                        low_drug = d["name"].lower()
+                        low_drug = d["canonical_name"].lower()
                         if low_drug in GERIATRIC_EXPLANATION_OVERRIDES:
                             specific_reason, pathway_str = GERIATRIC_EXPLANATION_OVERRIDES[low_drug]
 
@@ -883,12 +1207,12 @@ class MedAIConflictEngine:
                         "save_lock_required": True,
                         "biological_pathway": pathway_str,
                         "doctor_clinical_reason": specific_reason,
-                        "patient_educational_info": f"Warning: {d['name']} is not recommended with {target_node.replace('_', ' ')}. {specific_reason}"
+                        "patient_educational_info": f"Warning: {d['name']} is not recommended for {target_display}. {specific_reason}"
                     })
                 elif category == "Allergy":
                     norm_allergy = self._normalize_term(target_node.replace("Allergy_", ""))
                     drug_atc_names = " ".join(c[1].lower() for c in self.drug_to_atc.get(d["drugbank_id"], set()))
-                    drug_name_set = {d["name"].lower(), d["raw_name"].lower()}
+                    drug_name_set = {d["name"].lower(), d["raw_name"].lower(), d["canonical_name"].lower()}
                     allergy_tokens = [tok for tok in norm_allergy.split() if len(tok) >= 4]
                     matched = any(
                         tok in nm or tok in drug_atc_names
@@ -905,13 +1229,14 @@ class MedAIConflictEngine:
                             "severity": "Critical",
                             "save_lock_required": True,
                             "biological_pathway": f"{d['name']} --[belongs_to_atc]--> [{drug_atc_names or d['name']}] --[matches]--> {target_node}",
-                            "doctor_clinical_reason": f"{d['name']} matches patient allergy profile ({target_node.replace('_', ' ')}) via active ingredient or ATC pharmacological class.",
-                            "patient_educational_info": f"Warning: Do not take {d['name']} because it may trigger your {target_node.replace('Allergy_', '').replace('_', ' ')} allergy."
+                            "doctor_clinical_reason": f"{d['name']} matches patient allergy profile ({target_display}) via active ingredient or ATC pharmacological class.",
+                            "patient_educational_info": f"Warning: Do not take {d['name']} because it may trigger your {target_display}."
                         })
 
         locked = any(a["save_lock_required"] for a in alerts)
         return {
             "engine_mode": "Hybrid Neuro-Symbolic (SumGNN + Clinical KG)",
+            "engine_version": "1.1.0",
             "neural_model_status": self.neural_status,
             "unresolved_drugs": unresolved_drugs,
             "ddinter_fallback_drugs": ddinter_fallback_drugs,
