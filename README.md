@@ -161,17 +161,17 @@ Layer-wise representations are aggregated via Jumping Knowledge concatenation ($
 
 1. **Custom GPU 32-D TransE Pre-Training:** Instead of legacy OpenKE, we trained a PyTorch `TransEModel` on GPU over `1,825,334` combined edges (`train.txt` + `relations_2hop.txt` with a `+100` relation-ID offset to avoid class collision) across `34,124` nodes, minimizing L2 margin ranking loss:
 
-   ```math
-   \mathcal{L}_{\text{TransE}} = \frac{1}{|\mathcal{B}|}\sum_{(u,r,v)\in\mathcal{B}} \max\left(0,\; m + \|\hat{\mathbf{e}}_u + \hat{\mathbf{e}}_r - \hat{\mathbf{e}}_v\|_2 - \|\hat{\mathbf{e}}_u + \hat{\mathbf{e}}_r - \hat{\mathbf{e}}_{v^-}\|_2\right), \quad m = 1.0
-   ```
+```math
+\mathcal{L}_{\text{TransE}} = \frac{1}{|\mathcal{B}|}\sum_{(u,r,v)\in\mathcal{B}} \max\left(0,\; m + \|\hat{\mathbf{e}}_u + \hat{\mathbf{e}}_r - \hat{\mathbf{e}}_v\|_2 - \|\hat{\mathbf{e}}_u + \hat{\mathbf{e}}_r - \hat{\mathbf{e}}_{v^-}\|_2\right), \quad m = 1.0
+```
 
    Loss converged cleanly from **0.3884** (Ep 1) to **0.2869** (Ep 20) in **195.2 seconds** on Tesla T4.
 
 2. **Dynamic Inverse-Square-Root Class-Weighted Cross-Entropy (`_MedAIWeightedCELoss`):** DrugBank exhibits extreme long-tail imbalance (e.g., Class 0 has only **9 training samples** versus tens of thousands in head classes). Standard Cross-Entropy biases heavily toward head classes, whereas raw inverse frequency ($`1/N_c`$) destabilizes gradients. We injected smooth inverse-square-root weighting directly into `managers/trainer.py`:
 
-   ```math
-   w_c = \frac{N_c^{-0.5}}{\frac{1}{C}\sum_{k=1}^{C} N_k^{-0.5}}, \qquad \mathcal{L}_{\text{Solaris}} = -\sum_{c=1}^{C} w_c\, y_c \log \hat{y}_c
-   ```
+```math
+w_c = \frac{N_c^{-0.5}}{\frac{1}{C}\sum_{k=1}^{C} N_k^{-0.5}}, \qquad \mathcal{L}_{\text{Solaris}} = -\sum_{c=1}^{C} w_c\, y_c \log \hat{y}_c
+```
 
    This assigns a balanced boost ($`w_0 = 2.8025`$ for the 9-sample Class 0), lifting Class 0 to **1.0000 Test F1**.
 
