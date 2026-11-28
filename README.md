@@ -39,6 +39,11 @@ Adverse drug-drug interactions (DDIs) and patient-specific contraindications rep
 3. **Closed Generic Vocabulary & Static Dosing:** Real prescriptions contain commercial aliases, out-of-graph compounds (e.g., *Aspirin*, *Apixaban*), and dosage schedules where spacing administration by $`\ge 4\text{ hours}`$ resolves absorption interference.
 4. **Legacy Infrastructure & Offline Caching:** The original 2021 SumGNN implementation depends on deprecated DGL 0.4 APIs, legacy OpenKE embedding scripts, and multi-gigabyte offline LMDB caches unsuitable for real-time clinic deployment.
 
+Beyond these four safety gaps, auditing the original SumGNN repository (`yueyu1030/SumGNN`) against real-world clinical workflows highlights two additional operational limitations:
+
+5. **Implicit Biological Mechanisms Without Clinician-Facing Enzyme/Protein XAI:** Although the original SumGNN already includes Hetionet genes, enzymes, proteins, and pathways internally during message passing for Drug–Drug classification, it outputs only numeric class IDs (`0–85`) and raw attention weights ($`\alpha_{ij}`$)—without constructing PrimeKG Drug–Protein–Disease bridges or surfacing biologically ranked 2-hop metabolic pathways (e.g., shared `CYP3A4`, `CYP2C19`, `CYP2C9` enzymes) as readable Doctor/Patient explanations.
+6. **Pairwise-Only Inference & Absence of Duplicate/Substitute Verification:** Because SumGNN is formulated strictly as a drug-pair predictor $`(u, v)`$, it cannot evaluate single-drug prescriptions against chronic diseases, allergies, or physiological states, catch duplicate active ingredients, or verify whether a pharmacist-suggested substitute shares the same therapeutic class and remains safe for the patient.
+
 ### Key Contributions of Solaris-GNN
 
 To bridge the gap between academic graph learning and clinical decision support, **Solaris-GNN** introduces a **Hybrid Neuro-Symbolic Architecture** with six core contributions:
@@ -51,6 +56,15 @@ To bridge the gap between academic graph learning and clinical decision support,
 | **KG Pre-Training & Stack** | Legacy OpenKE + DGL 0.4 + Python 3.7 | Modernized **PyTorch 2.3 + DGL 2.4 + CUDA 12.1** auto-patcher + custom GPU **32-D TransE** trained over 1,825,334 edges |
 | **Explainability (XAI)** | Internal attention weights ($`\alpha_{ij}`$) | **Dual-Audience XAI:** 2-hop biological pathway (`Drug → Enzyme/Pathway → Target`) + Doctor technical rationale + Patient safety guidance + `save_lock_required` governance |
 | **Deployment Footprint** | Offline LMDB cache (multi-GB) | **On-the-fly 2-hop subgraph inference** in memory — **210.7 MB** standalone portable bundle, **31.2 MB VRAM** on GPU, CPU/GPU auto-fallback |
+
+#### Additional Clinical & Engineering Extensions Over Original SumGNN
+
+| Capability | Original SumGNN (`yueyu1030/SumGNN`) | Solaris-GNN Addition |
+| :--- | :--- | :--- |
+| **Protein, Enzyme & Pathway Grounding** | Uses Hetionet's 1,690,693 edges internally for Drug–Drug classification; outputs numeric class IDs (`0–85`) only | Expands `processed_graph/relations_2hop.txt` to **1,793,251 edges** (+102,558 new edges), adding **49,879 PrimeKG shared Drug–Protein–Disease (`Protein_*`) & Disease-Pathway bridges** plus Phase 3 clinical bridges, and ranks `Protein/Enzyme (CYP*)` nodes first in 2-hop XAI without requiring any genetic/enzyme user input |
+| **Single-Drug, Auto-State & Duplicate Safety** | Requires a drug pair $`(u, v)`$; no single-drug audit, age/state activation, or duplicate guard | Evaluates **single-drug prescriptions** against full patient history, auto-activates `State_Pediatric` (<12y), `State_Geriatric` (≥65y), `State_Pregnancy`, and `State_Lactation`, and enforces **Phase 1C Duplicate Active Therapy Guard** |
+| **Real-World Clinical Vocabulary** | Closed 1,709 standardized generic DrugBank compounds only | Resolves regional/commercial brand aliases (*Panadol*, *Voltaren*, *Augmentin*, *Rivo*, *Aspirin*), strips chemical salt suffixes (`_strip_salt_suffixes`), and falls back cleanly to **DDInter 2.0** for out-of-graph drugs |
+| **Pharmacist Generic Substitution (Process 8.0)** | Not supported | Matches 4th-level (5-char) WHO ATC therapeutic subgroups (filtering generic, topical `S01–S03`/`D06`, and combination records), runs full Phases 1–3 safety checks against history & co-drugs, and recommends up to 5 verified safe generic substitutes |
 
 ---
 
@@ -178,6 +192,10 @@ w_c = \frac{N_c^{-0.5}}{\frac{1}{C}\sum_{k=1}^{C} N_k^{-0.5}}, \qquad \mathcal{L
 3. **Symmetric Pairwise Inference:** Because directed DGL enclosing subgraphs can introduce directional asymmetry between $`(u, v)`$ and $`(v, u)`$, `predict_prescription.py` evaluates both directions at inference time and selects the highest-confidence symmetric consensus.
 
 4. **Dosage Timing Resolution (Phase 1B):** For the 10 absorption/chelation-sensitive DDI classes (`{0, 1, 4, 11, 15, 19, 24, 32, 47, 53}`), Solaris-GNN compares prescribed administration timestamps: if $`\min |t_u - t_v| \ge 4\text{ hours}`$, the conflict is downgraded to `Low (Safely Spaced)` with `save_lock_required = false`.
+
+5. **Deterministic Multi-Pass Consensus & Structurally Grounded Novel DDI Gate:** During on-the-fly inference (`_build_pair_subgraph`), Solaris-GNN constructs an in-memory 2-hop enclosing subgraph capped at `120` 1-hop neighbors per drug and `max_mid_nodes = 60` (prioritizing direct 1-hop common neighbors first), averages softmax probabilities across `mc_passes = 3` deterministically seeded forward passes per direction, and enforces a 3-tier hybrid decision cascade: known DrugBank/DDInter pairs combine neural and curated evidence, while **unseen/novel AI DDI predictions** are surfaced only when $`\text{confidence} \ge 0.85`$ (`novel_ddi_threshold`) **and** `shared_2hop_nodes > 0` to prevent unsupported predictions on biologically disconnected compounds.
+
+6. **Expanded Protein & Clinical Bridge Graph (`1,793,251` Background Edges):** Beyond retaining all `1,690,693` Hetionet edges for the SumGNN neural backbone, `data_preprocessing.ipynb` extracts shared `drug_protein` and `disease_protein` targets from **Harvard PrimeKG** to synthesize `49,879` Drug–Protein–Disease (`Protein_*`) and Disease-Pathway bridge edges, alongside Phase 3 allergy and physiological pathway bridges—bringing `processed_graph/relations_2hop.txt` to **`1,793,251` edges** across `37,803` unified clinical entities for ranked `Protein/Enzyme (CYP*)`-first 2-hop explainability.
 
 ---
 
