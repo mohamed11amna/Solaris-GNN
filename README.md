@@ -419,9 +419,7 @@ A rigorous automated stress-test audit (`full_audit_report.json`) was executed a
 
 ### Project Team & Affiliation
 <!-- Fill in team members, supervisor, department, and institution before final publication -->
-* **Authors:** *(To be added)*
-* **Supervisor:** *(To be added)*
-* **Institution:** *(To be added)*
+* **Authors:** *(Mohamed Abd Elkhalek Ebd Elmenem)*
 * **Repository:** `https://github.com/mohamed11amna/Solaris-GNN`
 
 ### Reference Foundation (Original SumGNN Paper)
