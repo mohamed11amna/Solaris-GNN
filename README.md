@@ -409,10 +409,6 @@ A rigorous automated stress-test audit (`full_audit_report.json`) was executed a
 * **Biologically Ranked 2-Hop XAI Pathways & Label Repair:** `extract_2hop_pathway()` now prioritizes `Protein/Enzyme (CYP*)` nodes first, followed by pharmacological classes and mechanistic pathways over raw disease nodes; automatically repairs truncated PrimeKG labels (`peptic_ulcer_dise`, `gallbladder_disea`, `clostridium_diffi`, `intracerebral_hem`); replaces raw internal `Hetionet_BioTarget_Node_*` IDs with clean clinical labels; and supports automatic loading of `processed_graph/ddi_class_descriptions.json`.
 * **Fast Local KG Index Caching & Vectorized Loading:** Replaced row-by-row DDInter iteration with vectorized loading and added signature-validated local index caching (`.medai_kg_index_cache_v11.pkl`), cutting warm-start initialization from ~104–143s down to seconds on subsequent runs.
 
-### Remaining Roadmap (`v1.2+`)
-* **Official 86-Class DrugBank Mechanism Descriptions:** Populate `processed_graph/ddi_class_descriptions.json` with the curated 86-class pharmacological mechanism templates from DeepDDI/DrugBank so every Phase 1A alert displays its exact clinical interaction sentence.
-* **FastAPI Production Microservice:** Wrap `evaluate_prescription` and `verify_pharmacist_alternative` behind an always-warm FastAPI backend connected to the Sehaty PostgreSQL schema for sub-second live clinic inference.
-
 ---
 
 ## 10. Authors & Citation
